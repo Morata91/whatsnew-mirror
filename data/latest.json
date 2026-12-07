@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:11:35.890937+00:00",
+  "generated_at": "2026-12-07T03:23:28.269622+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
@@ -109,11 +109,13 @@
           ]
         },
         {
-          "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+          "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
           "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control.</p> \n<p>Finding the root cause is only part of incident response. You still need to act on it safely. With directed mitigation plans, you define which actions AWS Ops Agent can take and approve actions before they run. AWS Ops Agent checks that each action is safe to apply before it runs, confirms afterward that the issue is resolved, and shows each step as it happens. You reduce time to mitigation without giving up oversight.</p> \n<p>See all the latest AWS Ops Agent features on the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\">release history</a> page. For the list of AWS Regions where AWS Ops Agent is available, see the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html\">supported Regions table</a>.</p>",
-          "categories": []
+          "summary": "<p>Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your sending, automatically and at no additional cost.</p> \n<p>Mailbox providers such as Gmail, Yahoo, and Outlook consider the reputation of the sending IP address when deciding whether to accept a message. Until now, the shared IP addresses behind your sending were limited to the AWS Region you sent from. With Global Shared Delivery, SES prefers a shared IP address in the AWS Region that you send from. If it improves deliverability, SES might instead choose one with established sending history in another AWS Region. Your email is still accepted, processed, and logged in the AWS Region that you send from.</p> \n<p>Global Shared Delivery is enabled by default for accounts that start using Amazon SES in an AWS Region on or after November 19, 2026. Existing customers can enable it from the Account dashboard in the SES console or with a single API call, and can also control it at the individual configuration set level. It is available today in all commercial AWS Regions where Amazon SES is offered. To learn more, see Global Shared Delivery in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/global-shared-delivery.html\">Amazon SES Developer Guide</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
+          ]
         },
         {
           "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
@@ -123,6 +125,13 @@
           "categories": [
             "general:products/amazon-rds,general:products/amazon-aurora,marketing:marchitecture/databases"
           ]
+        },
+        {
+          "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+          "published": "2026-12-02T08:00:00+00:00",
+          "summary": "<p>AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control.</p> \n<p>Finding the root cause is only part of incident response. You still need to act on it safely. With directed mitigation plans, you define which actions AWS Ops Agent can take and approve actions before they run. AWS Ops Agent checks that each action is safe to apply before it runs, confirms afterward that the issue is resolved, and shows each step as it happens. You reduce time to mitigation without giving up oversight.</p> \n<p>See all the latest AWS Ops Agent features on the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\">release history</a> page. For the list of AWS Regions where AWS Ops Agent is available, see the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html\">supported Regions table</a>.</p>",
+          "categories": []
         },
         {
           "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
@@ -140,15 +149,6 @@
           "summary": "<p>AWS AI Factories now offer&nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements.</p> \n<p>Each AWS AI Factory combines AI accelerators, high-performance networking, compute, storage, and a broad set of AWS services. Using familiar Amazon Bedrock APIs, customers can build advanced reasoning, agentic, coding, and enterprise AI applications while keeping inference in customers’ data centers. The AWS Nitro System provides zero operator access for AWS Trainium and NVIDIA GPUs, enforcing restrictions designed to prevent anyone, including AWS operators and model providers, from accessing sensitive customer data.</p> \n<p>Claude and OpenAI models are available in AWS AI Factories, with model availability varying by geography. To learn more, visit the <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/ai-factories\">AWS AI Factories product page</a>, <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/ai-factories/faqs/\">FAQs</a>, and the <a href=\"https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents\">Anthropic</a> and&nbsp; <a href=\"https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai\">OpenAI</a> and blog posts.</p>",
           "categories": [
             "marketing:marchitecture/artificial-intelligence,general:products/aws-outposts,general:products/amazon-bedrock"
-          ]
-        },
-        {
-          "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your sending, automatically and at no additional cost.</p> \n<p>Mailbox providers such as Gmail, Yahoo, and Outlook consider the reputation of the sending IP address when deciding whether to accept a message. Until now, the shared IP addresses behind your sending were limited to the AWS Region you sent from. With Global Shared Delivery, SES prefers a shared IP address in the AWS Region that you send from. If it improves deliverability, SES might instead choose one with established sending history in another AWS Region. Your email is still accepted, processed, and logged in the AWS Region that you send from.</p> \n<p>Global Shared Delivery is enabled by default for accounts that start using Amazon SES in an AWS Region on or after November 19, 2026. Existing customers can enable it from the Account dashboard in the SES console or with a single API call, and can also control it at the individual configuration set level. It is available today in all commercial AWS Regions where Amazon SES is offered. To learn more, see Global Shared Delivery in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/global-shared-delivery.html\">Amazon SES Developer Guide</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
           ]
         },
         {
@@ -391,12 +391,12 @@
           ]
         },
         {
-          "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+          "title": "​Introducing AWS Continuum for threats (Gated Preview)",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
           "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>Amazon CloudWatch Omni now includes agent experiments, agent cost visibility (in preview), Service Level Objectives (SLOs). With these features, teams can catch agent quality regressions before release, understand agent costs, measure their applications' reliability goals over time, and auto-trigger investigations.</p> \n<p>With agent experiments, you test a new agent version against your datasets, score each test case with your evaluators, and get a pass or fail verdict before release. A rule can also fail the run when a case that passed on the last passing run now fails. Add one command to your CI pipeline to gate agents on Amazon Bedrock AgentCore Runtime or any HTTPS endpoint. Agent cost (in preview) estimates what your agents' model calls and evaluations by agent, model, session, or an attribute you record on each model call, such as a release version. It covers Amazon Bedrock models wherever your agent runs, and can alert you when an agent's estimated cost reaches a threshold.</p> \n<p>Service Level Objectives (SLOs) let you define availability and latency goals for your services and operations, and track attainment, error budgets, and burn rates to understand how consistently your applications meet customer experience expectations. You can also configure CloudWatch Omni alerts, including SLO burn-rate and error-budget alerts, to trigger investigations with AWS DevOps Agent or AWS Partner agents such as ResolveAI.</p> \n<p>These features are available in all &nbsp;<a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-supported-regions.html\">AWS Regions where CloudWatch Omni is available&nbsp;</a>. To learn more, visit &nbsp;<a href=\"https://aws.amazon.com/cloudwatch/omni/\">CloudWatch Omni &nbsp;</a>and see &nbsp;<a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-agents-experiments.html\">Experiments&nbsp;</a>, &nbsp;<a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-agent-cost.html\">Agent cost&nbsp;</a>, and &nbsp;<a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-monitor-service-reliability-with-slos.html\">SLOs&nbsp;</a> in the Amazon CloudWatch User Guide.</p>",
+          "summary": "<p>​Today, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines security findings with your infrastructure context to deliver high-fidelity detections, investigate them, and recommend or take response actions within the guardrails you define. Security teams can confirm which threats are real and respond with confidence.</p> \n<p>​Continuum for threats integrates with Amazon GuardDuty, AWS CloudTrail, AWS Config, and customer-provided enrichments to deliver threat detections tailored to your environment. It correlates these signals without needing to build data pipelines and enriches each finding with your cloud infrastructure and business context. It then runs investigations on the short-list of threats and delivers a report explaining what happened, along with a recommended response and the option to take select response actions autonomously. Your team stays in control of every response action. Each response type starts in learn mode, where your team approves each action, and you can move individual response types to enforce mode as your confidence grows. In gated preview, Continuum for threats can quarantine compromised IAM credentials and isolate compromised Amazon EC2 instances. &nbsp;</p> \n<p>​You can use Continuum for threats from the Continuum console or integrated with Claude Code and ChatGPT Codex. It is available in gated preview in the US East (N. Virginia), US West (Oregon), and Europe (Frankfurt) AWS Regions. To learn more, visit the <a href=\"https://aws.amazon.com/continuum/\">AWS Continuum product page</a>. To request access, visit the <a href=\"https://pages.awscloud.com/continuum-Preview.html\">AWS Continuum preview page</a>.</p>",
           "categories": [
-            "marketing:marchitecture/artificial-intelligence,general:products/amazon-cloudwatch,marketing:marchitecture/management-and-governance,marketing:marchitecture/developer-tools"
+            "general:products/aws-cloudtrail,general:products/amazon-guardduty,general:products/aws-config,https://staging.prod.website.marketing.aws.dev/continuum/"
           ]
         },
         {
@@ -409,15 +409,6 @@
           ]
         },
         {
-          "title": "AWS announces preview of AWS Credential Daemon for on-host credentials management",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>AWS announces the preview of <b>AWS Credential Daemon (credsd)</b>, a new open-source local credential manager that securely seals AWS credentials and third-party secrets under a hardware-backed key in your machine's keystore instead of writing them to plaintext files on disk. With this release, the AWS CLI (in preview) can now securely store your credentials in the daemon, refreshing sessions in the background and vending temporary security credentials on demand without requiring application code changes. You can also integrate AWS Credential Daemon directly with your own local tools and AI agents, or pair it with <a href=\"https://strandsagents.com/box/\">Strands Box</a> to retrieve credentials by name, including third-party secrets, so they are never placed in a sandboxed agent's environment.</p> \n<p>AWS Credential Daemon helps improve security posture and operational efficiency by centralizing credential retrieval logic and reducing the risk of credential exposure. The tool removes plaintext credentials from disk, isolating credential access at the caller level, applying inline scope-down policies so agents and tools receive only short-lived, least-privilege credentials, and providing a local audit log of every credential issuance. The tool also eliminates the need for manual credential rotation processes, reducing operational complexity for customers running hybrid and multi-cloud environments.</p> \n<p>AWS Credential Daemon is available in preview on macOS and Linux as signed release packages (installed directly through the AWS CLI or standalone) and as open-source code under the Apache 2.0 license. To learn more about AWS Credential Daemon and get started, visit the <a href=\"https://github.com/aws/credential-daemon\">project repository on GitHub</a>. For more information about AWS security best practices, see the <a href=\"https://docs.aws.amazon.com/cli/latest/userguide/getting-started-credsd-install.html\">AWS CLI documentation</a>.</p>",
-          "categories": [
-            "general:products/aws-command-line-interface,general:products/aws-iam,marketing:marchitecture/security-identity-and-compliance"
-          ]
-        },
-        {
           "title": "AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/",
           "published": "2026-12-01T08:00:00+00:00",
@@ -427,12 +418,12 @@
           ]
         },
         {
-          "title": "​Introducing AWS Continuum for threats (Gated Preview)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
+          "title": "AWS announces preview of AWS Credential Daemon for on-host credentials management",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/",
           "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>​Today, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines security findings with your infrastructure context to deliver high-fidelity detections, investigate them, and recommend or take response actions within the guardrails you define. Security teams can confirm which threats are real and respond with confidence.</p> \n<p>​Continuum for threats integrates with Amazon GuardDuty, AWS CloudTrail, AWS Config, and customer-provided enrichments to deliver threat detections tailored to your environment. It correlates these signals without needing to build data pipelines and enriches each finding with your cloud infrastructure and business context. It then runs investigations on the short-list of threats and delivers a report explaining what happened, along with a recommended response and the option to take select response actions autonomously. Your team stays in control of every response action. Each response type starts in learn mode, where your team approves each action, and you can move individual response types to enforce mode as your confidence grows. In gated preview, Continuum for threats can quarantine compromised IAM credentials and isolate compromised Amazon EC2 instances. &nbsp;</p> \n<p>​You can use Continuum for threats from the Continuum console or integrated with Claude Code and ChatGPT Codex. It is available in gated preview in the US East (N. Virginia), US West (Oregon), and Europe (Frankfurt) AWS Regions. To learn more, visit the <a href=\"https://aws.amazon.com/continuum/\">AWS Continuum product page</a>. To request access, visit the <a href=\"https://pages.awscloud.com/continuum-Preview.html\">AWS Continuum preview page</a>.</p>",
+          "summary": "<p>AWS announces the preview of <b>AWS Credential Daemon (credsd)</b>, a new open-source local credential manager that securely seals AWS credentials and third-party secrets under a hardware-backed key in your machine's keystore instead of writing them to plaintext files on disk. With this release, the AWS CLI (in preview) can now securely store your credentials in the daemon, refreshing sessions in the background and vending temporary security credentials on demand without requiring application code changes. You can also integrate AWS Credential Daemon directly with your own local tools and AI agents, or pair it with <a href=\"https://strandsagents.com/box/\">Strands Box</a> to retrieve credentials by name, including third-party secrets, so they are never placed in a sandboxed agent's environment.</p> \n<p>AWS Credential Daemon helps improve security posture and operational efficiency by centralizing credential retrieval logic and reducing the risk of credential exposure. The tool removes plaintext credentials from disk, isolating credential access at the caller level, applying inline scope-down policies so agents and tools receive only short-lived, least-privilege credentials, and providing a local audit log of every credential issuance. The tool also eliminates the need for manual credential rotation processes, reducing operational complexity for customers running hybrid and multi-cloud environments.</p> \n<p>AWS Credential Daemon is available in preview on macOS and Linux as signed release packages (installed directly through the AWS CLI or standalone) and as open-source code under the Apache 2.0 license. To learn more about AWS Credential Daemon and get started, visit the <a href=\"https://github.com/aws/credential-daemon\">project repository on GitHub</a>. For more information about AWS security best practices, see the <a href=\"https://docs.aws.amazon.com/cli/latest/userguide/getting-started-credsd-install.html\">AWS CLI documentation</a>.</p>",
           "categories": [
-            "general:products/aws-cloudtrail,general:products/amazon-guardduty,general:products/aws-config,https://staging.prod.website.marketing.aws.dev/continuum/"
+            "general:products/aws-command-line-interface,general:products/aws-iam,marketing:marchitecture/security-identity-and-compliance"
           ]
         },
         {
@@ -443,12 +434,57 @@
           "categories": [
             "general:processor/aws-graviton,general:products/amazon-ec2,marketing:marchitecture/compute,general:products/elastic-fabric-adapter"
           ]
+        },
+        {
+          "title": "Introducing memory-optimized Amazon EC2 X9g and X9gd instances",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/",
+          "published": "2026-12-01T08:00:00+00:00",
+          "summary": "<p>AWS is announcing the general availability of new memory-optimized Amazon EC2 X9g and X9gd instances. X9g and X9gd instances are powered by AWS Graviton5 processors that deliver up to 25% better compute performance than prior generation Graviton4-based X8g instances. They are ideal for memory-intensive workloads including real-time data analytics, in-memory databases, vector databases, high-performance relational databases, and electronic design automation (EDA) workloads.</p>\n<p>X9g and X9gd instances offer a 1:16 vCPU to memory ratio with up to 3TiB of memory, a 5x larger L3 cache, and DDR5 8800 MT/s memory, the fastest memory available in the cloud, compared to prior generation X8g instances. X9gd instances include local NVMe SSD storage with up to 11.4TB of capacity for workloads requiring low-latency storage access. Both instance types deliver up to 2x more network and up to 1.8x more Amazon EBS bandwidth over X8g. These instances are built on the sixth-generation <a href=\"https://aws.amazon.com/ec2/nitro/\">AWS Nitro System</a> and feature the Nitro Isolation Engine, harnessing formal verification to provide mathematical assurance that customer workloads are isolated from each other and AWS operators, pioneering a new standard for mathematically proven cloud security.</p>\n<p>X9g and X9gd instances are available in eight virtual sizes from 1 vCPU to 192 vCPUs and one bare metal size (metal-48xl) in the AWS US East (N. Virginia) and US West (Oregon) regions. Customers can purchase these instances via Savings Plans, On-Demand, and Spot. To get started, visit the <a href=\"https://aws.amazon.com/ec2/instance-types/x9g\">Amazon EC2 X9g instance page</a>.</p>",
+          "categories": [
+            "general:processor/aws-graviton,general:products/amazon-ec2"
+          ]
         }
       ]
     },
     "aws_blog": {
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
+        {
+          "title": "今月の AWS DevOps Agent: 2026 年 11 月",
+          "link": "https://aws.amazon.com/jp/blogs/news/this-month-in-aws-devops-agent-november-2026/",
+          "published": "2026-12-07T02:13:04+00:00",
+          "summary": "はじめに 11 月は、AWS DevOps Agent が AWS GovCloud (US-West) で利 […]",
+          "categories": [
+            "*Post Types",
+            "Announcements",
+            "DevOps"
+          ]
+        },
+        {
+          "title": "AWS Credential Daemon の紹介: 開発者のワークステーションで AWS CLI と AI エージェントが使う認証情報をハードウェアで保護",
+          "link": "https://aws.amazon.com/jp/blogs/news/introducing-aws-credential-daemon/",
+          "published": "2026-12-07T00:04:28+00:00",
+          "summary": "開発者のワークステーションでは、ディスク上の平文ファイルに保存された認証情報を、ローカルの AI コーディングエージェントがそのまま引き継いでしまうリスクがあります。本記事では、オープンソースの AWS Credential Daemon (credsd) を紹介します。サインイン方法を変えずに認証情報をハードウェアで保護して封印し、短期間有効なセッションを払い出す仕組みを解説します。あわせて、プレビュー中の AWS CLI 統合機能を使った移行手順と、Strands Box と組み合わせて AI エージェントを安全に実行する方法も説明します。",
+          "categories": [
+            "Announcements",
+            "Foundational (100)",
+            "Security, Identity, & Compliance",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "AWS IAM が AI エージェントとワークロードごとに一意のアイデンティティを付与する機能を提供開始 (プレビュー)",
+          "link": "https://aws.amazon.com/jp/blogs/news/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+          "published": "2026-12-07T00:04:12+00:00",
+          "summary": "AWS IAM の新機能「IAM エージェントおよびワークロードアイデンティティ」(プレビュー) を紹介します。AI エージェントを含む各ワークロードに一意のアイデンティティを付与できます。AWS STS は、Amazon EKS などのサービスから受け取った構成証明情報を検証してから、有効期間の短い認証情報を発行します。これにより、長期間有効なシークレットを置き換えられます。プロバイダー、テンプレート、構成証明ポリシーの仕組みを説明します。さらに、Amazon S3 へのアクセス、SaaS API への接続、相互 TLS によるオンプレミスのサービスへの接続という 3 つのアーキテクチャ例も解説します。",
+          "categories": [
+            "Announcements",
+            "AWS Identity and Access Management (IAM)",
+            "Security, Identity, & Compliance",
+            "AWS IAM",
+            "Security Blog"
+          ]
+        },
         {
           "title": "AWS が新たな調査で明らかにした、脅威アクターの標的として最も急増する AI システム",
           "link": "https://aws.amazon.com/jp/blogs/news/aws-madpot-ai-threat-intelligence/",
@@ -547,39 +583,6 @@
             "Development",
             "利用事例",
             "業界・目的別の生成 AI ユースケース"
-          ]
-        },
-        {
-          "title": "Amazon Ergo が Kiro で利用可能に",
-          "link": "https://aws.amazon.com/jp/blogs/news/ergo/",
-          "published": "2026-12-03T04:31:53+00:00",
-          "summary": "ソフトウェアエンジニアリングとエージェントワークフロー向けのオープンウェイトモデル Amazon Ergo が、Kiro の有料プラン向けに実験的モデルとして提供開始されました。400 トークン/秒超の高速な応答、タスクあたりの低コスト、100 万トークンのコンテキストウィンドウが特長です。得意な用途、提供状況、クレジット乗数 1.2 倍、利用開始の手順を紹介します。",
-          "categories": [
-            "Developer Tools",
-            "Kiro"
-          ]
-        },
-        {
-          "title": "AWS と Anthropic がパートナーシップ拡大でより多くの組織の AI 活用拡大を支援",
-          "link": "https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/",
-          "published": "2026-12-02T18:09:14+00:00",
-          "summary": "AWS と Anthropic は、協業の拡大を発表しました。AWS AI Factories により、Amazon Bedrock を通じて Claude モデルをお客様自身のデータセンター内で初めて利用できるようになりました。データ主権や規制要件に対応しながら、オンプレミスで推論を実行できます。また、プレビュー版として提供が始まった Claude Managed Agents for Amazon Bedrock では、AWS のセキュリティおよび制御機能の下でエージェントを構築できます。Claude のオンプレミス導入を検討する Akbank、Forlex、Petrobras の声も紹介します。",
-          "categories": [
-            "Security, Identity, & Compliance",
-            "Artificial Intelligence",
-            "aws",
-            "Innovation",
-            "re:invent",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "AWS はエージェント時代の分析に向けて DuckDB を全面採用",
-          "link": "https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/",
-          "published": "2026-12-02T08:48:02+00:00",
-          "summary": "AI エージェントがデータを最も多く使う利用者になりつつある中、AWS は分析サービスを DuckDB で作り変えます。DuckDB を搭載した Amazon Athena はクエリを最大 2 倍速く実行し、100 GB 以上のクエリでコストを最大 50% 削減します。DuckDB は今後 Amazon EMR と Amazon Redshift にも導入されます。",
-          "categories": [
-            "Artificial Intelligence"
           ]
         }
       ]
