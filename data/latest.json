@@ -1,9 +1,140 @@
 {
-  "generated_at": "2026-12-07T03:23:28.269622+00:00",
+  "generated_at": "2026-12-08T07:38:41.202327+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "items": [
+        {
+          "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+          "published": "2026-12-07T22:21:00+00:00",
+          "summary": "<p>Amazon Managed Streaming for Apache Kafka (<a href=\"https://aws.amazon.com/msk/features/express-brokers-for-amazon-msk/\">Amazon MSK</a>) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consumed by downstream applications.</p> \n<p>MSK Express Brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard Brokers running Apache Kafka. With this launch, customers can now use Kafka Streams applications on Express to purge processed data from repartition topics. These applications can clean up that data as required, preventing unnecessary data accumulation and storage charges.</p> \n<p>DeleteRecords API support is available for new and existing clusters in all <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where Express brokers are available, at no additional cost. You can use the API through existing Kafka tools, including kafka-delete-records.sh. To learn more, see the <a href=\"https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html\">Amazon MSK Developer Guide</a>.</p>",
+          "categories": [
+            "general:products/aws-govcloud-us,general:products/amazon-msk,marketing:marchitecture/analytics"
+          ]
+        },
+        {
+          "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+          "published": "2026-12-07T20:00:00+00:00",
+          "summary": "<p>Today, AWS announced a new <a href=\"https://aws.amazon.com/directconnect\">AWS Direct Connect</a> location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio.&nbsp;From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available.</p> \n<p>Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can provide a more consistent network experience than the public internet.</p> \n<p>For more information on the over 150 Direct Connect locations worldwide, visit the <a href=\"https://aws.amazon.com/directconnect/locations/\">locations</a> section of the Direct Connect <a href=\"https://aws.amazon.com/directconnect\">product detail pages</a>. Or, visit our <a href=\"https://aws.amazon.com/directconnect/getting-started/\">getting started</a> page to learn more about how to purchase and deploy Direct Connect.</p>",
+          "categories": [
+            "general:products/aws-direct-connect,marketing:marchitecture/networking-and-content-delivery"
+          ]
+        },
+        {
+          "title": "AWS Quick introduces usage datasets for organization-wide observability",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+          "published": "2026-12-07T19:00:00+00:00",
+          "summary": "<p>AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours are consumed by service, and how users rate responses. This gives organizations the visibility they need for usage reporting, resource planning, and internal cost allocation.</p> \n<p>A guided, open source setup script delivers Quick usage logs to an Amazon S3 bucket in the customer's AWS account. The script creates four Quick datasets for chat activity, agent hours, feedback, and index usage, and an optional starter dashboard with daily refresh. Administrators can ask questions about usage in natural language in Quick chat or explore the dashboard. Only the dataset owner can view the data until the datasets and dashboard are shared with authorized users and groups.</p> \n<p>Additional setup scripts extend the datasets with Kiro per-user activity reports and organizational attributes from AWS IAM Identity Center. Organizations can view Quick and Kiro adoption together and analyze Quick usage by division, department, and cost center.</p> \n<p>Usage datasets are available for Quick Enterprise and Professional subscriptions in all AWS Regions where AWS Quick is available. Standard charges apply for Amazon Athena, Amazon S3, Amazon CloudWatch Logs, and SPICE capacity. To get started, read the <a href=\"https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/\">blog post</a> or visit the <a href=\"https://github.com/aws-samples/sample-amazon-quick-suite-knowledge-hub/tree/dbcf6a2eaa4bea70f497aaf721a125b0a0c2f3ab/infrastructure/quick-usage-analytics\">setup guide on GitHub</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/artificial-intelligence,marketing:marchitecture/business-productivity,general:products/aiml"
+          ]
+        },
+        {
+          "title": "AWS HealthOmics now supports up to 60K run parameters",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+          "published": "2026-12-07T17:34:00+00:00",
+          "summary": "<p>AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets you process large cohorts and population-scale studies in a single run, without splitting inputs across multiple runs or restructuring your workflow. <a href=\"https://aws.amazon.com/healthomics/\">AWS HealthOmics</a> is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.</p> \n<p>Inline run parameters are limited to 256 KB, which constrains runs that list hundreds or thousands of input files. With this launch, you can store your parameters in a JSON file in Amazon S3 and reference that file when you start a run. A parameters file can reference up to 60,000 Amazon S3 URIs across up to 100 buckets and works with Nextflow, WDL, and CWL workflows. HealthOmics validates the file before any tasks start, so you can catch input errors early and avoid wasted compute.</p> \n<p>Run parameters by reference is now available in all regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To get started, see <a href=\"https://docs.aws.amazon.com/omics/latest/dev/workflows-run-inputs.html#run-parameters-uri\">Specify run parameters by reference</a> in the AWS HealthOmics User Guide.</p>",
+          "categories": [
+            "marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "AWS HealthOmics now supports runtime Nextflow configuration",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+          "published": "2026-12-07T17:30:00+00:00",
+          "summary": "<p>AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives at run time. With runtime Nextflow configuration, you can iterate faster and adapt a single Nextflow workflow to different datasets, cost targets, and operational requirements. <a href=\"https://aws.amazon.com/healthomics/\">AWS HealthOmics</a> is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.&nbsp;</p> \n<p>With runtime Nextflow configuration, you can provide a Nextflow configuration at run time that overrides matching settings in your workflow definition. You can tune execution behavior across runs without creating new workflow versions including retry behavior for transient failures, per task resource allocations such as CPU, disk, and memory, and process directives that shape how individual tasks run. You can also quickly adopt new HealthOmics capabilities such as ephemeral disk size and resource fallback as they become available, all from runtime configuration instead of editing your workflow definition.</p> \n<p>Runtime Nextflow configuration is now available in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, visit the <a href=\"https://docs.aws.amazon.com/omics/latest/dev/workflow-definition-nextflow.html#nextflow-runtime-config\">Nextflow specifics</a> documentation.&nbsp;</p>",
+          "categories": [
+            "marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+          "published": "2026-12-07T17:00:00+00:00",
+          "summary": "<p>Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes. <a href=\"https://aws.amazon.com/healthomics/\">AWS HealthOmics</a> is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.</p> \n<p>By default, HealthOmics organizes run outputs under additional prefixes, including a run identifier, within the Amazon S3 output URI you specify when you start a run. This prevents runs that share the same output URI from overwtiting one another.'s outputs. With custom output prefixes, you can choose to omit these default prefixes, so outputs land exactly where your pipelines and analysis tools expect them.&nbsp;</p> \n<p>Custom output prefixes is available across all three supported workflow languages: Nextflow, WDL, and CWL and in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, visit the <a href=\"https://docs.aws.amazon.com/omics/latest/dev/workflows-run-outputs.html\">AWS HealthOmics run outputs</a> documentation.</p>",
+          "categories": [
+            "marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "Introducing the new Amazon Bedrock console",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+          "published": "2026-12-07T15:43:00+00:00",
+          "summary": "<p>Today, <a href=\"https://aws.amazon.com/bedrock/?trk=d8ec3b19-0f37-4f8c-8c12-189f913e205c&amp;sc_channel=el\">Amazon Bedrock</a> introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one streamlined workflow, so you can find the right model and move quickly from evaluation to production.</p> \n<p>Start in the model catalog to discover the latest frontier and open-weight models from leading providers, then compare them in Workbench before writing code. When you're ready to build, connect your application through the Anthropic- and OpenAI-compatible APIs you already use, or through Amazon Bedrock's Converse and InvokeModel APIs. As your applications grow, monitor usage across your account from the dashboard and turn on model invocation logging to record requests for more details.</p> \n<p>The new console is now available in all commercial AWS Regions. To get started, open the <a href=\"http://us-east-1.console.aws.amazon.com/bedrock-runtime/\">Amazon Bedrock console</a>.</p>",
+          "categories": []
+        },
+        {
+          "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+          "published": "2026-12-07T15:11:00+00:00",
+          "summary": "<p>Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You can now add web grounding to applications you run on bedrock-runtime, without switching endpoints, and use it with cross-Region inference to route requests across AWS Regions for higher throughput. Web Search is a built-in, server-side tool that performs web search entirely within AWS, maintaining data residency within your secured AWS environment with zero data egress. It includes domain filtering and user location, and supports English, Spanish, French, German, Italian, and Japanese.</p> \n<p>Web Search combines an Amazon-operated web index of tens of billions of continually refreshed documents with a knowledge graph of verified facts. It returns semantic snippets instead of raw pages, so results fit efficiently in the model's context window with low latency. With one tool added to your OpenAI Responses API request, Bedrock handles the search server-side and returns a grounded response with citations.</p> \n<p>Web Search on bedrock-runtime is generally available today&nbsp; through US and Global cross-Region inference profiles. Authorization, tool invocation, and AWS CloudTrail logging stay in your source Region. Model inference runs in a Region that your selected inference profile allows. To get started, see the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/web-search.html\">Amazon Bedrock User Guide</a>. For cost details, visit the <a href=\"https://aws.amazon.com/bedrock/pricing/\">Amazon Bedrock pricing page</a>.</p>",
+          "categories": []
+        },
+        {
+          "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+          "published": "2026-12-07T14:35:00+00:00",
+          "summary": "<p>Durability for Amazon ElastiCache for Valkey is&nbsp;now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resiliency needs of the AWS European Sovereign Cloud.</p> \n<p>ElastiCache durability stores your data in a Multi-AZ transactional log, which supports fast failover, recovery, and node restarts. You can choose from two write options. Synchronous writes persist data across at least two Availability Zones before responding to the client, providing zero data loss with single-digit millisecond write latency. Asynchronous writes persist data after responding to the client, keeping microsecond write latency at no additional cost. With asynchronous writes, up to 10 seconds of uncommitted data could be lost in a rare failure. Both options keep microsecond read latency. Customers can use durability for workloads such as long-term memory for AI agents, agent workflow state, retrieval-augmented generation (RAG) knowledge bases, payment tokenization, and real-time inventory management.</p> \n<p>Durability is supported for Valkey 9.0 and newer. You can enable it when you create a new cluster through the AWS Management Console, AWS SDK, or AWS CLI. To learn more, see the &nbsp;<a href=\"https://docs.aws.eu/esc/latest/userguide/elasticache.html\">ElastiCache durability documentation&nbsp;</a> and &nbsp;<a href=\"https://www.aws.eu/elasticache/pricing/\">Amazon ElastiCache pricing&nbsp;</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/databases,general:products/amazon-elasticache"
+          ]
+        },
+        {
+          "title": "Amazon Connect Customer now supports multilingual conversational analytics",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+          "published": "2026-12-07T08:00:00+00:00",
+          "summary": "<p>Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment analysis and redaction, are applied per language where available, and the summary is generated in the most spoken language.</p> \n<p>The set of languages is configured in a single flow block, eliminating the need for conditional logic or multiple flow blocks. For example, a flow can start by enabling conversational analytics, then provide customers with a greeting and a choice of language. Conversational analytics seamlessly transitions across the language choice and continues tracking language switches throughout the interaction.</p> \n<p>To learn more about conversational analytics, see the <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/contact-lens.html\" target=\"_blank\" rel=\"noopener noreferrer\">Connect Customer Administrator Guide</a>. For a list of conversational analytics features by AWS Region, refer to <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#contactlens_region\" target=\"_blank\" rel=\"noopener noreferrer\">Availability of Connect Customer features by Region</a>. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the <a href=\"https://aws.amazon.com/products/connect/customer/\">Amazon Connect Customer website</a>.</p>",
+          "categories": [
+            "general:products/aws-govcloud-us,general:products/amazon-connect"
+          ]
+        },
+        {
+          "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+          "published": "2026-12-07T08:00:00+00:00",
+          "summary": "<p>Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations. Additionally, when automated interactions require human assistance, agents first receive a summary of the AI interaction, helping them understand context immediately and quickly address customer needs.</p> \n<p>To learn more about conversational analytics, see the <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/contact-lens.html\" target=\"_blank\" rel=\"noopener noreferrer\">Connect Customer Administrator Guide</a>. For a list of conversational analytics features by AWS Region, refer to <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#contactlens_region\" target=\"_blank\" rel=\"noopener noreferrer\">Availability of Connect Customer features by Region</a>. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the <a href=\"https://aws.amazon.com/products/connect/customer/\">Amazon Connect Customer website.</a></p>",
+          "categories": [
+            "general:products/aws-govcloud-us,general:products/amazon-connect"
+          ]
+        },
+        {
+          "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
+          "published": "2026-12-07T08:00:00+00:00",
+          "summary": "<p>New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on with AWS services. With seven activities available, choose any five and earn USD $20 for each, up to USD $100 in additional credits, on top of the USD $100 you receive when you sign up..</p>\n<p>In the Amplify activity, you launch a React, Next.js, Astro, or Nuxt app with a managed database and user sign-in. You can deploy from Git, from a zip file, or with an AI agent, and Amplify builds and hosts the app with no servers to manage. In the DynamoDB activity, you create a table and learn the essential settings for a serverless, fully managed NoSQL database.</p>\n<p>The activities are available to new customers on the Free account plan and the Paid account plan. You can find them in the Explore AWS widget on the AWS Console Home dashboard.</p>\n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier-plans-activities.html\" target=\"_blank\">Earning additional credits</a> in the AWS Billing User Guide, or visit <a href=\"https://aws.amazon.com/free/\">AWS Free Tier</a>.</p>",
+          "categories": [
+            "general:products/amazon-dynamodb,marketing:campaign/free-tier,general:products/aws-amplify,general:products/aws-account-billing"
+          ]
+        },
+        {
+          "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
+          "published": "2026-12-07T08:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/iot-core/\">AWS IoT Core</a> now enables you to use <a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-custom-endpoints-configurable.html\" target=\"_blank\">configurable endpoints</a>, including custom domain names, when your devices request temporary credentials from the <a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/authorizing-direct-aws.html\" target=\"_blank\">AWS IoT credential provider</a> to securely call other AWS services. Your devices can now use domains you own for both messaging and credentials, and hence AWS endpoint names need not be hard coded into device firmware. This makes it easier to manage, migrate, and scale your device fleet.</p> \n<p>The AWS IoT credential provider lets devices exchange their X.509 certificates for temporary credentials from <a href=\"https://docs.aws.amazon.com/STS/latest/APIReference/Welcome.html\" target=\"_blank\">AWS Security Token Service</a> (AWS STS). Devices then use these credentials to call AWS services such as <a href=\"https://aws.amazon.com/kinesis/video-streams/\">Amazon Kinesis Video Streams</a>&nbsp;and <a href=\"https://aws.amazon.com/s3/\">Amazon Simple Storage Service</a>. With the new launch, devices can use your own custom domain names to get credentials, the same way they already do for IoT messaging. This keeps your branding consistent and reduces the number of endpoints you configure on each device.</p> \n<p>Configurable endpoint support for AWS IoT credential provider endpoint is available in all AWS Regions where AWS IoT Core is available. AWS IoT credential provider endpoints are supported at no additional charge. For more information, refer to the <a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-domain-configuration-what-is.html\" target=\"_blank\">AWS IoT Core developer guide</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/internet-of-things"
+          ]
+        },
+        {
+          "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
+          "published": "2026-12-07T08:00:00+00:00",
+          "summary": "<p>Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7in-16TB instances offer 16 TiB of DDR5 memory, enabling customers to scale transaction processing throughput in a fast growing data environment.</p> \n<p>U7in-16TB instances provide 896 vCPUs, up to 100 Gbps of Amazon EBS bandwidth for faster data loading and backups, and 200 Gbps of network bandwidth with support for ENA Express. U7i instances are well suited for customers running mission critical in-memory databases such as SAP HANA, Oracle, and SQL Server.</p> \n<p>To learn more about U7i instances, visit the <a href=\"https://aws.amazon.com/ec2/instance-types/u7i/\" target=\"_blank\">Amazon EC2 U7i instances page</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/compute,general:products/amazon-ec2"
+          ]
+        },
+        {
+          "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+          "published": "2026-12-07T08:00:00+00:00",
+          "summary": "<p>Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan.</p>\n<p>With the Japan geographic inference profile, Amazon Bedrock routes requests between the Tokyo and Osaka Regions to help maintain throughput and availability during peak demand, while customer data stays within Japan. This helps organizations with data residency requirements, including those in financial services, healthcare, and the public sector, adopt Claude Sonnet 5.5 for coding, agentic workflows, and knowledge work. Claude Sonnet 5.5 is also available with Global cross-Region inference for workloads that need the highest throughput without geographic constraints.</p>\n<p>To get started, use the inference profile ID jp.anthropic.claude-sonnet-5-5 from Asia Pacific (Tokyo) or Asia Pacific (Osaka). To learn more, see the Claude Sonnet 5.5 <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html\" target=\"_blank\">model card</a> and <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\" target=\"_blank\">regional availability</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
+          ]
+        },
         {
           "title": "AWS Interconnect - last mile is now generally available with Megaport",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
@@ -64,6 +195,15 @@
           ]
         },
         {
+          "title": "AWS Ops Agent integrates with Well-Architected optimization",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+          "published": "2026-12-02T08:00:00+00:00",
+          "summary": "<p>AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.</p> \n<p>It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-to-use AWS Systems Manager (SSM) runbooks to automate supported fixes. You can also upload AWS CloudFormation, Terraform, or AWS Cloud Development Kit (AWS CDK) files to get specific infrastructure as code recommendations. A guided setup simplifies onboarding across your AWS Organization, and you can refresh assessments on demand or on a schedule.&nbsp;</p> \n<p>Share Well-Architected optimization profiles with the teams who act on findings and provide additional context about your applications and workload priorities to get recommendations tailored to how your applications work and what they need most. Export reports to track the impact of your recommendations and share results with leadership.</p> \n<p>For the list of AWS Regions where AWS Ops Agent is available, see the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html?refid=77f1fbea-4ad5-4c1d-b16e-e5634ca5086e\">supported Regions table</a>. Well-Architected optimization is included at no additional cost with Business+, Enterprise and Unified Operations support plans.</p> \n<p>Get started <a href=\"https://us-east-1.console.aws.amazon.com/wellarchitected/home?region=us-east-1#/\">here</a>.</p>",
+          "categories": [
+            "general:products/aiml,general:products/aws-support,general:products/aws-organizations,general:products/aws-systems-manager"
+          ]
+        },
+        {
           "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
           "published": "2026-12-02T08:00:00+00:00",
@@ -79,15 +219,6 @@
           "summary": "<p>AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup.</p> \n<p>For networking (preview), AWS Ops Agent uses automated reasoning to troubleshoot connectivity issues across your accounts and Regions, finds missing or misconfigured firewalls, and recommends ways to improve network resiliency and close monitoring gaps. Available in US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, Stockholm), and Asia Pacific (Mumbai, Singapore, Sydney, Tokyo).</p> \n<p>For AI workload operations, AWS Ops Agent uses skills drawn from over 30,000 real-world support cases to troubleshoot and improve your Amazon Bedrock, Amazon Bedrock AgentCore, and Amazon SageMaker deployments. It checks configuration, permissions, token spend, guardrails, and retrieval quality, and can generate an operational readiness report that ranks gaps by impact.</p> \n<p>For FinOps (preview), AWS Ops Agent answers your cost questions, surfaces rightsizing, idle resource, and Savings Plans recommendations, and investigates cost anomalies. You can set it up once for your entire AWS Organization. Available in US East (N. Virginia).</p> \n<p>For architecture, AWS Ops Agent integrates with Well-Architected optimization to assess your infrastructure and IaC templates against AWS best practices and prioritize fixes by business goals, impact, and effort. Available in all commercial Regions.</p> \n<p>To get started, turn on these capabilities in your Agent Space, or download the AI workload operations skills from the <a href=\"https://aws.github.io/tools-for-devops-agent/\">AWS Ops Agent Tools repository.</a> See all the latest AWS Ops Agent features on the&nbsp;<a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\">release history</a>&nbsp;page.</p>",
           "categories": [
             "marketing:marchitecture/artificial-intelligence"
-          ]
-        },
-        {
-          "title": "AWS Ops Agent integrates with Well-Architected optimization",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.</p> \n<p>It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-to-use AWS Systems Manager (SSM) runbooks to automate supported fixes. You can also upload AWS CloudFormation, Terraform, or AWS Cloud Development Kit (AWS CDK) files to get specific infrastructure as code recommendations. A guided setup simplifies onboarding across your AWS Organization, and you can refresh assessments on demand or on a schedule.&nbsp;</p> \n<p>Share Well-Architected optimization profiles with the teams who act on findings and provide additional context about your applications and workload priorities to get recommendations tailored to how your applications work and what they need most. Export reports to track the impact of your recommendations and share results with leadership.</p> \n<p>For the list of AWS Regions where AWS Ops Agent is available, see the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html?refid=77f1fbea-4ad5-4c1d-b16e-e5634ca5086e\">supported Regions table</a>. Well-Architected optimization is included at no additional cost with Business+, Enterprise and Unified Operations support plans.</p> \n<p>Get started <a href=\"https://us-east-1.console.aws.amazon.com/wellarchitected/home?region=us-east-1#/\">here</a>.</p>",
-          "categories": [
-            "general:products/aiml,general:products/aws-support,general:products/aws-organizations,general:products/aws-systems-manager"
           ]
         },
         {
@@ -177,24 +308,6 @@
           ]
         },
         {
-          "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-          "published": "2026-12-01T16:00:00+00:00",
-          "summary": "<p>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access governed by the AWS identities and permissions you already use.&nbsp;</p> \n<p>With Claude Managed Agents, you can automate work such as&nbsp;modernizing legacy systems, managing security incidents, running research experiments, or gathering audit evidence, while keeping the controls you already rely on. Your data is encrypted at rest, and your agents' tools and code run in your own AWS account. You control access to each agent and session with AWS Identity and Access Management (IAM), and you can audit and trace activity with AWS CloudTrail and Amazon CloudWatch.&nbsp;</p> \n<p>Claude Managed Agents for Amazon Bedrock is available in 14 AWS Regions across North America, South America, Europe, and Asia Pacific. There's no additional charge for Claude Managed Agents: you pay only for the Claude models and AWS resources your agents use. Claude Managed Agents is Third-Party Content provided by Anthropic, and your use of it is subject to the same terms that apply to your use of Anthropic models on Amazon Bedrock.&nbsp;</p> \n<p>To get started, go to the Amazon Bedrock console or use the Anthropic SDK. To learn more, including the full list of supported Regions, see the<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html\"> documentation</a>.&nbsp;</p>",
-          "categories": [
-            "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
-          ]
-        },
-        {
-          "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
-          "published": "2026-12-01T16:00:00+00:00",
-          "summary": "<p>Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows, making costs difficult to predict. AgentCore now provides near-real-time cost estimates across agents, sessions, and AWS accounts, helping teams manage spending as they scale from pilot to production.</p> \n<p>&nbsp;<br> AWS Agent Registry gives teams a single view of agent cost and usage across AWS accounts, available in preview for agents on AgentCore Runtime. AgentCore Observability cost visibility (also in preview) shows estimated costs by session, trace, and span, with a breakdown by model inference, compute, memory, gateway, and tools. Builders can also set Amazon CloudWatch alarms for cost thresholds and proactive monitoring.&nbsp;<br> &nbsp;</p> \n<p>Cost visibility in AgentCore Observability is available in US West (Oregon), US East (N. Virginia), and US East (Ohio). Alongside cost visibility, AgentCore Evaluations is also reducing prices for Built-in evaluators by 10x, and custom evaluators by 3x, so teams can evaluate every session without trade-off. Fleet-level cost visibility in AWS Agent Registry is available in preview in the following regions US West (Oregon), US East (N. Virginia), and US East (Ohio).</p> \n<p>&nbsp;<br> To learn more, see the <a href=\"https://docs.aws.amazon.com/agent-registry/\">AWS Agent Registry documentation</a> and <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/\">AgentCore documentation</a>. To learn about pricing, visit <a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\">AgentCore pricing</a>..</p>",
-          "categories": [
-            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
-          ]
-        },
-        {
           "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
           "published": "2026-12-01T16:00:00+00:00",
@@ -217,6 +330,24 @@
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
           "published": "2026-12-01T16:00:00+00:00",
           "summary": "<p>Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant packaging it yourself and setting up the AWS resources by hand. With the AgentCore CLI, you can create an agent project that runs in a Box from the start, test it locally under the same policy it will use in production, and deploy it to AgentCore&nbsp;runtime in a few commands.</p> \n<p>Agents get layered isolation. Each session runs in its own microVM, and inside it Strands Box checks every file path, command, HTTP request and MCP tool call against your policy, taking into account what the agent has already done. Allowed requests leave through AgentCore&nbsp;gateway, which adds tool credentials from AgentCore&nbsp;identity, so the agent never holds them. For production agents, you can also place the runtime in a VPC with no internet route. Box records every allow and deny decision in Amazon CloudWatch Logs.</p> \n<p>Strands Box on AgentCore runtime is available in the AWS Regions listed in<a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html\"> Supported AWS Regions</a>.&nbsp;To learn more, see the <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html\">AgentCore Runtime documentation</a>&nbsp;and the Strands Box quickstart. For pricing, visit <a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\">AgentCore pricing.</a></p>",
+          "categories": [
+            "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+          "published": "2026-12-01T16:00:00+00:00",
+          "summary": "<p>Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows, making costs difficult to predict. AgentCore now provides near-real-time cost estimates across agents, sessions, and AWS accounts, helping teams manage spending as they scale from pilot to production.</p> \n<p>&nbsp;<br> AWS Agent Registry gives teams a single view of agent cost and usage across AWS accounts, available in preview for agents on AgentCore Runtime. AgentCore Observability cost visibility (also in preview) shows estimated costs by session, trace, and span, with a breakdown by model inference, compute, memory, gateway, and tools. Builders can also set Amazon CloudWatch alarms for cost thresholds and proactive monitoring.&nbsp;<br> &nbsp;</p> \n<p>Cost visibility in AgentCore Observability is available in US West (Oregon), US East (N. Virginia), and US East (Ohio). Alongside cost visibility, AgentCore Evaluations is also reducing prices for Built-in evaluators by 10x, and custom evaluators by 3x, so teams can evaluate every session without trade-off. Fleet-level cost visibility in AWS Agent Registry is available in preview in the following regions US West (Oregon), US East (N. Virginia), and US East (Ohio).</p> \n<p>&nbsp;<br> To learn more, see the <a href=\"https://docs.aws.amazon.com/agent-registry/\">AWS Agent Registry documentation</a> and <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/\">AgentCore documentation</a>. To learn about pricing, visit <a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\">AgentCore pricing</a>..</p>",
+          "categories": [
+            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
+          ]
+        },
+        {
+          "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+          "published": "2026-12-01T16:00:00+00:00",
+          "summary": "<p>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access governed by the AWS identities and permissions you already use.&nbsp;</p> \n<p>With Claude Managed Agents, you can automate work such as&nbsp;modernizing legacy systems, managing security incidents, running research experiments, or gathering audit evidence, while keeping the controls you already rely on. Your data is encrypted at rest, and your agents' tools and code run in your own AWS account. You control access to each agent and session with AWS Identity and Access Management (IAM), and you can audit and trace activity with AWS CloudTrail and Amazon CloudWatch.&nbsp;</p> \n<p>Claude Managed Agents for Amazon Bedrock is available in 14 AWS Regions across North America, South America, Europe, and Asia Pacific. There's no additional charge for Claude Managed Agents: you pay only for the Claude models and AWS resources your agents use. Claude Managed Agents is Third-Party Content provided by Anthropic, and your use of it is subject to the same terms that apply to your use of Anthropic models on Amazon Bedrock.&nbsp;</p> \n<p>To get started, go to the Amazon Bedrock console or use the Anthropic SDK. To learn more, including the full list of supported Regions, see the<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html\"> documentation</a>.&nbsp;</p>",
           "categories": [
             "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
           ]
@@ -310,145 +441,99 @@
           "categories": [
             "marketing:marchitecture/business-productivity,marketing:marchitecture/artificial-intelligence"
           ]
-        },
-        {
-          "title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and which can wait.</p>\n<p>Continuum delivers security where code is written, inside Codex. Developers with AWS Continuum access can bring a finding and the evidence behind it into Codex through Daybreak. Continuum uses evidence from your AWS environment, including network paths and access policies, to confirm real exposure and prioritize vulnerabilities by business impact. Teams stop chasing noise and focus on the issues that count. When Continuum proposes a patch, Codex can adapt it to the affected code, build the code, and run existing tests to confirm the patch closes the vulnerability and preserves expected behavior before merge.</p>\n<p>For the AWS Regions where AWS Continuum is available, see the <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\">AWS Region table</a>. To learn more, visit the <a href=\"https://aws.amazon.com/continuum/\" target=\"_blank\">AWS Continuum product page</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/developer-tools,marketing:marchitecture/security-identity-and-compliance,https://staging.prod.website.marketing.aws.dev/continuum/"
-          ]
-        },
-        {
-          "title": "AWS Greenlight (Preview)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<div class=\"OutlineElement Ltr SCXW148655082 BCX2\" style=\"direction: ltr;\">\n <p class=\"Paragraph SCXW148655082 BCX2\" style=\"font-weight: normal; font-style: normal; vertical-align: baseline; background-color: transparent; color: windowtext; text-align: left; margin: 0.0px 0.0px 13.3333px; padding-left: 0.0px; padding-right: 0.0px; text-indent: 0.0px;\"><span data-contrast=\"auto\" style=\"font-size: 11.0pt; line-height: 20.7px; font-family: Calibri , Calibri_EmbeddedFont , Calibri_MSFontService , sans-serif;\" class=\"TextRun SCXW148655082 BCX2\"><span class=\"NormalTextRun SCXW148655082 BCX2\">Today, AWS announced the preview of AWS Greenlight, a new automated reasoning service that keeps your agent within bounds and on task, so you can trust it with complex work. It's for builders who want their agents to do more without a person approving every step. The rules an agent needs are spread across regulations, procedures, and your experts' knowledge. Greenlight drafts them for you to review, infers the ones no one wrote down from your agent's traces, and starts each agent from a safe default setup with only the tools and network access you approve.</span></span><span class=\"EOP Selected SCXW148655082 BCX2\" style=\"font-size: 11.0pt; line-height: 20.7px; font-family: Calibri , Calibri_EmbeddedFont , Calibri_MSFontService , sans-serif;\" data-ccp-props=\"{}\"></span></p> \n</div> \n<div class=\"OutlineElement Ltr SCXW148655082 BCX2\" style=\"direction: ltr;\">\n <p class=\"Paragraph SCXW148655082 BCX2\" style=\"font-weight: normal; font-style: normal; vertical-align: baseline; background-color: transparent; color: windowtext; text-align: left; margin: 0.0px 0.0px 13.3333px; padding-left: 0.0px; padding-right: 0.0px; text-indent: 0.0px;\"><span data-contrast=\"auto\" style=\"font-size: 11.0pt; line-height: 20.7px; font-family: Calibri , Calibri_EmbeddedFont , Calibri_MSFontService , sans-serif;\" class=\"TextRun SCXW148655082 BCX2\"><span class=\"NormalTextRun SCXW148655082 BCX2\">AWS has used automated reasoning for more than a decade to prove that AWS Identity and Access Management (IAM), Amazon VPC, and other critical systems work as intended. Greenlight applies it to agents to find gaps and conflicts in your rules, including combinations of access that could lead to unintended action. Approved rules are enforced outside the agent, with deterministic checks on every action before it runs. That means you can let a customer service agent issue refunds, knowing it will complete the required checks first. As your agent takes on new tools and data, Greenlight proposes updated rules from its latest traces, so you can give it more complex work over time.</span></span><span class=\"EOP Selected SCXW148655082 BCX2\" style=\"font-size: 11.0pt; line-height: 20.7px; font-family: Calibri , Calibri_EmbeddedFont , Calibri_MSFontService , sans-serif;\" data-ccp-props=\"{}\"></span></p> \n</div> \n<div class=\"OutlineElement Ltr SCXW148655082 BCX2\" style=\"direction: ltr;\">\n <p class=\"Paragraph SCXW148655082 BCX2\" style=\"font-weight: normal; font-style: normal; vertical-align: baseline; background-color: transparent; color: windowtext; text-align: left; margin: 0.0px 0.0px 13.3333px; padding-left: 0.0px; padding-right: 0.0px; text-indent: 0.0px;\"><span data-contrast=\"auto\" style=\"font-size: 11.0pt; line-height: 20.7px; font-family: Calibri , Calibri_EmbeddedFont , Calibri_MSFontService , sans-serif;\" class=\"TextRun SCXW148655082 BCX2\"><span class=\"NormalTextRun SCXW148655082 BCX2\">Greenlight is available in preview as a power for Kiro and plugin for Claude Code, and Codex. It deploys policies to Amazon Bedrock AgentCore Gateway and Strands Box. You can use Greenlight in the following AWS Regions: US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Frankfurt), Europe (Ireland), Europe (Stockholm), and Asia Pacific (Sydney).</span></span><span class=\"EOP Selected SCXW148655082 BCX2\" style=\"font-size: 11.0pt; line-height: 20.7px; font-family: Calibri , Calibri_EmbeddedFont , Calibri_MSFontService , sans-serif;\" data-ccp-props=\"{}\"></span></p> \n</div> \n<div class=\"OutlineElement Ltr SCXW148655082 BCX2\" style=\"direction: ltr;\">\n <p class=\"Paragraph SCXW148655082 BCX2\" style=\"font-weight: normal; font-style: normal; vertical-align: baseline; background-color: transparent; color: windowtext; text-align: left; margin: 0.0px 0.0px 13.3333px; padding-left: 0.0px; padding-right: 0.0px; text-indent: 0.0px;\"><span data-contrast=\"auto\" style=\"font-size: 11.0pt; line-height: 20.7px; font-family: Calibri , Calibri_EmbeddedFont , Calibri_MSFontService , sans-serif;\" class=\"TextRun SCXW148655082 BCX2\"><span class=\"NormalTextRun SCXW148655082 BCX2\">To learn more, see the </span></span><a class=\"Hyperlink SCXW148655082 BCX2\" style=\"text-decoration: none; color: inherit;\" target=\"_blank\"><u><span class=\"NormalTextRun SCXW148655082 BCX2\"></span></u></a><u><a href=\"http://aws.amazon.com/greenlight\">Greenlight product page</a></u><span data-contrast=\"auto\" style=\"font-size: 11.0pt; line-height: 20.7px; font-family: Calibri , Calibri_EmbeddedFont , Calibri_MSFontService , sans-serif;\" class=\"TextRun SCXW148655082 BCX2\"><span class=\"NormalTextRun SCXW148655082 BCX2\">. To get started, see the <a href=\"https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html\">Greenlight Getting Started Guide</a></span></span><span class=\"EOP Selected SCXW148655082 BCX2\" style=\"font-size: 11.0pt; line-height: 20.7px; font-family: Calibri , Calibri_EmbeddedFont , Calibri_MSFontService , sans-serif;\" data-ccp-props=\"{}\">.</span></p> \n</div> \n<p>&nbsp;</p>",
-          "categories": []
-        },
-        {
-          "title": "AWS Context is now generally available",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can validate and rely on. AWS Context connects to your data and knowledge where they already live, including AWS Glue Data Catalog, Amazon S3, Amazon Redshift, Amazon Aurora, Amazon RDS, Amazon DynamoDB, SharePoint, Google Drive, Confluence, Salesforce and more. It builds a context graph that maps your business: what your terms mean, how your numbers are calculated, and which rules apply. Any agent can connect through MCP tools to search the graph, retrieve from multiple sources, and query data directly, including agents built with Amazon Bedrock AgentCore, AWS Quick, AWS Strands, Claude Code, Kiro, and more.</p>\n<p>AWS Context improves with every use. Your team can add data dictionaries, query examples, and retrieval instructions. Curation policies with human review decide which changes agents can use. Evaluation tests let you validate quality of the context. Agents can access only the information their users are allowed to see, and every answer shows which data and documents it came from, so audit and compliance teams can retrace any answer from start to finish. Ontologies, learning from agent feedback, and connections to Amazon SageMaker AI, AWS Streaming services, Databricks, Snowflake and more are available in preview.</p>\n<p>AWS Context is generally available in the US East (N. Virginia), US West (Oregon), and Europe (Ireland) AWS Regions. To get started, access AWS Context in the AWS Management Console and integrate it with your agents using the AWS Context MCP tools. There is no additional charge to create and store context graphs for eligible first-party AWS data and analytics services. For more information, visit <a href=\"https://aws.amazon.com/data/context\" target=\"_blank\">https://aws.amazon.com/data/context</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/artificial-intelligence,general:products/amazon-s3,general:products/amazon-bedrock,general:products/aws-glue"
-          ]
-        },
-        {
-          "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. Smart routing in Amazon Bedrock sends each request to the best-fit model, so you pay for the intelligence each task needs.</p> \n<p>With Amazon Bedrock Gateway, you connect your identity provider, such as Okta or Microsoft Entra ID, or use AWS Identity and Access Management (IAM), and point your applications and coding tools at a gateway. The gateway routes each request to Amazon Bedrock models or to supported external providers using your own credentials. It ties each request to the person or application that sent it, controls which models each user and group can access, and enforces daily, weekly, or monthly dollar limits. Administrators can also define fallback models for when a model is unavailable. Each request is recorded in your Amazon S3 bucket with the caller, model, and cost. You can also use Amazon CloudWatch, OpenTelemetry, and AWS CloudTrail for observability. AWS manages the gateway's infrastructure, scaling, and availability. For Amazon Bedrock models, your prompts stay within AWS.</p> \n<p>Always using the most capable model is simple but expensive. With smart routing, complex tasks go to frontier models, and simpler ones to lower-cost models. There are no routing rules to build or maintain. Early results show smart routing delivers comparable quality at 40 to 50% lower inference cost than always using the most capable model in the family. Create a router with the models you choose, then run it in shadow mode on live traffic to see its choices and projected savings before you switch.</p> \n<p>Amazon Bedrock Gateway and smart routing are available in preview for select customers. For more details and to request enrollment for the preview, visit the <a href=\"https://aws.amazon.com/bedrock/gateway/\">Bedrock Gateway</a> and the <a href=\"https://aws.amazon.com/bedrock/smart-routing/\">smart routing</a> product pages.</p>",
-          "categories": [
-            "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
-          ]
-        },
-        {
-          "title": "Amazon EKS announces support for agent and workload identity (Preview)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>Today, <a href=\"https://aws.amazon.com/eks/\">Amazon Elastic Kubernetes Service (Amazon EKS)</a> announces support for agent and workload identity from <a href=\"https://aws.amazon.com/iam/\">AWS Identity and Access Management (IAM)</a>, in preview. An IAM role controls what a pod can access in AWS. Now Amazon EKS Pod Identity also gives each agent or workload its own verifiable identity. That identity stays with the workload regardless of which role it uses. So you can grant access to a specific workload and audit its activity against a single identity, both inside and outside AWS.</p>\n<p>With agent and workload identity, you define identities in the context of your own business, using names you choose. Identities are compliant with the Secure Production Identity Framework for Everyone (SPIFFE) standard. AWS issues each identity only after Amazon EKS verifies the pod that requests it. Workloads receive short-lived credentials, including JSON Web Tokens (JWTs) and X.509 certificates, that renew automatically. Workloads use them for identity-based access control in AWS, mutual authentication with other workloads, and authentication to your APIs and third-party services without stored secrets.</p>\n<p>To get started, set up agent and workload identity in IAM, then enable it in Amazon EKS Pod Identity through the Amazon EKS console, AWS CLI, Amazon EKS API, or AWS CloudFormation.</p>\n<p>Agent and workload identity on Amazon EKS is available at no additional charge in all commercial AWS Regions except Middle East (Bahrain) and Middle East (UAE). To learn more, see the <a href=\"https://docs.aws.amazon.com/eks/latest/userguide/pod-identity-workload-identity.html\" target=\"_blank\">Amazon EKS User Guide</a> and the <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/iam-for-agents.html\" target=\"_blank\">IAM for agents</a> documentation.</p>",
-          "categories": [
-            "marketing:marchitecture/containers,general:products/aws-iam,marketing:marchitecture/security-identity-and-compliance,general:products/amazon-eks"
-          ]
-        },
-        {
-          "title": "Introducing AWS Continuum web app (Gated Preview)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools.</p> \n<p>With the Continuum web app, you can ask security questions in natural language, review findings in the context of your environment, and explore recommended fixes. It combines findings from Continuum for code vulnerabilities, penetration testing, software supply chain, agents, and threats, along with findings from AWS Security Hub. Each finding comes with the evidence behind it, so your team understands why a risk matters and can act on it within the guardrails you define.</p> \n<p>You can access the Continuum web app through a dedicated URL and sign in with your single sign-on credentials. It is available in gated preview in the US East (N. Virginia), US West (Oregon), Europe (Frankfurt), and Europe (Ireland) AWS Regions. To learn more, visit the <a href=\"https://aws.amazon.com/continuum/\">AWS Continuum product page</a>. To request access, visit the <a href=\"https://pages.awscloud.com/continuum-Preview.html\">AWS Continuum preview page</a>.</p>",
-          "categories": [
-            "general:products/aws-security-hub,marketing:marchitecture/security-identity-and-compliance,https://staging.prod.website.marketing.aws.dev/continuum/"
-          ]
-        },
-        {
-          "title": "​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>​​​​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances are now available in preview for iOS and macOS developers. These instances, built on Apple M6 and M5 Pro chips, deliver performance improvements for application builds, testing, CI/CD pipelines, and AI coding agents.​​​​​​</p> \n<p>​​​​​​​​​​Amazon EC2 M6 Mac instances are powered by the Apple M6 chip with a 12-core CPU, 12-core GPU, and 32GB of unified memory, offering up to 34% better application build performance compared to Amazon EC2 M4 Mac instances. Amazon EC2 M5 Pro Mac instances are powered by the Apple M5 Pro chip with an 18-core CPU, 20-core GPU, and 64GB of unified memory, offering up to 22% better application build performance compared to Amazon EC2 M4 Pro Mac instances.​​​​​​​​​</p> \n<p>​​The preview is available in US East (Ohio). To learn more and sign up for the preview, visit the <a href=\"https://aws.amazon.com/ec2/instance-types/mac/\">Amazon EC2 Mac page</a>.​</p>",
-          "categories": [
-            "general:products/amazon-ec2"
-          ]
-        },
-        {
-          "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA Rubin GPUs. Together, they offer the highest GPU performance in Amazon EC2 for AI training and inference.</p> \n<p>Each P7-VeraRubin UltraServer connects 72 NVIDIA Rubin GPUs in a single NVLink domain, delivering 2.3x the GPU compute and 2.4x the GPU memory bandwidth of P6e-GB300 UltraServers. When deployed as standalone UltraServers, they are ideal for serving multi-trillion-parameter Mixture-of-Experts (MoE) and long-context reasoning models, as well as for fine-tuning large models. When deployed in Amazon EC2 UltraClusters with up to 115.2 Tbps of the latest AWS Elastic Fabric Adapter (EFAv5) scale-out networking bandwidth per UltraServer, they are well-suited for pretraining and serving the largest frontier models across multiple UltraServers.</p> \n<p>Each P7-Rubin instance features 8 NVIDIA Rubin GPUs, delivering 2.6x the GPU compute and 2x the GPU memory bandwidth of P6-B300 instances. P7-Rubin instances are built for reasoning and multimodal inference on models with up to about 1 trillion parameters, as well as for reinforcement learning (RL)-based post-training.</p> \n<p>P7-VeraRubin UltraServers and P7-Rubin instances are powered by the AWS Nitro System, which is designed so that no one, including AWS, can access your workloads. All data, including EFA traffic, is encrypted by default, and the Nitro System can apply updates while systems remain operational, minimizing downtime.</p> \n<p>P7-VeraRubin UltraServers and P7-Rubin instances are now available through <a href=\"https://aws.amazon.com/ec2/capacityblocks/\">Amazon EC2 Capacity Blocks for ML</a>. P7-VeraRubin UltraServers are available in the US East (N. Virginia) Region, and P7-Rubin instances in the US West (Oregon) Region. Both are also available in AWS AI Factories to help meet digital sovereignty needs. To learn more, visit <a href=\"https://aws.amazon.com/ec2/instance-types/p7/\">Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/compute,marketing:marchitecture/artificial-intelligence,general:products/amazon-ec2"
-          ]
-        },
-        {
-          "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your existing IAM roles. The role defines what it can do. The identity shows exactly which agent made each request. You can reference the identity in IAM policies and audit it in AWS CloudTrail.</p>\n<p>With this, you can define identities in the context of your own business, using names you choose. Identities are <a href=\"https://spiffe.io/docs/latest/spiffe-about/overview/\" target=\"_blank\">Secure Production Identity Framework for Everyone (SPIFFE)</a> compliant. AWS issues each identity only after the service running the workload proves what it is. Short-lived credentials, including JSON Web Tokens and X.509 certificates, renew automatically and work with AWS, your APIs, and third-party services. Set up once per account or organization and scale to millions of agents and workloads.</p>\n<p>IAM for agents is a set of capabilities that help you identify, authenticate, and authorize AI agents. Alongside agent and workload identity, it includes <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/\" target=\"_self\">AWS IAM Credential Broker (preview)</a>, which gets agents credentials for external services, and <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/aws-sign-in-ema-idjag/\" target=\"_self\">Enterprise-Managed Authorization for AWS Sign-In</a>, which simplifies agent access to the AWS MCP Server.</p>\n<p>Agent and workload identities work with Amazon Elastic Kubernetes Service (Amazon EKS), Amazon Bedrock AgentCore Runtime, and Amazon Bedrock AgentCore Gateway in all commercial AWS Regions.</p>\n<p>Visit the <a href=\"https://aws.amazon.com/iam/agents/\" target=\"_self\">IAM for agents</a> page and the <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/iam-for-agents.html\" target=\"_blank\">IAM User Guide</a> to learn more.</p>",
-          "categories": [
-            "marketing:marchitecture/security-identity-and-compliance,general:products/amazon-eks,general:products/amazon-bedrock,general:products/aws-identity-and-access-management,marketing:marchitecture/artificial-intelligence"
-          ]
-        },
-        {
-          "title": "​Introducing AWS Continuum for threats (Gated Preview)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>​Today, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines security findings with your infrastructure context to deliver high-fidelity detections, investigate them, and recommend or take response actions within the guardrails you define. Security teams can confirm which threats are real and respond with confidence.</p> \n<p>​Continuum for threats integrates with Amazon GuardDuty, AWS CloudTrail, AWS Config, and customer-provided enrichments to deliver threat detections tailored to your environment. It correlates these signals without needing to build data pipelines and enriches each finding with your cloud infrastructure and business context. It then runs investigations on the short-list of threats and delivers a report explaining what happened, along with a recommended response and the option to take select response actions autonomously. Your team stays in control of every response action. Each response type starts in learn mode, where your team approves each action, and you can move individual response types to enforce mode as your confidence grows. In gated preview, Continuum for threats can quarantine compromised IAM credentials and isolate compromised Amazon EC2 instances. &nbsp;</p> \n<p>​You can use Continuum for threats from the Continuum console or integrated with Claude Code and ChatGPT Codex. It is available in gated preview in the US East (N. Virginia), US West (Oregon), and Europe (Frankfurt) AWS Regions. To learn more, visit the <a href=\"https://aws.amazon.com/continuum/\">AWS Continuum product page</a>. To request access, visit the <a href=\"https://pages.awscloud.com/continuum-Preview.html\">AWS Continuum preview page</a>.</p>",
-          "categories": [
-            "general:products/aws-cloudtrail,general:products/amazon-guardduty,general:products/aws-config,https://staging.prod.website.marketing.aws.dev/continuum/"
-          ]
-        },
-        {
-          "title": "Introducing storage-optimized Amazon EC2 I9g and I9ge instances",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>Announcing the general availability of Amazon EC2 I9g and I9ge, the next generation of storage optimized instances powered by AWS Graviton5 processors and 3rd generation AWS Nitro SSDs. Both I9g and I9ge instances offer up to 25% better compute performance over prior generation storage optimized instances.</p>\n<p>I9g instances deliver up to 45TB of NVMe storage, the highest compute and storage performance per TB among storage optimized instances (up to 100% higher real-time storage performance over prior generation), and the best real-time storage price-performance among major cloud providers. They are purpose-built for workloads where every microsecond of I/O latency matters such as transactional databases, high-speed caches, and real-time analytics. I9ge instances deliver up to 120TB of NVMe storage (up to 20% higher real-time storage performance over prior generation) with the largest capacity, and highest network bandwidth among storage optimized instances. They are designed for throughput-intensive workloads such as data warehousing, distributed filesystems, and large-scale data ingestion.</p>\n<p>Both I9g and I9ge instances offer up to 300Gbps network bandwidth—the highest for any storage optimized instance in AWS—accelerating data movement to GPU instances for AI/ML training and large-scale data transfers. Both instances are built on 6th generation AWS Nitro Cards, which offload virtualization, storage, and networking functions to dedicated hardware and software to enhance performance and security. I9g and I9ge are the first storage optimized instances to offer the Nitro Isolation Engine (NIE), providing customers with transparency and assurance that their data is secure and confidential.</p>\n<p>I9g and I9ge instances are available in US East (N. Virginia) and US West (Oregon) via Savings Plans, Reserved Instances, On-Demand, and Spot instances. To get started, visit the <a href=\"http://aws.amazon.com/ec2/instance-types/i9g\">Amazon EC2 I9g instance page</a>.</p>",
-          "categories": [
-            "general:processor/aws-graviton,general:products/amazon-ec2,marketing:marchitecture/compute,marketing:marchitecture/storage"
-          ]
-        },
-        {
-          "title": "AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>AWS Continuum for penetration testing, formerly AWS Security Agent, now offers continuous penetration testing and threat modeling as generally available. Both capabilities were previously in preview. A new console experience for Continuum for penetration testing is now available in the AWS Continuum console alongside other capabilities like Continuum for code vulnerabilities. Teams can identify and address vulnerabilities earlier in the development lifecycle through automated security testing in CI/CD pipelines and proactive threat modeling from design documents or source code.</p>\n<p>The continuous penetration testing capability runs automated tests at deploy time from your CI/CD pipeline and surfaces findings with remediation guidance directly in pipeline output, helping teams catch security issues before they reach production. The threat modeling capability analyzes design documents or application source code using the STRIDE framework to identify security risks early in development, enabling proactive security and shift-left practices.</p>\n<p>Continuous penetration testing and threat modeling are available in 15 AWS Regions where Continuum for penetration testing is offered. The new Continuum for penetration testing console experience is available in US East (N. Virginia) and US West (Oregon). Continuous penetration testing and threat modeling follow the same pricing as Continuum for penetration testing. For details, see <a href=\"https://aws.amazon.com/continuum/pricing/\">AWS Continuum pricing</a>.</p>\n<p>To learn more, visit the <a href=\"https://aws.amazon.com/continuum/\">AWS Continuum product page</a> and see the <a href=\"https://docs.aws.amazon.com/securityagent/latest/userguide/cicd-pentest.html\" target=\"_blank\">penetration testing documentation</a>.</p>",
-          "categories": [
-            "https://staging.prod.website.marketing.aws.dev/continuum/,general:use-case/security-and-compliance,marketing:marchitecture/security-identity-and-compliance,marketing:marchitecture/developer-tools"
-          ]
-        },
-        {
-          "title": "AWS announces preview of AWS Credential Daemon for on-host credentials management",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>AWS announces the preview of <b>AWS Credential Daemon (credsd)</b>, a new open-source local credential manager that securely seals AWS credentials and third-party secrets under a hardware-backed key in your machine's keystore instead of writing them to plaintext files on disk. With this release, the AWS CLI (in preview) can now securely store your credentials in the daemon, refreshing sessions in the background and vending temporary security credentials on demand without requiring application code changes. You can also integrate AWS Credential Daemon directly with your own local tools and AI agents, or pair it with <a href=\"https://strandsagents.com/box/\">Strands Box</a> to retrieve credentials by name, including third-party secrets, so they are never placed in a sandboxed agent's environment.</p> \n<p>AWS Credential Daemon helps improve security posture and operational efficiency by centralizing credential retrieval logic and reducing the risk of credential exposure. The tool removes plaintext credentials from disk, isolating credential access at the caller level, applying inline scope-down policies so agents and tools receive only short-lived, least-privilege credentials, and providing a local audit log of every credential issuance. The tool also eliminates the need for manual credential rotation processes, reducing operational complexity for customers running hybrid and multi-cloud environments.</p> \n<p>AWS Credential Daemon is available in preview on macOS and Linux as signed release packages (installed directly through the AWS CLI or standalone) and as open-source code under the Apache 2.0 license. To learn more about AWS Credential Daemon and get started, visit the <a href=\"https://github.com/aws/credential-daemon\">project repository on GitHub</a>. For more information about AWS security best practices, see the <a href=\"https://docs.aws.amazon.com/cli/latest/userguide/getting-started-credsd-install.html\">AWS CLI documentation</a>.</p>",
-          "categories": [
-            "general:products/aws-command-line-interface,general:products/aws-iam,marketing:marchitecture/security-identity-and-compliance"
-          ]
-        },
-        {
-          "title": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>​​Starting today, new network-optimized Amazon Elastic Compute Cloud (Amazon EC2) C9gn instances, powered by AWS Graviton5 processors, are available in preview. AWS Graviton5 processors are custom designed by AWS to provide the best price performance for workloads in Amazon EC2. C9gn instances are the first EC2 compute instances to feature AWS Nitro v7 Cards, the next generation of AWS networking technology. They offer up to 600 Gbps of network bandwidth, the highest among network-optimized EC2 instances, along with up to 50% higher packet performance, and up to 25% better compute performance than AWS Graviton4-based C8gn instances.​</p> \n<p>​​​C9gn instances are built on the AWS Nitro System, a collection of hardware and software innovations designed by AWS. The AWS Nitro System enables the delivery of efficient, flexible, and secure cloud services with strong isolation, private networking, and fast local storage. C9gn instances are ideal for network-intensive workloads such as network virtual appliances (next-generation firewalls, load balancers, network proxies, DDoS protection systems), security appliances, real-time analytics, AI/ML data orchestration, and high-performance caches. Larger instance sizes support Elastic Fabric Adapter v5 (EFA) for tightly coupled workloads that need low-latency, high-throughput communication between instances.​​&nbsp;</p> \n<p>​​Amazon EC2 C9gn instances are available in preview in the US East (N. Virginia) Region.​</p> \n<p>To learn more about Amazon EC2 C9gn instances, visit the <a href=\"https://aws.amazon.com/ec2/instance-types/c9g/\">C9g page</a>.&nbsp;</p>",
-          "categories": [
-            "general:processor/aws-graviton,general:products/amazon-ec2,marketing:marchitecture/compute,general:products/elastic-fabric-adapter"
-          ]
-        },
-        {
-          "title": "Introducing memory-optimized Amazon EC2 X9g and X9gd instances",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>AWS is announcing the general availability of new memory-optimized Amazon EC2 X9g and X9gd instances. X9g and X9gd instances are powered by AWS Graviton5 processors that deliver up to 25% better compute performance than prior generation Graviton4-based X8g instances. They are ideal for memory-intensive workloads including real-time data analytics, in-memory databases, vector databases, high-performance relational databases, and electronic design automation (EDA) workloads.</p>\n<p>X9g and X9gd instances offer a 1:16 vCPU to memory ratio with up to 3TiB of memory, a 5x larger L3 cache, and DDR5 8800 MT/s memory, the fastest memory available in the cloud, compared to prior generation X8g instances. X9gd instances include local NVMe SSD storage with up to 11.4TB of capacity for workloads requiring low-latency storage access. Both instance types deliver up to 2x more network and up to 1.8x more Amazon EBS bandwidth over X8g. These instances are built on the sixth-generation <a href=\"https://aws.amazon.com/ec2/nitro/\">AWS Nitro System</a> and feature the Nitro Isolation Engine, harnessing formal verification to provide mathematical assurance that customer workloads are isolated from each other and AWS operators, pioneering a new standard for mathematically proven cloud security.</p>\n<p>X9g and X9gd instances are available in eight virtual sizes from 1 vCPU to 192 vCPUs and one bare metal size (metal-48xl) in the AWS US East (N. Virginia) and US West (Oregon) regions. Customers can purchase these instances via Savings Plans, On-Demand, and Spot. To get started, visit the <a href=\"https://aws.amazon.com/ec2/instance-types/x9g\">Amazon EC2 X9g instance page</a>.</p>",
-          "categories": [
-            "general:processor/aws-graviton,general:products/amazon-ec2"
-          ]
         }
       ]
     },
     "aws_blog": {
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
+        {
+          "title": "月刊 AWS 製造 2026 年 12 月号",
+          "link": "https://aws.amazon.com/jp/blogs/news/monthly-manufacturing-202612/",
+          "published": "2026-12-08T05:53:37+00:00",
+          "summary": "みなさん、こんにちは。AWS の製造業の事業開発マネージャーの山本です。2026 年も残りわずかとなりましたが […]",
+          "categories": [
+            "Industries",
+            "Manufacturing",
+            "re:invent",
+            "Thought Leadership",
+            "AWS Manufacturing Monthly"
+          ]
+        },
+        {
+          "title": "AWS Security Hub による Azure と AWS をまたぐラテラルムーブメントの検出",
+          "link": "https://aws.amazon.com/jp/blogs/news/detecting-cross-cloud-lateral-movement-with-aws-security-hub/",
+          "published": "2026-12-08T05:28:45+00:00",
+          "summary": "AWS Security Hub の Azure 統合を使用して、Microsoft Azure と AWS をまたぐラテラルムーブメント (横展開) の攻撃経路を 1 つのコンソールで優先順位付けする方法を紹介します。侵害された Microsoft Entra ID のアイデンティティが、フェデレーションによる信頼関係を介して Amazon S3 の機密データに至るシナリオを例に説明します。主な内容は、露出の検出結果による順位付け、MITRE ATT&amp;CK との関連付け、コネクタの設定手順、見落としがちな前提条件です。",
+          "categories": [
+            "Advanced (300)",
+            "AWS Security Hub",
+            "Security, Identity, & Compliance",
+            "Technical How-to",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "株式会社ワン・オー・ワン様の Amazon Bedrock AgentCore Runtime 活用事例「人事データの権限設計を崩さずにスキルナビを MCP 対応」",
+          "link": "https://aws.amazon.com/jp/blogs/news/genai-case-study-101/",
+          "published": "2026-12-08T03:54:57+00:00",
+          "summary": "本ブログは 株式会社ワン・オー・ワン 様と Amazon Web Services Japan 合同会社が共同 […]",
+          "categories": [
+            "General"
+          ]
+        },
+        {
+          "title": "Rapidus が AWS 上に構築した、共創を支える半導体設計環境：機密データの利用統制と迅速な環境立ち上げを実現",
+          "link": "https://aws.amazon.com/jp/blogs/news/rapidus-eda-design-environment-on-aws/",
+          "published": "2026-12-08T03:10:41+00:00",
+          "summary": "Rapidus が AWS 上に構築した、国内外のパートナーとの共創を支える半導体の設計環境をご紹介します。Rapidus は設計環境を取り組みごとに分けて用意し、自ら定めたルールに基づいて機密データやツールの利用を統制しています。新しい設計環境は Infrastructure as Code (IaC) によって迅速に立ち上げています。",
+          "categories": [
+            "Amazon FSx for NetApp ONTAP",
+            "AWS ParallelCluster",
+            "Industries",
+            "Semiconductor",
+            "AWS for Industrial",
+            "AWS Semiconductor"
+          ]
+        },
+        {
+          "title": "AWS KMS の ML-KEM キーによる RSA 暗号の置き換え",
+          "link": "https://aws.amazon.com/jp/blogs/news/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+          "published": "2026-12-08T00:06:07+00:00",
+          "summary": "本記事では、harvest now, decrypt later の脅威に備え、AWS Key Management Service (AWS KMS) の ML-KEM キーで共有シークレットを確立し、耐量子性を持つ PQ-HPKE で RSA 暗号を置き換える方法を紹介します。AWS CLI で新しい Encapsulate API と Decapsulate API を呼び出す例と、OpenSSL で AWS KMS を呼び出さずにカプセル化する例を説明します。さらに、PQ-HPKE を実装した Python のサンプルアプリケーション、最小権限のキーポリシー、ポスト量子 TLS による API トラフィックの保護、移行時の考慮事項も解説します。",
+          "categories": [
+            "Advanced (300)",
+            "AWS Key Management Service",
+            "Security, Identity, & Compliance",
+            "Technical How-to",
+            "AWS KMS",
+            "Encryption",
+            "post-quantum cryptography",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "週刊AWS – re:Invent 2026 特別号 part 2",
+          "link": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261130-2/",
+          "published": "2026-12-07T11:15:39+00:00",
+          "summary": "みなさん、こんにちは。ソリューションアーキテクトの杉山です。 今週も 週刊AWS をお届けします。 先週は A […]",
+          "categories": [
+            "News",
+            "AWSサービスアップデートまとめ",
+            "週刊AWS"
+          ]
+        },
+        {
+          "title": "週刊生成AI with AWS – re:Invent 2026 特別号 part 1",
+          "link": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261130-1/",
+          "published": "2026-12-07T05:56:37+00:00",
+          "summary": "週刊生成AI with AWS, re:Invent 2026 の発表が詰まった 2026 年 11 月 30 日週号 – 三菱電機デジタルイノベーション様、東海旅客鉄道様、KDDI 様の AWS 生成 AI 国内事例を含む 28 件のブログ記事を紹介。サービスアップデートでは、Amazon Ergo の Amazon Bedrock 提供開始、AWS Ops Agent の新機能、AWS Continuum 新機能、Claude Managed Agents for Amazon Bedrock を含む 71 件を紹介。",
+          "categories": [
+            "Generative AI",
+            "AWSサービスアップデートまとめ",
+            "週刊AWS"
+          ]
+        },
         {
           "title": "今月の AWS DevOps Agent: 2026 年 11 月",
           "link": "https://aws.amazon.com/jp/blogs/news/this-month-in-aws-devops-agent-november-2026/",
@@ -483,106 +568,6 @@
             "Security, Identity, & Compliance",
             "AWS IAM",
             "Security Blog"
-          ]
-        },
-        {
-          "title": "AWS が新たな調査で明らかにした、脅威アクターの標的として最も急増する AI システム",
-          "link": "https://aws.amazon.com/jp/blogs/news/aws-madpot-ai-threat-intelligence/",
-          "published": "2026-12-04T18:23:47+00:00",
-          "summary": "本記事では、AWS のバイスプレジデント兼 CISO の Amy Herzog が、AWS のグローバルなハニーポットネットワークである MadPot の調査結果をもとに、AI システムが脅威アクターの標的として最も急速に増加している実態を紹介します。2026 年第 1 四半期から第 3 四半期にかけて、AI システムの既知の脆弱性を悪用する試みは約 800% 増加しました。AI エージェントが 12.7 分で 94 のアクションから成る侵入を試行した事例や、MCP サーバーに悪意のある指示を仕込む手法を取り上げます。あわせて、AI インフラストラクチャの強化など、防御のための 5 つのステップも解説します。",
-          "categories": [
-            "Security, Identity, & Compliance",
-            "Artificial Intelligence",
-            "aws",
-            "Innovation",
-            "re:invent",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "AWS がデベロッパーのためにアイデアからアプリケーションまでの新しい道筋を構築",
-          "link": "https://aws.amazon.com/jp/blogs/news/aws-builds-new-paths-from-idea-to-app-for-developers/",
-          "published": "2026-12-04T06:24:34+00:00",
-          "summary": "Amazon.com の運営を開始した初期の頃、チームは、インフラストラクチャのプロビジョニングと管理がいかに […]",
-          "categories": [
-            "Artificial Intelligence",
-            "AWS Amplify",
-            "AWS Lambda",
-            "AWS re:Invent",
-            "Kiro",
-            "Strands Agents"
-          ]
-        },
-        {
-          "title": "AWS DevOps Agent から AWS Ops Agent への進化",
-          "link": "https://aws.amazon.com/jp/blogs/news/aws-ops-agent-evolution-of-aws-devops-agent/",
-          "published": "2026-12-04T04:41:31+00:00",
-          "summary": "AI によってソフトウェアのデリバリーが加速し、アプリケーションが複雑になるなか、運用チームにはアプリケーションの信頼性を損なわずに変化についていくことが求められます。AWS DevOps Agent は、エージェント主導の運用のコマンドセンターとなる AWS Ops Agent へと進化しました。本ブログでは、ネットワーク・FinOps・AI ワークロード運用の専門機能と Well-Architected optimization との連携、コード変更のリスク分析やチームをまたいだインシデント対応、メモリの追加・変更や過去の調査のリプレイといった新機能を紹介します。",
-          "categories": [
-            "Announcements",
-            "AWS re:Invent",
-            "Management Tools"
-          ]
-        },
-        {
-          "title": "ポスト量子暗号 (PQC) の導入を加速",
-          "link": "https://aws.amazon.com/jp/blogs/news/accelerating-the-adoption-of-post-quantum-cryptography/",
-          "published": "2026-12-03T10:18:53+00:00",
-          "summary": "AWS は他の大手テクノロジー企業と共に、企業にポスト量子暗号 (PQC) の導入を促す米国家安全保障局 (NSA) の新しいガイダンスへの支持を表明しました。AWS は 10 年超にわたってポスト量子暗号への移行に備えており、自社の API エンドポイントの大多数は既にポスト量子暗号に対応しています。また、API エンドポイントの移行完了に向けて計画を加速しています。お客様が導入しやすいよう多くのサービスにポスト量子暗号を組み込み、移行を支援するガイダンスも提供しています。",
-          "categories": [
-            "Announcements",
-            "Security, Identity, & Compliance",
-            "post-quantum cryptography",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "AWS はより野心的なエージェントの実現に向けて構築",
-          "link": "https://aws.amazon.com/jp/blogs/news/aws-builds-for-more-ambitious-agents/",
-          "published": "2026-12-03T07:10:23+00:00",
-          "summary": "re:Invent で AWS は、Amazon Bedrock で利用可能な新しいフロンティア・オープンウェ […]",
-          "categories": [
-            "Amazon Bedrock",
-            "Amazon Bedrock AgentCore",
-            "Amazon SageMaker AI",
-            "Artificial Intelligence",
-            "AWS IAM Identity Center",
-            "AWS re:Invent",
-            "Compute",
-            "Security, Identity, & Compliance"
-          ]
-        },
-        {
-          "title": "AWS はより高い水準のセキュリティを実現可能にします",
-          "link": "https://aws.amazon.com/jp/blogs/news/aws-is-making-a-higher-standard-of-security-possible/",
-          "published": "2026-12-03T06:41:25+00:00",
-          "summary": "アプリケーションのペネトレーションテストをどのくらいの頻度で実施すべきか、脅威検知をどのくらいの頻度でレビュー […]",
-          "categories": [
-            "Announcements",
-            "Artificial Intelligence",
-            "AWS Certificate Manager",
-            "AWS Identity and Access Management (IAM)",
-            "AWS re:Invent",
-            "AWS Security Hub",
-            "AWS WAF",
-            "Compliance",
-            "Security, Identity, & Compliance",
-            "Thought Leadership"
-          ]
-        },
-        {
-          "title": "KDDI が Ponta パスの商用開発で AI-DLC を実践、API 17 本を 5 営業日で開発",
-          "link": "https://aws.amazon.com/jp/blogs/news/kddi-ponta-pass-ai-dlc/",
-          "published": "2026-12-03T06:22:02+00:00",
-          "summary": "本ブログは、KDDI 株式会社 浅原 達矢 氏と、アマゾン ウェブ サービス ジャパン合同会社 ソリューション […]",
-          "categories": [
-            "Developer Tools",
-            "General",
-            "Generative AI",
-            "AI",
-            "Development",
-            "利用事例",
-            "業界・目的別の生成 AI ユースケース"
           ]
         }
       ]
