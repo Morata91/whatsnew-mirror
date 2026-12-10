@@ -1,9 +1,72 @@
 {
-  "generated_at": "2026-12-09T06:41:33.488380+00:00",
+  "generated_at": "2026-12-10T10:20:38.517290+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "items": [
+        {
+          "title": "You can now talk with AWS Quick (Preview)",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
+          "published": "2026-12-09T18:44:00+00:00",
+          "summary": "<p>You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview.&nbsp;This update is built for moments when you need answers and typing isn’t practical, like when you’re between meetings or away from your desk.</p> \n<p>For example, you can catch up on unread email and ask Quick to draft replies while walking to your next meeting. For multi-step requests, such as research, voice mode hands the work to Quick and tells you when results are ready. When an action needs your approval, such as sending an email, you approve it on screen.</p> \n<p>You can talk with Quick in the US East (N. Virginia) and US West (Oregon) Regions.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/using-voice-mode.html\" target=\"_blank\" rel=\"noopener noreferrer\">Using voice mode</a> in the <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/what-is.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Quick User Guide</a>. To get started with Quick, visit <a href=\"https://aws.amazon.com/quick/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Quick</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/artificial-intelligence,marketing:marchitecture/business-productivity"
+          ]
+        },
+        {
+          "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+          "published": "2026-12-09T18:06:00+00:00",
+          "summary": "<p>Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your data within seconds.</p> \n<p>To get started, register your Amazon Redshift Serverless namespaces or provisioned clusters with Amazon Redshift multi-warehouse using the Amazon Redshift console or AWS CLI. You can then query all registered namespaces and clusters from any Amazon Redshift warehouse in your account using the Redshift query editor or any supported SQL client.</p> \n<p>Amazon Redshift federated permissions is available at no additional cost in supported <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a>. To learn more, visit the <a href=\"https://docs.aws.amazon.com/redshift/latest/dg/federated-permissions.html\">Amazon Redshift</a> documentation.</p>",
+          "categories": [
+            "marketing:marchitecture/analytics,general:products/amazon-redshift"
+          ]
+        },
+        {
+          "title": "AWS Transform now validates modernized .NET applications (Preview)",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+          "published": "2026-12-09T17:00:00+00:00",
+          "summary": "<p>Today, AWS announced the preview of validation capabilities for .NET modernization in <a href=\"https://aws.amazon.com/transform/windows/net/\">AWS Transform</a>. AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI validation, and functional validation. When AWS Transform finds a difference, it updates the code to resolve it. The transformation report includes each validation result, so you can review evidence of how the transformation was verified.</p> \n<p>Code completeness validation confirms that all of the original code has an equivalent in the transformed code, with no missing code or stubs. To run UI and functional validation, select the Run and validate applications option when you start a job in Visual Studio or in the AWS Transform web experience. For jobs started in the web experience, validation runs in Visual Studio. After AWS Transform verifies the build locally, it launches the original and transformed applications and compares them. For web front ends, UI validation opens each page, captures before-and-after screenshots, and resolves differences in appearance or layout. For Web API back ends, functional validation calls each endpoint, compares the before-and-after responses, and resolves differences. The transformation report shows the screenshots and responses side by side.</p> \n<p>These capabilities are available at no additional cost in the following AWS Regions: US East (N. Virginia), Canada (Central), Asia Pacific (Mumbai), Asia Pacific (Seoul), Asia Pacific (Sydney), Asia Pacific (Tokyo), Europe (Frankfurt), and Europe (London).</p> \n<p>To learn more, refer to <a href=\"https://docs.aws.amazon.com/transform/latest/userguide/dotnet-testing-and-validation.html\">Testing and validation</a> in the AWS Transform User Guide.</p>",
+          "categories": [
+            "marketing:marchitecture/migration"
+          ]
+        },
+        {
+          "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+          "published": "2026-12-09T08:00:00+00:00",
+          "summary": "<p>The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling.&nbsp;If your primary Region becomes unavailable, the provider automatically retrieves secrets from a failover Region that you configure, so your applications can continue to retrieve secrets during a Regional disruption. &nbsp;</p> \n<p>The provider always tries your primary Region first and fails over only when it encounters errors that might succeed in another Region, such as service errors, timeouts, or throttling. For role-based access, the provider also fails over AWS STS credential requests.</p> \n<p>To use this feature, configure a default failover Region or specify different failover Regions for individual secrets. Your secrets need to exist in both Regions with the same name and value. Secrets Manager <a href=\"https://docs.aws.amazon.com/secretsmanager/latest/userguide/replicate-secrets.html\">multi-Region secrets </a>handle this automatically. &nbsp;</p> \n<p>Region failover is available in all AWS Regions where AWS Secrets Manager is available. To get started, see the <a href=\"https://docs.aws.amazon.com/secretsmanager/latest/userguide/workload-credentials-provider.html#workload-credentials-provider-failover\">documentation</a> and the <a href=\"https://github.com/aws/aws-workload-credentials-provider/tree/main#region-failover\">GitHub repository.</a></p>",
+          "categories": [
+            "general:products/aws-secrets-manager,marketing:marchitecture/security-identity-and-compliance,general:products/aws-certificate-manager"
+          ]
+        },
+        {
+          "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+          "published": "2026-12-09T08:00:00+00:00",
+          "summary": "<p>AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0).</p> \n<p>Customers can configure their routers to match these communities and reroute traffic according to their own routing policy while routes are still being advertised on the maintenance path. For example, an import policy can lower local preference or prepend the customer's own ASN when 7224:2200 is present. Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively. Once configured, the policy applies to all future maintenance events automatically — no per-event action required.</p> \n<p>This feature is available on private virtual interfaces and transit virtual interfaces across all AWS Direct Connect locations.</p> \n<p>To learn more, see the <a href=\"https://docs.aws.amazon.com/directconnect/latest/UserGuide/dx-maintenance.html\">Direct Connect maintenance documentation.</a></p>",
+          "categories": [
+            "general:products/aws-direct-connect"
+          ]
+        },
+        {
+          "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
+          "published": "2026-12-09T08:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/rds/sqlserver/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon Relational Database Service (Amazon RDS) for SQL Server</a> now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included instances to Developer Edition, and from Developer Edition instances to BYOM. With BYOM, you can bring your own SQL Server licenses through License Mobility benefits and still get the fully managed experience of Amazon RDS.</p> \n<p>You can now upgrade your existing BYOM DB instances to a newer SQL Server major version, such as SQL Server 2019 to SQL Server 2022, without re-creating them. You can also restore snapshots of License Included Standard and Enterprise Edition instances to Developer Edition, and snapshots of Developer Edition instances to BYOM Standard and Enterprise Edition. For example, you can copy a production License Included database into a low-cost Developer Edition instance for development and testing. Also, after you validate your workload on Developer Edition, you can restore it to BYOM Standard or Enterprise Edition for production, using your own SQL Server licenses.</p> \n<p>These features are available in all AWS Regions where Amazon RDS for SQL Server BYOM and Developer Edition are available, including the AWS GovCloud (US) Regions. To learn more, see <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/sqlserver-byom.html\" target=\"_blank\" rel=\"noopener noreferrer\">Bring Your Own Media for Amazon RDS for SQL Server</a>&nbsp;and&nbsp;<a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/sqlserver-dev-edition.html\" target=\"_blank\">Working with SQL Server Developer Edition on RDS for SQL Server.</a> For pricing details, see <a href=\"https://aws.amazon.com/rds/sqlserver/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon RDS for SQL Server Pricing</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/databases,general:products/amazon-rds-for-sql-server"
+          ]
+        },
+        {
+          "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+          "published": "2026-12-09T08:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/eks/\">Amazon Elastic Kubernetes Service (Amazon EKS)</a> now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and upgrades. The new insight helps platform teams keep worker nodes connected during a cluster CA rotation.</p>\n<p>Worker nodes that don't trust the successor CA lose connectivity to the cluster when it is activated. AWS automatically updates Amazon EKS Auto Mode and AWS Fargate worker nodes so they stay connected, while you update the nodes you manage, such as managed node groups. The insight appears automatically when a CA rotation on your cluster requires action, and it shows the readiness status of each worker node, along with the activation date and a recommended next step.</p>\n<p>The CA rotation worker node status insight is available in the Amazon EKS console and API at no additional cost, and there is nothing to enable. It is available in all AWS Regions where Amazon EKS CA rotation is available. To learn more, see <a href=\"https://docs.aws.amazon.com/eks/latest/userguide/certificate-authority-rotation.html\" target=\"_blank\">Rotate the EKS cluster certificate authority (CA)</a> and <a href=\"https://docs.aws.amazon.com/eks/latest/userguide/cluster-insights.html\" target=\"_blank\">the cluster insights documentation</a>.</p>",
+          "categories": [
+            "general:products/amazon-eks,marketing:marchitecture/compute,marketing:marchitecture/security-identity-and-compliance"
+          ]
+        },
         {
           "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
@@ -38,6 +101,15 @@
           "summary": "<p><a href=\"https://aws.amazon.com/rds/aurora/dsql/\">Amazon Aurora DSQL</a> now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version release while it remains online and accessible. Aurora DSQL is a serverless, distributed SQL database with PostgreSQL compatibility and active-active multi-Region availability.</p> \n<p>During an upgrade, your cluster runs both versions over the same data, and reads and writes continue throughout. You connect to the new version by naming it in your connection, test your applications against it, and then make it the cluster's default. Until you decommission the previous version, you can switch back or cancel the upgrade. To try the preview, create an ephemeral cluster in the Aurora DSQL console and choose an early-access feature. Choose Major version upgrades to upgrade a cluster from MVR.2025.1, or Latest DSQL major version to start a new cluster on MVR.2026.1. Ephemeral clusters are single-Region and are automatically deleted with their data after a lifetime of up to 7 days.</p> \n<p>The preview is available in all <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where Aurora DSQL is available, at standard Aurora DSQL pricing. To learn more, see <a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/version-upgrade.html\">upgrading cluster versions</a> and <a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/ephemeral-clusters.html\">early-access features and ephemeral clusters</a> in the Aurora DSQL User Guide.</p>",
           "categories": [
             "marketing:marchitecture/databases"
+          ]
+        },
+        {
+          "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
+          "published": "2026-12-08T21:40:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/ecs/\">Amazon Elastic Container Service</a> (Amazon ECS) now provides Quick Search in the AWS Management Console, a single entry point to find any Amazon ECS resource by its ID, ARN, or name. With this launch, customers can paste an identifier from an alarm, log line, or stack output and go directly to the resource's detail page without knowing which cluster it belongs to, reducing the time it takes to locate resources and troubleshoot issues.</p> \n<p>Quick Search introduces a search experience that you can open from any Amazon ECS page with Cmd+K (Ctrl+K on Windows and Linux). As you type, it shows matching services, clusters, task definitions, capacity providers, and container instances, each labeled by resource type. You can also paste an ARN, or a task ID from an alarm or a log line, to go straight to the resource. Recently visited resources appear as soon as you open Quick Search, and you can navigate results entirely from the keyboard, making it easier to move from an alert to the resource you need to investigate.</p> \n<p>Quick Search is available at no additional charge in all AWS commercial Region. To get started, navigate to Amazon ECS in the <a href=\"https://console.aws.amazon.com/ecs\">AWS Management Console</a> and press Cmd+K or choose Quick search in the navigation pane.</p>",
+          "categories": [
+            "general:products/amazon-ecs,marketing:marchitecture/containers"
           ]
         },
         {
@@ -371,82 +443,44 @@
           "categories": [
             "general:products/amazon-s3,general:products/amazon-aurora,marketing:marchitecture/databases,general:products/amazon-rds"
           ]
-        },
-        {
-          "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>AWS AI Factories now offer&nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements.</p> \n<p>Each AWS AI Factory combines AI accelerators, high-performance networking, compute, storage, and a broad set of AWS services. Using familiar Amazon Bedrock APIs, customers can build advanced reasoning, agentic, coding, and enterprise AI applications while keeping inference in customers’ data centers. The AWS Nitro System provides zero operator access for AWS Trainium and NVIDIA GPUs, enforcing restrictions designed to prevent anyone, including AWS operators and model providers, from accessing sensitive customer data.</p> \n<p>Claude and OpenAI models are available in AWS AI Factories, with model availability varying by geography. To learn more, visit the <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/ai-factories\">AWS AI Factories product page</a>, <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/ai-factories/faqs/\">FAQs</a>, and the <a href=\"https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents\">Anthropic</a> and&nbsp; <a href=\"https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai\">OpenAI</a> and blog posts.</p>",
-          "categories": [
-            "marketing:marchitecture/artificial-intelligence,general:products/aws-outposts,general:products/amazon-bedrock"
-          ]
-        },
-        {
-          "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your sending, automatically and at no additional cost.</p> \n<p>Mailbox providers such as Gmail, Yahoo, and Outlook consider the reputation of the sending IP address when deciding whether to accept a message. Until now, the shared IP addresses behind your sending were limited to the AWS Region you sent from. With Global Shared Delivery, SES prefers a shared IP address in the AWS Region that you send from. If it improves deliverability, SES might instead choose one with established sending history in another AWS Region. Your email is still accepted, processed, and logged in the AWS Region that you send from.</p> \n<p>Global Shared Delivery is enabled by default for accounts that start using Amazon SES in an AWS Region on or after November 19, 2026. Existing customers can enable it from the Account dashboard in the SES console or with a single API call, and can also control it at the individual configuration set level. It is available today in all commercial AWS Regions where Amazon SES is offered. To learn more, see Global Shared Delivery in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/global-shared-delivery.html\">Amazon SES Developer Guide</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
-          ]
-        },
-        {
-          "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
-          "published": "2026-12-01T17:00:00+00:00",
-          "summary": "<p>Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazon.ergo-1.0 as a harness default or switch to it for a single invocation, even mid-session, and the conversation keeps its context with no change to agent logic.</p> \n<p>The harness calls Ergo through the Amazon Bedrock Converse API, using a cross-Region inference profile. Set the model ID to the profile ID, us.amazon.ergo-1.0 for US Geo or global.amazon.ergo-1.0 for Global, in the Bedrock model configuration with the CreateHarness or InvokeHarness APIs, or with the AgentCore CLI or Console.</p> \n<p>With US Geo, run your harness in US East (N. Virginia) (us-east-1), US East (Ohio) (us-east-2) or US West (Oregon) (us-west-2). With Global, run your harness in any AWS Region that supports the global profile. To learn more, see <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/harness-models.html\">Models and instructions</a> and <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html\">Supported AWS Regions</a> in the Amazon Bedrock AgentCore Developer Guide</p>",
-          "categories": [
-            "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
-          ]
-        },
-        {
-          "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
-          "published": "2026-12-01T16:11:00+00:00",
-          "summary": "<p>Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready. AWS Assurance continuously discovers resources across your AWS environment, collects evidence, and maps it to 15+ regulatory frameworks, including SOC 2, PCI DSS, NIST 800-53, and FedRAMP, across 4,000+ controls. You can also bring your own custom frameworks. It natively scans 600+ AWS resources including AI agents built on Amazon Bedrock AgentCore, helping your AI workloads stay compliant as they scale. Every finding is priority-ranked and paired with prescriptive remediation recommendations, including the specific resource, account, and region affected.&nbsp;</p> \n<p>AWS Assurance evaluates both technical and non-technical controls, guides teams on required artifacts, and evaluates whether submitted evidence meets requirements. It automatically collects evidence for technical controls. For non-technical controls, you upload supporting documents once and AWS Assurance links them to every relevant control. AWS Assurance provides a Model Context Protocol (MCP) server that connects your AI assistants and agents to your Assurance environment. You can use it to query audit readiness, review assessment results and evidence, and bring Assurance findings into your existing GRC, security, or developer workflows. AWS Assurance natively integrates with AWS Organizations, so you can enable it across your accounts or specific organization units.</p> \n<p>AWS Assurance is available today in US East (N. Virginia), US West (Oregon), Asia Pacific (Sydney), Asia Pacific (Tokyo), and Europe (Ireland). To learn more, visit the <a href=\"http://aws.amazon.com/assurance\">AWS Assurance product page</a>, <a href=\"https://docs.aws.amazon.com/assurance/\">documentation</a>, and <a href=\"https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance\">blog</a>. Start your 60-day free trial today.</p>",
-          "categories": []
-        },
-        {
-          "title": "Introducing AWS Continuum for software supply chain (Preview)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
-          "published": "2026-12-01T16:00:00+00:00",
-          "summary": "<p>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is hard to scale.</p> \n<p>Continuum for software supply chain uses a behavioral detection engine that keeps the block list up to date, so your team no longer needs to vet each package by hand. Amazon Inspector has contributed more than 195,000 malicious package reports to the Open Source Security Foundation (OpenSSF) Malicious Packages database, more than 80% of all reports in the database*. You can connect Continuum for software supply chain to the developer workstations, build pipelines, and AI coding agents your teams already use.</p> \n<p>AWS Continuum for supply chain also provides secure-by-design container runtime images, available starting today in gated preview. These container images for Python, Node.js, Java, and Go are built on Amazon Linux 2027, include only what is required to run, and are patched for critical and high security issues, giving attackers fewer known vulnerabilities to exploit when you adopt them.</p> \n<p>You can enable Continuum for software supply chain from the AWS Management Console. Blocking is available in public preview in the US East (N. Virginia), US West (Oregon), and Europe (Frankfurt) AWS Regions and is priced per package evaluation. Runtime container images are available in gated preview. To learn more, visit the <a href=\"https://aws.amazon.com/continuum/\">AWS Continuum product page</a>&nbsp;and <a href=\"https://aws.amazon.com/continuum/pricing/\">pricing page</a>. To request access to runtime container images, visit the <a href=\"https://pages.awscloud.com/continuum-Preview.html\">AWS Continuum preview page</a>.<br> <br> Footnote:<br> *As of November 13, 2026. Counts active records in the OpenSSF Malicious Packages database on which Amazon Inspector is credited as a finder, including records co-credited with other finders. Withdrawn records are excluded.</p>",
-          "categories": [
-            "marketing:marchitecture/developer-tools,marketing:marchitecture/security-identity-and-compliance,https://staging.prod.website.marketing.aws.dev/continuum/"
-          ]
-        },
-        {
-          "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-          "published": "2026-12-01T16:00:00+00:00",
-          "summary": "<p>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access governed by the AWS identities and permissions you already use.&nbsp;</p> \n<p>With Claude Managed Agents, you can automate work such as&nbsp;modernizing legacy systems, managing security incidents, running research experiments, or gathering audit evidence, while keeping the controls you already rely on. Your data is encrypted at rest, and your agents' tools and code run in your own AWS account. You control access to each agent and session with AWS Identity and Access Management (IAM), and you can audit and trace activity with AWS CloudTrail and Amazon CloudWatch.&nbsp;</p> \n<p>Claude Managed Agents for Amazon Bedrock is available in 14 AWS Regions across North America, South America, Europe, and Asia Pacific. There's no additional charge for Claude Managed Agents: you pay only for the Claude models and AWS resources your agents use. Claude Managed Agents is Third-Party Content provided by Anthropic, and your use of it is subject to the same terms that apply to your use of Anthropic models on Amazon Bedrock.&nbsp;</p> \n<p>To get started, go to the Amazon Bedrock console or use the Anthropic SDK. To learn more, including the full list of supported Regions, see the<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html\"> documentation</a>.&nbsp;</p>",
-          "categories": [
-            "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
-          ]
-        },
-        {
-          "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
-          "published": "2026-12-01T16:00:00+00:00",
-          "summary": "<p>Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows, making costs difficult to predict. AgentCore now provides near-real-time cost estimates across agents, sessions, and AWS accounts, helping teams manage spending as they scale from pilot to production.</p> \n<p>&nbsp;<br> AWS Agent Registry gives teams a single view of agent cost and usage across AWS accounts, available in preview for agents on AgentCore Runtime. AgentCore Observability cost visibility (also in preview) shows estimated costs by session, trace, and span, with a breakdown by model inference, compute, memory, gateway, and tools. Builders can also set Amazon CloudWatch alarms for cost thresholds and proactive monitoring.&nbsp;<br> &nbsp;</p> \n<p>Cost visibility in AgentCore Observability is available in US West (Oregon), US East (N. Virginia), and US East (Ohio). Alongside cost visibility, AgentCore Evaluations is also reducing prices for Built-in evaluators by 10x, and custom evaluators by 3x, so teams can evaluate every session without trade-off. Fleet-level cost visibility in AWS Agent Registry is available in preview in the following regions US West (Oregon), US East (N. Virginia), and US East (Ohio).</p> \n<p>&nbsp;<br> To learn more, see the <a href=\"https://docs.aws.amazon.com/agent-registry/\">AWS Agent Registry documentation</a> and <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/\">AgentCore documentation</a>. To learn about pricing, visit <a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\">AgentCore pricing</a>..</p>",
-          "categories": [
-            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
-          ]
-        },
-        {
-          "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
-          "published": "2026-12-01T16:00:00+00:00",
-          "summary": "<p>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections.</p> \n<p>Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within their budgets. Access to the weights gives customers the flexibility to customize the model and choose where and how they deploy it.&nbsp;You can fine-tune Amazon Ergo with your data on SageMaker AI, using ready-to-use recipes or your own.</p> \n<p>When customers run inference with Amazon Ergo on Amazon Bedrock, they benefit from the service’s built-in security and data privacy protections, including zero data retention and zero operator access, subject to automated abuse detection. Prompts and outputs are not used to train models, and AWS personnel cannot access customer data.&nbsp;AWS offers intellectual property (IP) indemnity coverage for outputs of generally available Amazon models, including Ergo, on Amazon Bedrock.</p> \n<p>Amazon Ergo is available through US and Global cross-Region inference. US cross-Region inference routes requests only among US East (N. Virginia), US West (Oregon), US West (N. California), and US East (Ohio), keeping data in the US. Global cross-Region inference can route requests to any Region where the model is enabled, including Regions in the EU and Asia Pacific. Amazon Ergo is not available in China. Learn more at the <u><a href=\"https://aws.amazon.com/ergo\">Amazon Ergo product page</a></u>&nbsp;and the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html\">user guide</a>.&nbsp;</p>",
-          "categories": [
-            "marketing:marchitecture/artificial-intelligence"
-          ]
         }
       ]
     },
     "aws_blog": {
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
+        {
+          "title": "【開催報告】AWS FSI GenAI Builders Guild － 金融の未来を、生成AIで共に創る －",
+          "link": "https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91aws-fsi-genai-builders-guild-%EF%BC%8D-%E9%87%91%E8%9E%8D%E3%81%AE%E6%9C%AA%E6%9D%A5%E3%82%92%E3%80%81%E7%94%9F%E6%88%90ai%E3%81%A7%E5%85%B1/",
+          "published": "2026-12-10T08:03:56+00:00",
+          "summary": "2026年10月20日（火）、「AWS FSI GenAI Builders Guild」を開催しました。金融 […]",
+          "categories": [
+            "General"
+          ]
+        },
+        {
+          "title": "【開催報告】あなたの隣で、AI が働く — AI チームメイト体験ワークショップ in 大阪",
+          "link": "https://aws.amazon.com/jp/blogs/news/aws-business-innovation-series-west-japan-04-20261028/",
+          "published": "2026-12-09T11:43:29+00:00",
+          "summary": "こんにちは。アマゾン ウェブ サービス ジャパン合同会社 ソリューションアーキテクトの辻林です。2026 年 10 月 28 日に、大阪オフィスにて「AWS Business Innovation Series - West Japan」の第 4 回を開催いたしました。本シリーズは、西日本のお客様のデジタル変革を加速することを目的に、生成 AI を活用した実践的なプログラムをお届けしているもので、今回が 2026 年の最終回です。ご参加いただいた皆様に、改めて御礼申し上げます。 本ブログでは、イベントの背景や当日の様子、参加者の皆様からいただいた声をお届けいたします。",
+          "categories": [
+            "AWS Quick",
+            "General",
+            "開催報告"
+          ]
+        },
+        {
+          "title": "AXLBIT株式会社がAmazonBedrockAgentCoreで実現した 帳票確認・転記業務のマルチエージェント自動化",
+          "link": "https://aws.amazon.com/jp/blogs/news/genai-case-study-axlbit/",
+          "published": "2026-12-09T07:42:47+00:00",
+          "summary": "本ブログは AXLBIT株式会社 様と Amazon Web Services Japan 合同会社が共同で執 […]",
+          "categories": [
+            "Amazon Bedrock AgentCore",
+            "Customer Solutions",
+            "General",
+            "AI"
+          ]
+        },
         {
           "title": "ノンパートナーのエンジニアも Japan All AWS Credentials Engineers を目指そう！",
           "link": "https://aws.amazon.com/jp/blogs/news/2027-japan-all-aws-credentials-engineers/",
@@ -527,42 +561,6 @@
             "re:invent",
             "Thought Leadership",
             "AWS Manufacturing Monthly"
-          ]
-        },
-        {
-          "title": "AWS Security Hub による Azure と AWS をまたぐラテラルムーブメントの検出",
-          "link": "https://aws.amazon.com/jp/blogs/news/detecting-cross-cloud-lateral-movement-with-aws-security-hub/",
-          "published": "2026-12-08T05:28:45+00:00",
-          "summary": "AWS Security Hub の Azure 統合を使用して、Microsoft Azure と AWS をまたぐラテラルムーブメント (横展開) の攻撃経路を 1 つのコンソールで優先順位付けする方法を紹介します。侵害された Microsoft Entra ID のアイデンティティが、フェデレーションによる信頼関係を介して Amazon S3 の機密データに至るシナリオを例に説明します。主な内容は、露出の検出結果による順位付け、MITRE ATT&amp;CK との関連付け、コネクタの設定手順、見落としがちな前提条件です。",
-          "categories": [
-            "Advanced (300)",
-            "AWS Security Hub",
-            "Security, Identity, & Compliance",
-            "Technical How-to",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "株式会社ワン・オー・ワン様の Amazon Bedrock AgentCore Runtime 活用事例「人事データの権限設計を崩さずにスキルナビを MCP 対応」",
-          "link": "https://aws.amazon.com/jp/blogs/news/genai-case-study-101/",
-          "published": "2026-12-08T03:54:57+00:00",
-          "summary": "本ブログは 株式会社ワン・オー・ワン 様と Amazon Web Services Japan 合同会社が共同 […]",
-          "categories": [
-            "General"
-          ]
-        },
-        {
-          "title": "Rapidus が AWS 上に構築した、共創を支える半導体設計環境：機密データの利用統制と迅速な環境立ち上げを実現",
-          "link": "https://aws.amazon.com/jp/blogs/news/rapidus-eda-design-environment-on-aws/",
-          "published": "2026-12-08T03:10:41+00:00",
-          "summary": "Rapidus が AWS 上に構築した、国内外のパートナーとの共創を支える半導体の設計環境をご紹介します。Rapidus は設計環境を取り組みごとに分けて用意し、自ら定めたルールに基づいて機密データやツールの利用を統制しています。新しい設計環境は Infrastructure as Code (IaC) によって迅速に立ち上げています。",
-          "categories": [
-            "Amazon FSx for NetApp ONTAP",
-            "AWS ParallelCluster",
-            "Industries",
-            "Semiconductor",
-            "AWS for Industrial",
-            "AWS Semiconductor"
           ]
         }
       ]
