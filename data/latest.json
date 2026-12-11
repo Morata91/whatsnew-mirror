@@ -1,9 +1,108 @@
 {
-  "generated_at": "2026-12-10T10:20:38.517290+00:00",
+  "generated_at": "2026-12-11T11:32:09.664549+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "items": [
+        {
+          "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+          "published": "2026-12-10T21:22:00+00:00",
+          "summary": "<p>Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS Management Console, choose your domain, point to your S3 bucket, and start ingestion in one click, or start it with a single API call.</p> \n<p>Intelligent ingestion reads records from JSON, NDJSON, and JSON array objects in S3, and applies the transformations you select and indexes the results into your domain. You can also generate sparse vector embeddings during ingestion through automatic semantic enrichment, so the same records support semantic search alongside keyword queries and aggregations. Use an ingestion job to migrate or backfill existing data, or an ingestion stream to keep an index in sync as new logs, events, and records arrive in S3. Source buckets can be in the same AWS account as the domain or in a different one. Because intelligent ingestion is native to the domain, access is governed by the domain's fine-grained access control and customers don't need to manage network configurations. Processing scales with your workload within the compute capacity of your domain instances, and stop consuming processing when ingestion completes.</p> \n<p>Intelligent ingestion for managed domains is available in seven AWS Regions: US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland), Europe (Frankfurt), Europe (Stockholm), and Asia Pacific (Tokyo). To get started, open your domain in the Amazon OpenSearch Service console and choose the <b>Ingestion</b> tab. To learn more, see <a href=\"https://docs.aws.amazon.com/opensearch-service/latest/developerguide/intelligent-ingestion.html\">Intelligent ingestion</a> in the <i>Amazon OpenSearch Service Developer Guide</i> and the <a href=\"https://aws.amazon.com/opensearch-service/\">Amazon OpenSearch Service</a> product page.</p>",
+          "categories": [
+            "general:products/amazon-opensearch-service,marketing:marchitecture/analytics"
+          ]
+        },
+        {
+          "title": "AWS Quick is now available in the South America (São Paulo) Region",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+          "published": "2026-12-10T19:57:00+00:00",
+          "summary": "<p>You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.</p> \n<p>Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spending against plan, pull in context from your email, and draft a summary to share.</p> \n<p>Quick connects to your business apps and knowledge bases through built-in connectors and brings pending approvals into one activity feed. Administrators can manage access and governance, including encryption with customer managed keys.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Regions in the AWS Quick User Guide</a> and the <a href=\"https://aws.amazon.com/quick/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Quick product page</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/business-productivity,marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+          "published": "2026-12-10T19:52:00+00:00",
+          "summary": "<p>You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.</p> \n<p>Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spending against plan, pull in context from your email, and draft a summary to share.</p> \n<p>Quick connects to your business apps and knowledge bases through built-in connectors and brings pending approvals into one activity feed. Administrators can manage access and governance, including encryption with customer managed keys.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Regions in the AWS Quick User Guide</a> and the <a href=\"https://aws.amazon.com/quick/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Quick product page</a>.&nbsp;</p>",
+          "categories": [
+            "marketing:marchitecture/business-productivity,marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "AWS Quick is now available in the Europe (Paris) Region",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+          "published": "2026-12-10T19:46:00+00:00",
+          "summary": "<p>You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.</p> \n<p>Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spending against plan, pull in context from your email, and draft a summary to share.</p> \n<p>Quick connects to your business apps and knowledge bases through built-in connectors and brings pending approvals into one activity feed. Administrators can manage access and governance, including encryption with customer managed keys.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Regions in the AWS Quick User Guide</a> and the <a href=\"https://aws.amazon.com/quick/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Quick product page</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/business-productivity,marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "AWS Advanced Rust Driver Wrapper is generally available",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+          "published": "2026-12-10T19:00:00+00:00",
+          "summary": "<p>The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS Identity and Access Management (IAM).</p> \n<p>The <a href=\"https://github.com/aws/aws-advanced-rust-driver-wrapper\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Advanced Rust Driver Wrapper</a>&nbsp;builds on top of the community <a href=\"https://crates.io/crates/tokio-postgres\" target=\"_blank\" rel=\"noopener noreferrer\">tokio-postgres</a>&nbsp;(PostgreSQL) and <a href=\"https://crates.io/crates/sqlx\" target=\"_blank\" rel=\"noopener noreferrer\">SQLx</a> (PostgreSQL and MySQL) drivers to provide enhanced functionality beyond standard database connectivity. The wrapper is natively integrated with Aurora and RDS databases, enabling it to monitor database cluster status and quickly connect to newly promoted writers during unexpected failures that trigger database failovers. Furthermore, the wrapper preserves the API of the underlying community driver, so you can adopt it with minimal changes to your application code. It also includes optional connection pooling through <a href=\"https://crates.io/crates/deadpool\" target=\"_blank\" rel=\"noopener noreferrer\">deadpool</a>.</p> \n<p>The driver is available as an open-source project under the Apache 2.0 license. Refer to the instructions on the <a href=\"https://github.com/aws/aws-advanced-rust-driver-wrapper\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>&nbsp;repository to get started.</p>",
+          "categories": [
+            "general:products/amazon-rds,general:products/amazon-aurora,marketing:marchitecture/databases"
+          ]
+        },
+        {
+          "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+          "published": "2026-12-10T17:07:00+00:00",
+          "summary": "<p>Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons behind decisions, and cannot share what they learned. NeptuneMemory keeps that knowledge in a shared context graph on Amazon Neptune Analytics, so every agent starts with what the team already knows, without managing memory files and copying them between projects and tools.</p> \n<p>NeptuneMemory is a Model Context Protocol (MCP) server that works with Kiro CLI, Claude Code, Codex, Cursor, and any other MCP-compatible harness, so memory is not tied to one tool. Several people and several agents can share the same memory, each picking up where another left off. Every turn is captured and the current project's rules are added to each prompt, so agents follow team conventions without being reminded.</p> \n<p>The graph keeps decisions with their reasoning and evidence, the rules that came from them, and procedures that agents rate after use, so the best ones rise to the top. Agents search it by meaning and follow its links to related knowledge.&nbsp;&nbsp;In internal testing, graph-based retrieval and injection used up to 80 times fewer context tokens than loading the same knowledge from markdown files.</p> \n<p>NeptuneMemory runs in your own AWS account, on a provisioned Neptune Analytics graph for teams with continuous, heavy use, or on Neptune Graph Sessions for individuals and teams with lighter or occasional use, which scale to zero when idle. It is available on GitHub under the Apache 2.0 license;&nbsp;you pay only for the Neptune Analytics resources it uses.\"</p> \n<p>To get started, ask your coding agent: \"Set up NeptuneMemory for me using the NeptuneMemory <a href=\"https://github.com/aws/neptune-memory/blob/main/skills/neptune-memory-get-started/SKILL.md\">get-started skill</a>.\" The skill chooses the right graph type for you or your team and connects your agents to it.</p>",
+          "categories": [
+            "marketing:marchitecture/databases,general:products/amazon-neptune"
+          ]
+        },
+        {
+          "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/marketplace/\">AWS Marketplace</a> now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the commercial invoice.</p> \n<p>To apply the correct tax treatment, buyers in Colombia upload their tax ID and Taxpayer Registry Certificate (<i>Registro Único Tributario or RUT</i>) document in <a href=\"https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/manage-account-payment.html\">Tax Settings i</a>n the <a href=\"https://console.aws.amazon.com/costmanagement/\">AWS Billing and Cost Management console</a>. Buyers receive one commercial invoice per seller tax ID, which identifies the seller as the supplier. Colombian sellers remain responsible for issuing local electronic invoices under Colombian regulations. To support this, AWS shares the transaction details needed to issue local electronic invoices, along with the related commercial invoice.</p> \n<p>Also new, sellers can now manage tax settings, tax documents, and invoices in <a href=\"https://us-east-1.console.aws.amazon.com/partnercentral/home\">AWS Partner Central</a>. These items have moved from the AWS Marketplace Management Portal to Settings &gt; Tax and invoices, where sellers manage their tax summary, tax interview, tax registration, tax documents, and invoices in one place. Colombian sellers can complete their tax registration, upload their RUT for verification, track their registration and tax verification status, and download the buyer information they need to issue electronic invoices from their own systems.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/tax-services.html#tax-services-colombia\">Tax services: Colombia</a> and <a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/provide-tax-information.html\">Step 2: Provide tax information</a> in the AWS Marketplace Seller Guide, and <a href=\"https://aws.amazon.com/tax-help/colombia/#Additional_Information\">AWS Tax Help: Colombia</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/aws-marketplace-and-partners,marketing:marchitecture/partner-network"
+          ]
+        },
+        {
+          "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "summary": "<p>Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost.</p> \n<p>You can create inbound and outbound IPv4 Resolver endpoints on multi-rack second-generation Outposts. Inbound endpoints let your on-premises systems resolve names hosted on your Outpost, and outbound endpoints let your Outpost resolve on-premises names. This capability was already available on first-generation Outposts racks. Because resolution runs on the rack, DNS keeps working even when the Outpost loses its connection to the parent Region.</p> \n<p>Route 53 Resolver on multi-rack second-generation Outposts is available in US East (N. Virginia), US East (Ohio), US West (N. California), US West (Oregon). Pricing is the same as on first-generation Outposts racks, $0.125 per ENI per hour. To get started, see the <a href=\"https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/outpost-resolver.html\" target=\"_blank\" rel=\"noopener noreferrer\">Route 53 Resolver on Outposts documentation</a>. For pricing details, see <a href=\"https://aws.amazon.com/route53/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon Route 53 pricing</a>.</p>",
+          "categories": [
+            "general:products/aws-outposts,general:products/amazon-route-53"
+          ]
+        },
+        {
+          "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "summary": "<p>Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agents. Businesses can turn order confirmations, appointment reminders, newsletters, and other communications into interactive experiences where recipients can ask questions, make requests, and complete tasks without leaving their email inbox. Autonomous Replies also supports customer-initiated conversations through dedicated email addresses, such as support or booking addresses.</p> \n<p>With Autonomous Replies, customers can connect AI agents running on Amazon Bedrock AgentCore or integrate their own agents and business logic using AWS Lambda. Amazon SES manages email receiving, message threading, conversation history, and response delivery, enabling developers to focus on their agent's intelligence and business logic. Customers can configure, test, and monitor their conversational email experiences through a guided setup experience in the Amazon SES console or configure the underlying capabilities through APIs.</p> \n<p>Autonomous Replies is available in all <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where <a href=\"https://aws.amazon.com/ses/\">Amazon SES</a> is available. The guided console experience is available to customers on SES Essentials, Pro, and Enterprise pricing plans in Regions where Amazon Bedrock AgentCore is available. Customers using à la carte pricing can configure the capability through APIs.</p> \n<p>To get started, open Autonomous replies in the <a href=\"https://console.aws.amazon.com/ses/home#/autonomous-replies/overview\">Amazon SES console</a>, where a setup wizard creates every resource in a few steps. To learn more, visit Autonomous Replies in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/autonomous-replies.html\"><i>Amazon SES Developer Guide</i></a>, and <a href=\"https://aws.amazon.com/ses/pricing/\">Amazon SES pricing</a> page.</p>",
+          "categories": [
+            "general:products/aws-lambda,general:products/amazon-ses,marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
+          ]
+        },
+        {
+          "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/rds/aurora/dsql/?refid=f1097432-a884-4027-abe8-3dbd6d9c5cdc\">Amazon Aurora DSQL</a> is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable retention window of up to 35 days. PITR provides continuous backups with sub-second granularity. Previously, periodic snapshots meant data written between backups could not be recovered, leaving gaps in recovery coverage. Now, customers can recover from unwanted data changes caused by human or application errors by specifying a date and time, and Aurora DSQL creates a new cluster with the data as it existed at that exact moment.</p>\n<p>Customers configure a retention window of 1 to 35 days using the Aurora DSQL console, AWS CLI, or AWS SDKs.</p>\n<p>PITR is available in all <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where Aurora DSQL is available. PITR incurs charges for storage based on average cluster size plus journal writes retained within the configured retention window, and charges for restore operations. For pricing information, see <a href=\"https://aws.amazon.com/rds/aurora/dsql/pricing/\">Aurora DSQL pricing</a>. To learn more, see <a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/point-in-time-recovery.html\" target=\"_blank\">point-in-time recovery</a> in the Aurora DSQL User Guide.</p>",
+          "categories": [
+            "marketing:marchitecture/databases"
+          ]
+        },
+        {
+          "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
+          "published": "2026-12-10T05:30:00+00:00",
+          "summary": "<p>Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. This extends VPC origins to applications that terminate TLS at Layer 4, so your NLB handles certificate management and decryption instead of your backend targets.</p> \n<p>Previously, VPC origins supported only NLBs with TCP listeners. To terminate TLS at your NLB, you had to place it in a public subnet and restrict access with security groups, access control lists, and other controls that you had to maintain over time. Now you can place NLBs with TLS listeners in private subnets and make CloudFront the only entry point to your application. This reduces your attack surface and simplifies security management.</p> \n<p>To get started, add your NLB with a TLS listener as a VPC origin, the same way you add any NLB as a VPC origin. NLBs with TLS listeners as VPC origins are available in all AWS Commercial Regions where VPC origins is supported. There is no additional cost for using NLBs with TLS listeners as VPC origin. To learn more, visit <a href=\"https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-vpc-origins.html\">CloudFront VPC origins</a>.</p>",
+          "categories": [
+            "general:products/amazon-cloudfront,marketing:marchitecture/networking-and-content-delivery"
+          ]
+        },
         {
           "title": "You can now talk with AWS Quick (Preview)",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
@@ -158,21 +257,21 @@
           ]
         },
         {
-          "title": "AWS HealthOmics now supports flexible accelerator selection",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
-          "published": "2026-12-08T08:00:00+00:00",
-          "summary": "<p>AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of&nbsp;resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of instances, increasing the speed at which your task is placed on an instance.&nbsp;<a href=\"https://aws.amazon.com/healthomics/\">AWS HealthOmics</a> is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows.</p> \n<p>With flexible accelerator selection, you can specify multiple compatible accelerator types and instance sizes using vCPU and memory ranges, as well as any disks requirement you set.&nbsp;HealthOmics will search every matching instance type simultaneously and run the task on the first available match, rather than searching sequentially in the cost-based or generation-based order of the predefined accelerator bundles that HealthOmics offers. Researchers and bioinformaticians running accelerator-intensive pipelines, such as variant calling, protein modeling, or whole genome sequencing (WGS), can use flexible accelerator selection to reduce time spent diagnosing and resubmitting runs due to accelerator constraints and keep production workflows running.</p> \n<p>Flexible accelerator selection is available for WDL and Nextflow workflows in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, see <a href=\"https://docs.aws.amazon.com/omics/latest/dev/flexible-accelerator-selection.html\">flexible accelerator selection</a> in the AWS HealthOmics User Guide.</p>",
-          "categories": [
-            "marketing:industry/life-sciences,marketing:industry/healthcare,general:products/amazon-omics,marketing:marchitecture/compute"
-          ]
-        },
-        {
           "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
           "published": "2026-12-08T08:00:00+00:00",
           "summary": "<p>AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role session.</p> \n<p>Your IdP applies these controls by including new AWS namespaced claims in the OIDC tokens it issues. AWS STS evaluates these claims during AssumeRoleWithWebIdentity API calls to ensure that the requested IAM role is authorized by your IdP and that the resulting role session uses the name and maximum duration your IdP specifies. These claims are optional, and existing integrations continue to work without changes.</p> \n<p>This capability is available in all AWS commercial Regions, the AWS GovCloud (US) Regions, the China Regions, and the AWS European Sovereign Cloud (Germany) Region. To learn more, see <a href=\"https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRoleWithWebIdentity.html\" target=\"_blank\" rel=\"noopener noreferrer\">AssumeRoleWithWebIdentity API Reference</a> and <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_iam-condition-keys.html#condition-keys-sts\" target=\"_blank\" rel=\"noopener noreferrer\">Available keys for AWS STS</a> in the IAM User Guide.</p>",
           "categories": [
             "marketing:marchitecture/security-identity-and-compliance,general:products/aws-security-token-service"
+          ]
+        },
+        {
+          "title": "AWS HealthOmics now supports flexible accelerator selection",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+          "published": "2026-12-08T08:00:00+00:00",
+          "summary": "<p>AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of&nbsp;resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of instances, increasing the speed at which your task is placed on an instance.&nbsp;<a href=\"https://aws.amazon.com/healthomics/\">AWS HealthOmics</a> is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows.</p> \n<p>With flexible accelerator selection, you can specify multiple compatible accelerator types and instance sizes using vCPU and memory ranges, as well as any disks requirement you set.&nbsp;HealthOmics will search every matching instance type simultaneously and run the task on the first available match, rather than searching sequentially in the cost-based or generation-based order of the predefined accelerator bundles that HealthOmics offers. Researchers and bioinformaticians running accelerator-intensive pipelines, such as variant calling, protein modeling, or whole genome sequencing (WGS), can use flexible accelerator selection to reduce time spent diagnosing and resubmitting runs due to accelerator constraints and keep production workflows running.</p> \n<p>Flexible accelerator selection is available for WDL and Nextflow workflows in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, see <a href=\"https://docs.aws.amazon.com/omics/latest/dev/flexible-accelerator-selection.html\">flexible accelerator selection</a> in the AWS HealthOmics User Guide.</p>",
+          "categories": [
+            "marketing:industry/life-sciences,marketing:industry/healthcare,general:products/amazon-omics,marketing:marchitecture/compute"
           ]
         },
         {
@@ -289,15 +388,6 @@
           ]
         },
         {
-          "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
-          "published": "2026-12-07T08:00:00+00:00",
-          "summary": "<p>Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan.</p>\n<p>With the Japan geographic inference profile, Amazon Bedrock routes requests between the Tokyo and Osaka Regions to help maintain throughput and availability during peak demand, while customer data stays within Japan. This helps organizations with data residency requirements, including those in financial services, healthcare, and the public sector, adopt Claude Sonnet 5.5 for coding, agentic workflows, and knowledge work. Claude Sonnet 5.5 is also available with Global cross-Region inference for workloads that need the highest throughput without geographic constraints.</p>\n<p>To get started, use the inference profile ID jp.anthropic.claude-sonnet-5-5 from Asia Pacific (Tokyo) or Asia Pacific (Osaka). To learn more, see the Claude Sonnet 5.5 <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html\" target=\"_blank\">model card</a> and <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\" target=\"_blank\">regional availability</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
-          ]
-        },
-        {
           "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
           "published": "2026-12-07T08:00:00+00:00",
@@ -313,6 +403,15 @@
           "summary": "<p>Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7in-16TB instances offer 16 TiB of DDR5 memory, enabling customers to scale transaction processing throughput in a fast growing data environment.</p> \n<p>U7in-16TB instances provide 896 vCPUs, up to 100 Gbps of Amazon EBS bandwidth for faster data loading and backups, and 200 Gbps of network bandwidth with support for ENA Express. U7i instances are well suited for customers running mission critical in-memory databases such as SAP HANA, Oracle, and SQL Server.</p> \n<p>To learn more about U7i instances, visit the <a href=\"https://aws.amazon.com/ec2/instance-types/u7i/\" target=\"_blank\">Amazon EC2 U7i instances page</a>.</p>",
           "categories": [
             "marketing:marchitecture/compute,general:products/amazon-ec2"
+          ]
+        },
+        {
+          "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+          "published": "2026-12-07T08:00:00+00:00",
+          "summary": "<p>Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan.</p>\n<p>With the Japan geographic inference profile, Amazon Bedrock routes requests between the Tokyo and Osaka Regions to help maintain throughput and availability during peak demand, while customer data stays within Japan. This helps organizations with data residency requirements, including those in financial services, healthcare, and the public sector, adopt Claude Sonnet 5.5 for coding, agentic workflows, and knowledge work. Claude Sonnet 5.5 is also available with Global cross-Region inference for workloads that need the highest throughput without geographic constraints.</p>\n<p>To get started, use the inference profile ID jp.anthropic.claude-sonnet-5-5 from Asia Pacific (Tokyo) or Asia Pacific (Osaka). To learn more, see the Claude Sonnet 5.5 <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html\" target=\"_blank\">model card</a> and <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\" target=\"_blank\">regional availability</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
           ]
         },
         {
@@ -348,101 +447,6 @@
           "published": "2026-12-02T16:00:00+00:00",
           "summary": "<p>AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can request an analysis through custom agents, chat, or webhooks, or turn on automatic pull request analysis for your developers' code repositories.</p> \n<p>Code change risk analysis uses production intelligence to check whether a code change will break your observability metrics and alarms. It also checks whether AWS Identity and Access Management (IAM) or resource policies in your production environments will stop the code change from working as expected, and whether data flows will fail in a target production environment.</p> \n<p>You can now set review depth for each branch in a repository. Static code analysis delivers faster, more cost-efficient reviews. Verification testing provides deeper validation, confirming findings for more accurate results. For example, reviews requested by a coding agent can run static analysis, while merges to the main branch run verification testing. You configure branch settings in the .aws-code-review.yaml file, and you can choose review depth in chat or through MCP. Verification testing environments support customer managed keys in AWS Key Management Service (AWS KMS).</p> \n<p>For <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/06/aws-devops-agent-release-management/\">preview</a> customers, release readiness review is now code change risk analysis. Release testing will no longer be available as of December 2, 2026.</p> \n<p>Code change risk analysis is available in all commercial <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html\">AWS Regions</a> where AWS Ops Agent is available. It is available at no additional cost through February 2, 2027.&nbsp;After that, static analysis and verification testing will be billed as separate line items at different rates. To learn more, visit the <a href=\"https://aws.amazon.com/devops-agent/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\">pricing page</a> and the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/working-with-devops-agent-code-change-risk-analysis-index.html\" target=\"_blank\" rel=\"noopener noreferrer\">User Guide</a>. To get started, connect your code repositories in your Agent Space.</p> \n<p>&nbsp;</p>",
           "categories": []
-        },
-        {
-          "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
-          "published": "2026-12-02T16:00:00+00:00",
-          "summary": "<p>Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the production database to run and validate migrations in parallel, without coordinating access to a shared staging environment or queuing behind one another. As AI agents increase the pace of application and database schema changes, branching helps you keep database testing moving at the pace of application development.</p> \n<p>Each branch runs on its own serverless compute that scales to zero and uses copy-on-write storage, so changes made during testing do not affect production data. There is no additional charge for branching, and you pay only for the serverless compute your branches consume and the data changed within the branch, billed at existing Aurora serverless rates. Aurora manages each branch's infrastructure and deletes branches when their time-to-live expires, and branches inherit the parent cluster's encryption, IAM controls, database users and roles, and dynamic data masking policies, so sensitive data stays protected.</p> \n<p>Database branching is available in preview for Aurora PostgreSQL versions 17 and higher in the following AWS Regions: US East (Ohio), Europe (Frankfurt), and Asia Pacific (Mumbai). Developers and AI coding agents can create and manage branches through the AWS Management Console, AWS CLI, SDKs, and the AWS MCP Server. To learn more, visit <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html\" target=\"_blank\" rel=\"noopener noreferrer\">Aurora User Guide.&nbsp;</a></p>",
-          "categories": [
-            "general:products/amazon-aurora"
-          ]
-        },
-        {
-          "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
-          "published": "2026-12-02T15:00:00+00:00",
-          "summary": "<p>Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It gives you accurate, verified answers to networking questions in minutes, at the scale of your entire network, so they can resolve issues faster and prevent future ones.</p> \n<p>Until now, AWS Ops Agent answered networking questions by gathering resource configuration by making individual AWS API calls, and correlating with AWS CloudTrail changes, metrics, and logs. With the networking specialist, AWS Ops Agent improves the accuracy, efficiency, and confidence of its reasoning. It does so by applying AWS networking runbooks and best practices learned from real AWS networking incidents, builds a topology of your network ahead of time to answer faster across thousands of Amazon Virtual Private Clouds (Amazon VPCs) across accounts and Regions, and uses automated reasoning to verify paths rather than infer them.</p> \n<p>You can ask questions such as:</p> \n<ul> \n <li>\"Why did payments slow down after the routing change?\" The specialist uses networking runbooks to find that a firewall had expired idle connections, so requests retried, a cause a route check would miss.</li> \n</ul> \n<ul> \n <li>\"Can any of my AWS WAF WebACLs be bypassed?\" The specialist analyzes your network to raise findings for firewall configurations that don't meet AWS best practices and prioritizes them based on Internet reachability.</li> \n</ul> \n<ul> \n <li>\"Is my development VPC isolated from my production VPC?\" Automated reasoning checks every path between them and shows where isolation breaks or confirms that it holds, so the answer is verified.</li> \n</ul> \n<p>AWS Ops Agent for networking is available in preview at no charge in select <a href=\"https://docs.aws.amazon.com/network-manager/latest/ops-agent-networking/ops-agent-networking-supported-regions.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Regions</a>. To get started, add the Networking specialist to your Agent Space in the AWS Ops Agent <a href=\"https://us-east-1.console.aws.amazon.com/aidevops/home?region=us-east-1\" target=\"_blank\" rel=\"noopener noreferrer\">console</a>.</p>",
-          "categories": []
-        },
-        {
-          "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
-          "published": "2026-12-02T08:24:00+00:00",
-          "summary": "<p>AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams.</p> \n<p>You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It gets read-only access to cost and usage data across your member accounts, plus Amazon CloudWatch metrics and AWS CloudTrail activity for investigations. The agent can also answer questions in natural language from your AWS Cost and Usage Report data, at line-item detail such as cost by resource or by tag; turn it on when you create an agent space, or in the settings of an existing one. New skills include Savings Plans recommendations and Savings Plans purchase analysis.</p> \n<p>Teams using AWS Ops Agent can connect their agent space to an AWS Ops Agent for FinOps agent space and ask cost questions in chat. Engineers working through an incident or a deployment can check the cost of the services they run without switching tools. Answers follow the connected agent space’s permissions. Existing agent spaces, automations and reports keep working as they do today.&nbsp;</p> \n<p>AWS Ops Agent for FinOps is available in preview in US East (N. Virginia). To get started, visit the Ops Agent for FinOps <a href=\"https://aws.amazon.com/finops-agent/\">site</a> or <a href=\"https://docs.aws.amazon.com/finops-agent/\">documentation</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/cost-management"
-          ]
-        },
-        {
-          "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easier to keep your database clusters up to date. As demand changes, you can add database clusters to increase capacity or consolidate database clusters to reduce costs.</p> \n<p>For applications that partition data across database clusters, database cluster groups provide a serverless routing layer with a single routing endpoint that directs each query to the database holding the data, reducing custom routing logic. The routing layer supports schema-based, hash, modulo, prefix and column function-based routing to support your existing partitioning strategy. With managed data movement, you can move tables or databases between clusters to balance demand while the source cluster continues serving traffic, and applications using the routing endpoint access the data in its new location without changing how existing applications work. You continue to access, configure, and tune each database using familiar open source tools and existing application connections.</p> \n<p>Database cluster groups are available in preview for Aurora MySQL 8.4 in these <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\"><u>AWS Regions</u></a>: US East (N. Virginia), US East (Ohio), US West (Oregon), Asia Pacific (Mumbai), Asia Pacific (Tokyo), Asia Pacific (Malaysia), Asia Pacific (Thailand), Europe (Ireland), and Europe (Spain). There is no additional charge for database cluster groups during preview, and enrolled database clusters continue to be billed at standard Aurora rates.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups.html\">database cluster groups for Aurora</a>. Get started with database cluster groups using the Amazon <a href=\"https://console.aws.amazon.com/rds/\">RDS console</a>, AWS CLI, or AWS SDK.</p>",
-          "categories": [
-            "marketing:marchitecture/databases,general:products/amazon-rds,general:products/amazon-aurora"
-          ]
-        },
-        {
-          "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup.</p> \n<p>For networking (preview), AWS Ops Agent uses automated reasoning to troubleshoot connectivity issues across your accounts and Regions, finds missing or misconfigured firewalls, and recommends ways to improve network resiliency and close monitoring gaps. Available in US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, Stockholm), and Asia Pacific (Mumbai, Singapore, Sydney, Tokyo).</p> \n<p>For AI workload operations, AWS Ops Agent uses skills drawn from over 30,000 real-world support cases to troubleshoot and improve your Amazon Bedrock, Amazon Bedrock AgentCore, and Amazon SageMaker deployments. It checks configuration, permissions, token spend, guardrails, and retrieval quality, and can generate an operational readiness report that ranks gaps by impact.</p> \n<p>For FinOps (preview), AWS Ops Agent answers your cost questions, surfaces rightsizing, idle resource, and Savings Plans recommendations, and investigates cost anomalies. You can set it up once for your entire AWS Organization. Available in US East (N. Virginia).</p> \n<p>For architecture, AWS Ops Agent integrates with Well-Architected optimization to assess your infrastructure and IaC templates against AWS best practices and prioritize fixes by business goals, impact, and effort. Available in all commercial Regions.</p> \n<p>To get started, turn on these capabilities in your Agent Space, or download the AI workload operations skills from the <a href=\"https://aws.github.io/tools-for-devops-agent/\">AWS Ops Agent Tools repository.</a> See all the latest AWS Ops Agent features on the&nbsp;<a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\">release history</a>&nbsp;page.</p>",
-          "categories": [
-            "marketing:marchitecture/artificial-intelligence"
-          ]
-        },
-        {
-          "title": "AWS Ops Agent integrates with Well-Architected optimization",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.</p> \n<p>It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-to-use AWS Systems Manager (SSM) runbooks to automate supported fixes. You can also upload AWS CloudFormation, Terraform, or AWS Cloud Development Kit (AWS CDK) files to get specific infrastructure as code recommendations. A guided setup simplifies onboarding across your AWS Organization, and you can refresh assessments on demand or on a schedule.&nbsp;</p> \n<p>Share Well-Architected optimization profiles with the teams who act on findings and provide additional context about your applications and workload priorities to get recommendations tailored to how your applications work and what they need most. Export reports to track the impact of your recommendations and share results with leadership.</p> \n<p>For the list of AWS Regions where AWS Ops Agent is available, see the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html?refid=77f1fbea-4ad5-4c1d-b16e-e5634ca5086e\">supported Regions table</a>. Well-Architected optimization is included at no additional cost with Business+, Enterprise and Unified Operations support plans.</p> \n<p>Get started <a href=\"https://us-east-1.console.aws.amazon.com/wellarchitected/home?region=us-east-1#/\">here</a>.</p>",
-          "categories": [
-            "general:products/aiml,general:products/aws-support,general:products/aws-organizations,general:products/aws-systems-manager"
-          ]
-        },
-        {
-          "title": "AWS Ops Agent  adds constellations for cross-team incident response",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and brings the right team's Agent Spaces into cross-team incident investigations. Each team configures and manages their own agent's skills, memories, capabilities, and permissions.</p> \n<p>When incidents span multiple teams and applications, response can break down into repeated escalations and lost context at handoffs. Constellations help you avoid this. A lead Agent Space acts as incident commander and autonomously engages member Agent Spaces to investigate the resources they own. Findings are shared in real time, so your teams can work from shared context from the start and get to root cause faster.&nbsp;</p> \n<p>See the latest AWS Ops Agent features on the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\" style=\"background-color: rgb(255,255,255);\">release history</a> page. For the list of AWS Regions where AWS Ops Agent is available, see the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html\">supported Regions table</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/management-and-governance"
-          ]
-        },
-        {
-          "title": "AWS CodeDeploy agent now supports macOS",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>AWS CodeDeploy now supports macOS in CodeDeploy agent version 2.1.2 and later, extending deployment capabilities beyond Linux and Windows. CodeDeploy is a fully managed deployment service that automates software deployments to a variety of compute services: Amazon EC2, on-premises servers, Amazon ECS, and AWS Lambda. Teams building for Apple platforms can now bring their Mac infrastructure into the same automated deployment workflows as the rest of their fleet.</p>\n<p>With macOS support, you can use CodeDeploy to automate application deployments to Mac-based build servers, development machines, and test environments. You can also build unified pipelines across Windows, Linux, and macOS through a single service, maintaining consistent deployment practices across all platforms. The 2.x agent also adds support for Windows Server 2025, RHEL 10, Oracle Linux 8–10, Rocky Linux 9–10, CentOS Stream 9–10, SLES 15, Debian 11–13, Ubuntu Server 24.04–26.04, and ARM (aarch64) architectures.</p>\n<p>These latest CodeDeploy agent versions are available in all commercial AWS Regions, the AWS GovCloud (US) Regions, and the AWS European Sovereign Cloud.</p>\n<p>To get started, visit the <a href=\"https://aws.amazon.com/codedeploy/\">AWS CodeDeploy product page</a> and refer to the <a href=\"https://docs.aws.amazon.com/codedeploy/latest/userguide/codedeploy-agent.html\" target=\"_blank\">CodeDeploy agent documentation</a> for installation and configuration instructions. For pricing details, see the <a href=\"https://aws.amazon.com/codedeploy/pricing/\">AWS CodeDeploy pricing page</a>.</p>",
-          "categories": [
-            "general:products/aws-govcloud-us,general:products/aws-codedeploy"
-          ]
-        },
-        {
-          "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control.</p> \n<p>Finding the root cause is only part of incident response. You still need to act on it safely. With directed mitigation plans, you define which actions AWS Ops Agent can take and approve actions before they run. AWS Ops Agent checks that each action is safe to apply before it runs, confirms afterward that the issue is resolved, and shows each step as it happens. You reduce time to mitigation without giving up oversight.</p> \n<p>See all the latest AWS Ops Agent features on the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\">release history</a> page. For the list of AWS Regions where AWS Ops Agent is available, see the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html\">supported Regions table</a>.</p>",
-          "categories": []
-        },
-        {
-          "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to run on shared clusters. Each tenant, represented as a data group, can now be encrypted with its own AWS KMS key, restored from a backup independently, and moved between clusters within seconds, with no application changes.</p> \n<p>Traditionally, developers building multi-tenant applications had to choose between a dedicated database cluster per tenant for individual control, which raises cost and operational burden, or a shared cluster that lowers cost but gives up per-tenant flexibility. With data groups, you no longer have to choose up front. Each tenant is managed independently within a shared cluster, so you keep per-tenant control while sharing infrastructure. &nbsp;As needs evolve, you can move a tenant to a different cluster in seconds regardless of data size, enabling you to give a fast-growing tenant its own dedicated cluster, consolidate underutilized clusters as workloads shrink, or rebalance tenants to resolve noisy-neighbor contention, without building custom tooling. You can also restore a single data group on its own, for instance to recover from human error, without restoring the entire cluster.</p> \n<p>You can use data groups with Amazon Aurora PostgreSQL version 19 beta 4 in the Amazon RDS Database Preview environment in the US East (Ohio) Region through the Amazon RDS console, AWS CLI, and Amazon RDS API. To learn more, see the <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups.html\">user guide</a>.&nbsp;</p>",
-          "categories": [
-            "general:products/amazon-rds,general:products/amazon-aurora,marketing:marchitecture/databases"
-          ]
-        },
-        {
-          "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply select an Aurora PostgreSQL cluster, a target S3 Tables bucket, and the tables to replicate, and Aurora handles the rest, with no pipelines to build or maintain.</p> \n<p>With this integration, you and your AI agents can analyze operational data within minutes of a change, alongside the rest of the data in your data lake. For example, you can run dashboards and reports on data that is minutes old. You define the replication scope at the database, schema, or table level, and apply column-level filters at the source to exclude sensitive data such as personally identifiable information (PII). After the initial sync, Aurora automatically replicates inserts, updates, deletes, and schema changes from your source tables to Amazon S3 Tables. You can then query the replicated tables with Amazon Athena, Amazon EMR, or other Iceberg-compatible engines.&nbsp;</p> \n<p>This integration is available in preview for Aurora PostgreSQL versions 16.4 and higher, 17.4 and higher, and 18.3 and higher, in all AWS commercial Regions where both services are available.</p> \n<p>You can configure an integration through the Amazon RDS console, AWS CLI, AWS SDK, or AWS CloudFormation on provisioned and Aurora Serverless clusters. To learn more, see the Aurora Integrations <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.html\" target=\"_blank\" rel=\"noopener noreferrer\">documentation</a>.</p>",
-          "categories": [
-            "general:products/amazon-s3,general:products/amazon-aurora,marketing:marchitecture/databases,general:products/amazon-rds"
-          ]
         }
       ]
     },
@@ -450,87 +454,65 @@
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
         {
-          "title": "【開催報告】AWS FSI GenAI Builders Guild － 金融の未来を、生成AIで共に創る －",
-          "link": "https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91aws-fsi-genai-builders-guild-%EF%BC%8D-%E9%87%91%E8%9E%8D%E3%81%AE%E6%9C%AA%E6%9D%A5%E3%82%92%E3%80%81%E7%94%9F%E6%88%90ai%E3%81%A7%E5%85%B1/",
-          "published": "2026-12-10T08:03:56+00:00",
-          "summary": "2026年10月20日（火）、「AWS FSI GenAI Builders Guild」を開催しました。金融 […]",
+          "title": "Amazon Redshift で Apache Iceberg テーブルのタイムトラベルが可能に",
+          "link": "https://aws.amazon.com/jp/blogs/news/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
+          "published": "2026-12-11T03:36:43+00:00",
+          "summary": "Amazon Redshift で、AS OF TIMESTAMP 句を使って Apache Iceberg テーブルの過去のスナップショットをクエリできるようになりました。本記事では、Iceberg タイムトラベルの仕組みと構文を説明し、誤った書き込みからの復旧、変更分の同期、AI エージェントによる変更の監査といった活用例を紹介します。",
           "categories": [
-            "General"
+            "Advanced (300)",
+            "Amazon Redshift",
+            "Announcements"
           ]
         },
         {
-          "title": "【開催報告】あなたの隣で、AI が働く — AI チームメイト体験ワークショップ in 大阪",
-          "link": "https://aws.amazon.com/jp/blogs/news/aws-business-innovation-series-west-japan-04-20261028/",
-          "published": "2026-12-09T11:43:29+00:00",
-          "summary": "こんにちは。アマゾン ウェブ サービス ジャパン合同会社 ソリューションアーキテクトの辻林です。2026 年 10 月 28 日に、大阪オフィスにて「AWS Business Innovation Series - West Japan」の第 4 回を開催いたしました。本シリーズは、西日本のお客様のデジタル変革を加速することを目的に、生成 AI を活用した実践的なプログラムをお届けしているもので、今回が 2026 年の最終回です。ご参加いただいた皆様に、改めて御礼申し上げます。 本ブログでは、イベントの背景や当日の様子、参加者の皆様からいただいた声をお届けいたします。",
+          "title": "Aurora DSQL クラスターをポイントインタイムリカバリで保護する",
+          "link": "https://aws.amazon.com/jp/blogs/news/protect-aurora-dsql-clusters-with-point-in-time-recovery/",
+          "published": "2026-12-11T02:32:48+00:00",
+          "summary": "Amazon Aurora DSQL がネイティブのポイントインタイムリカバリ (PITR) に対応しました。1〜35 日の復旧期間内の任意のナノ秒時点に復元でき、1 TB のクラスターでも約 5 分で復元できます。本記事では、PITR の仕組み、有効化と復元の方法、IAM によるアクセス制御、料金を説明します。",
           "categories": [
+            "Announcements",
+            "DSQL",
+            "Intermediate (200)"
+          ]
+        },
+        {
+          "title": "Karpenter v1.15: GPU 対応プロビジョニング、スマートなノード修復、その他の新機能",
+          "link": "https://aws.amazon.com/jp/blogs/news/karpenter-v1-15-gpu-aware-provisioning-smarter-node-repair-and-more/",
+          "published": "2026-12-11T02:28:44+00:00",
+          "summary": "Karpenter v1.15 では、GPU トポロジーとデバイスを考慮したノードプロビジョニング、PDB 対応のスマートなノード修復、コンソリデーション効率を高める Pod 削除コスト管理など、AI/ML ワークロードを含む本番 Kubernetes 環境向けの主要機能が追加されました。",
+          "categories": [
+            "Amazon Elastic Kubernetes Service",
+            "Announcements",
+            "Expert (400)"
+          ]
+        },
+        {
+          "title": "Flutter UKI における Amazon Redshift の 10 年",
+          "link": "https://aws.amazon.com/jp/blogs/news/a-decade-of-amazon-redshift-at-flutter-uki/",
+          "published": "2026-12-11T02:13:04+00:00",
+          "summary": "Flutter UKI は 10 年以上にわたり、ミッションクリティカルなワークロードを Amazon Redshift で運用してきました。本記事では、DC1 から RA3、データ共有、Redshift Serverless、そして Graviton ベースの RG インスタンスへと、本番ワークロードのリプレイによる検証を重ねて進めてきたアーキテクチャの進化を紹介します。RG への移行ではプロデューサークラスターの合計クエリ時間が 77%、キュー待ち時間が 87% 短縮されました。",
+          "categories": [
+            "Advanced (300)",
+            "Amazon Redshift",
+            "Customer Solutions"
+          ]
+        },
+        {
+          "title": "米国フェニックスの AWS Quick ユーザーグループがエージェンティック AI を実践形式で体験",
+          "link": "https://aws.amazon.com/jp/blogs/news/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+          "published": "2026-12-11T01:34:37+00:00",
+          "summary": "Phoenix Area AWS Quick User Group が開催した、ライブのハンズオンワークショップの開催報告です。セッションとワークショップ、Quick のアップデート、参加者のフィードバック、ユーザーグループへの参加方法を紹介します。",
+          "categories": [
+            "Announcements",
             "AWS Quick",
-            "General",
-            "開催報告"
+            "Foundational (100)"
           ]
         },
         {
-          "title": "AXLBIT株式会社がAmazonBedrockAgentCoreで実現した 帳票確認・転記業務のマルチエージェント自動化",
-          "link": "https://aws.amazon.com/jp/blogs/news/genai-case-study-axlbit/",
-          "published": "2026-12-09T07:42:47+00:00",
-          "summary": "本ブログは AXLBIT株式会社 様と Amazon Web Services Japan 合同会社が共同で執 […]",
-          "categories": [
-            "Amazon Bedrock AgentCore",
-            "Customer Solutions",
-            "General",
-            "AI"
-          ]
-        },
-        {
-          "title": "ノンパートナーのエンジニアも Japan All AWS Credentials Engineers を目指そう！",
-          "link": "https://aws.amazon.com/jp/blogs/news/2027-japan-all-aws-credentials-engineers/",
-          "published": "2026-12-09T06:10:48+00:00",
-          "summary": "Japan All AWS Certifications Engineers は、ノンパートナーのエンジニアも表彰の対象に含めることにいたしました。 ぜひこの機会に Japan All AWS Credentials Engineers にチャレンジください！",
-          "categories": [
-            "AWS Training and Certification",
-            "AWS Certification",
-            "AWS 認定"
-          ]
-        },
-        {
-          "title": "NTTドコモ『dメニュー』が実践する Amazon OpenSearch Service による記事レコメンド",
-          "link": "https://aws.amazon.com/jp/blogs/news/docomo-dmenu-news-recommendation/",
-          "published": "2026-12-09T01:18:39+00:00",
-          "summary": "『dメニュー』は、株式会社NTTドコモ（以下、docomo）が提供するポータルサービスであり、ニュースをはじめとした多様な記事コンテンツをユーザーへ日々届けています。『dメニュー』のなかでも、ユーザーごとに「今このユーザーに合いそうな記事」を選び出して表示する記事レコメンドは、体験を左右する中心的な機能のひとつです。この記事レコメンドは、多数のリクエストを継続的に処理する大規模なオンラインシステムであり、その中核でベクトル検索基盤として Amazon OpenSearch Service を利用しています。 本記事では、この記事レコメンド基盤における Amazon OpenSearch Service の活用方法と、実運用のなかで積み重ねてきたチューニングの工夫を紹介します。",
-          "categories": [
-            "Amazon OpenSearch Service",
-            "Amazon SageMaker AI"
-          ]
-        },
-        {
-          "title": "Chronos-3 の紹介：自然言語で予測をステアリングする",
-          "link": "https://aws.amazon.com/jp/blogs/news/introducing-chronos-3/",
-          "published": "2026-12-08T08:04:39+00:00",
-          "summary": "本ブログは、Amazon Science Blog “Introducing Chronos-3: Steering forecasts with natural language” を翻訳したものです。Chronos-3 は、祝日や開店、デプロイのメモといったテキストを与えて予測を変えられる時系列基盤モデルです。",
-          "categories": [
-            "Amazon Machine Learning",
-            "Artificial Intelligence",
-            "Foundation models",
-            "Generative AI",
-            "Technical How-to"
-          ]
-        },
-        {
-          "title": "AWS Transit Gateway と AWS Cloud WAN の 1:1 NAT のご紹介",
-          "link": "https://aws.amazon.com/jp/blogs/news/introducing-11-nat-on-aws-transit-gateway-and-aws-cloud-wan/",
-          "published": "2026-12-08T08:02:41+00:00",
-          "summary": "AWS Transit Gateway と AWS Cloud WAN が Regional Private NAT Gateway と統合し、マネージドな 1:1 NAT を提供するようになりました。重複した VPC CIDR、マルチクラウド接続での重複、複数パートナー VPN からの重複 CIDR 広告といったシナリオで、ネットワークの再番号付けや独自の NAT ソリューション構築なしに、静的かつステートレスなアドレス変換を実現できます。",
-          "categories": [
-            "AWS Cloud WAN",
-            "AWS Transit Gateway",
-            "Networking & Content Delivery"
-          ]
-        },
-        {
-          "title": "AWS 上の Smartsheet MCP で AI エージェントにワークフローのコンテキストを提供する",
-          "link": "https://aws.amazon.com/jp/blogs/news/workflow-context-for-ai-agents-with-smartsheet-mcp-on-aws/",
-          "published": "2026-12-08T07:45:47+00:00",
-          "summary": "Smartsheet が MCP Server の一般提供を始めました。本記事では、ビジネスユーザー向けの AWS Quick と開発者向けの Kiro から Smartsheet MCP Server につなぎ、AI エージェントに実際のワークフローのコンテキストを渡す 2 つの方法を、設定手順と使い方の例とともに紹介します。",
+          "title": "組織全体で AWS Quick と Kiro の利用状況と定着状況を監視する",
+          "link": "https://aws.amazon.com/jp/blogs/news/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+          "published": "2026-12-11T01:34:27+00:00",
+          "summary": "AWS Quick と Kiro の利用状況と導入状況を、利用状況データセットで監視する方法を説明します。ガイド付きのセットアップスクリプトでログを Amazon S3 に配信し、データセットとダッシュボードを作成して、Kiro のデータや組織データで拡張します。",
           "categories": [
             "Advanced (300)",
             "AWS Quick",
@@ -539,28 +521,47 @@
           ]
         },
         {
-          "title": "AWS Quick と Amazon Bedrock で RAG のアクセス制御を再考する",
-          "link": "https://aws.amazon.com/jp/blogs/news/rethinking-access-control-for-rag-with-amazon-quick-and-amazon-bedrock/",
-          "published": "2026-12-08T07:45:37+00:00",
-          "summary": "Microsoft SharePoint や Google Drive などのナレッジソースを RAG で使うとき、AI の回答に元の権限を正しく反映させるのは難しい課題です。本記事では、AWS Quick と Amazon Bedrock ナレッジベースが、クエリのたびに元のソースへ直接権限を確認する ACL のリアルタイム適用で、この課題をどう解決しているかを紹介します。",
+          "title": "ダッシュボード、データセット、エージェントを AWS Quick の 1 つの会話に統合する",
+          "link": "https://aws.amazon.com/jp/blogs/news/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+          "published": "2026-12-11T01:34:19+00:00",
+          "summary": "ダッシュボード、データセット、エージェントを 1 つの会話に統合する、AWS Quick のアーキテクチャを紹介します。リモートの MCP サーバーへの接続、データアクセスと ID、ガバナンス、成果と得られた教訓を説明します。",
           "categories": [
-            "Advanced (300)",
-            "Amazon Bedrock",
-            "Announcements",
-            "AWS Quick"
+            "AWS Quick",
+            "Intermediate (200)",
+            "Technical How-to"
           ]
         },
         {
-          "title": "月刊 AWS 製造 2026 年 12 月号",
-          "link": "https://aws.amazon.com/jp/blogs/news/monthly-manufacturing-202612/",
-          "published": "2026-12-08T05:53:37+00:00",
-          "summary": "みなさん、こんにちは。AWS の製造業の事業開発マネージャーの山本です。2026 年も残りわずかとなりましたが […]",
+          "title": "Microsoft Copilot のエージェントを AWS Quick に移行する",
+          "link": "https://aws.amazon.com/jp/blogs/news/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+          "published": "2026-12-11T01:34:10+00:00",
+          "summary": "Microsoft Copilot のエージェントを、AWS Quick のスキルやエージェントに移行する方法を紹介します。Agent To Quick Skill ワークフローを利用し、移行元の構成の取得、ナレッジソースとツールの対応付け、代表的なプロンプトによる評価までを説明します。",
           "categories": [
-            "Industries",
-            "Manufacturing",
-            "re:invent",
-            "Thought Leadership",
-            "AWS Manufacturing Monthly"
+            "AWS Quick",
+            "Foundational (100)",
+            "Technical How-to"
+          ]
+        },
+        {
+          "title": "エージェンティック OS: AWS Quick におけるエージェントの実行と連携の仕組み",
+          "link": "https://aws.amazon.com/jp/blogs/news/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+          "published": "2026-12-11T01:34:00+00:00",
+          "summary": "AWS Quick がエージェントを実行し調整する仕組みを、コンピューターのオペレーティングシステムになぞらえて説明します。ワーカーとセッション、1 つのランタイムで複数のサーフェスを動かす構成、ディープリサーチの事例を紹介します。",
+          "categories": [
+            "AWS Quick",
+            "Intermediate (200)",
+            "Thought Leadership"
+          ]
+        },
+        {
+          "title": "How aegise centralizes keys for remote key injection (RKI) and decryption with AWS Payment Cryptography",
+          "link": "https://aws.amazon.com/jp/blogs/news/aegise_apc_en/",
+          "published": "2026-12-10T11:50:35+00:00",
+          "summary": "This post was co-authored by aegise Corporation (former […]",
+          "categories": [
+            "Financial Services",
+            "General",
+            "Security, Identity, & Compliance"
           ]
         }
       ]
