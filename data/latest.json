@@ -1,9 +1,72 @@
 {
-  "generated_at": "2026-12-11T11:32:09.664549+00:00",
+  "generated_at": "2026-12-12T11:49:30.886492+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "items": [
+        {
+          "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+          "published": "2026-12-11T18:54:00+00:00",
+          "summary": "<p>Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete more challenging professional work across coding, visual design, engineering, finance, legal, tax, and data analysis workflows. </p> \n<p>Use GPT-6.3 Astra for demanding projects that require sustained reasoning and expert judgment, such as investigating complex codebases, reconciling competing inputs, analyzing documents and data, and creating professional deliverables. The model is designed to produce useful results with fewer detailed instructions and iterations, improving token efficiency and helping lower cost per task. With Amazon Bedrock, customers can use AWS capabilities to secure workloads, govern access, monitor usage, and audit model invocation activity. </p> \n<p>You can get started in the Amazon Bedrock console or programmatically through supported Amazon Bedrock APIs. For information about supported AWS Regions, endpoints, APIs, features, inference profiles refer to the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-openai.html\">Amazon Bedrock documentation.</a> For pricing information, see <a href=\"https://aws.amazon.com/bedrock/pricing/\">Amazon Bedrock pricing.</a></p>",
+          "categories": [
+            "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+          "published": "2026-12-11T16:56:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/rds/aurora/dsql/\">Amazon Aurora DSQL</a> now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target.</p> \n<p>A CDC stream delivers committed changes to a Kinesis data stream in your account, as one JSON record for each row with a net change. Using a CloudFormation template, you can pass the Aurora DSQL stream ARN and ID to other resources or stack outputs. You can update a stream's tags in place, and on a multi-Region cluster, a single stream in any one Region captures the changes committed in every Region of the cluster. The Aurora DSQL User Guide includes an example template that creates the Kinesis data stream, the IAM role, and the CDC stream for an existing cluster.</p> \n<p>CloudFormation support for CDC streams is available in all <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where Aurora DSQL is available. Standard <a href=\"https://aws.amazon.com/rds/aurora/dsql/pricing/\">Aurora DSQL</a> and Amazon Kinesis Data Streams charges apply. To learn more, see <a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html\">Configuring Aurora DSQL CDC streams using AWS CloudFormation</a> in the Aurora DSQL User Guide and <a href=\"https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html\">AWS::DSQL::Stream</a> in the AWS CloudFormation Template Reference.</p>",
+          "categories": [
+            "marketing:marchitecture/databases"
+          ]
+        },
+        {
+          "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+          "published": "2026-12-11T15:58:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/rds/sqlserver/\" target=\"_blank\"><u>Amazon RDS for SQL Server</u></a> and <a href=\"https://aws.amazon.com/rds/oracle/\" target=\"_blank\"><u>Amazon RDS for Oracle</u></a> now support cross-Region automated backups for DB instances that use <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIOPS.ModifyingExisting.AdditionalVolumes.html\" target=\"_blank\"><u>additional storage volumes</u></a>. Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases.</p> \n<p>Additional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a few steps. RDS then copies your automated snapshots and transaction logs to the target Region as soon as they are ready, so there is no copy process for you to manage. As transaction logs are uploaded to the target AWS Region frequently, you can achieve a Recovery Point Objective (RPO) of within the last few minutes. In the event of a disaster such as a source Region failure, you can perform a point-in-time-restore within minutes and recover the instance in the target Region with minimal data loss.</p> \n<p>This feature is available for Amazon RDS for SQL Server and Amazon RDS for Oracle in all commercial AWS Regions and the AWS GovCloud (US) Regions where cross-Region automated backup is supported. To learn more on how to set up cross-Region automated backup as well as supported Region pairs, please visit the <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReplicateBackups.html\" target=\"_blank\">Amazon RDS user guide</a>.&nbsp;</p>",
+          "categories": [
+            "marketing:marchitecture/databases,general:products/amazon-rds"
+          ]
+        },
+        {
+          "title": "Amazon S3 Vectors now supports server access logging",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+          "published": "2026-12-11T14:00:00+00:00",
+          "summary": "<p>Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files.</p> \n<p>When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector indexes in that bucket to a general purpose bucket in the same account and AWS Region. Each record captures the requester, operation, vector bucket, vector index, response status, and request timing, using the same space-delimited format as S3 server access logs for general purpose buckets. Records for query requests also show whether the request included a query vector, query text, a metadata filter, or a pagination token. This lets you reuse your existing log analysis workflows to query S3 Vectors logs with any query engine of your choice such as Amazon Athena or DuckDB.</p> \n<p>Server access logging for S3 Vectors is available in all AWS Regions except for AWS GovCloud (US) Regions. You can enable it using the AWS Management Console, AWS CLI, or the S3 Vectors API. To learn more, visit the <a href=\"https://aws.amazon.com/s3/features/vectors/\" target=\"_blank\" rel=\"noopener noreferrer\">S3 Vectors overview page</a> and <a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html\" target=\"_blank\" rel=\"noopener noreferrer\">S3 Vectors server access logging</a> in the Amazon S3 User Guide.</p>",
+          "categories": [
+            "marketing:marchitecture/storage,general:products/amazon-s3"
+          ]
+        },
+        {
+          "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+          "published": "2026-12-11T08:00:00+00:00",
+          "summary": "<p>AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or mapping your backend infrastructure.</p> \n<p>When you enable CID Encryption, NLB generates encryption keys, and stores them in an ELB-managed secret in AWS Secrets Manager. Your targets use these keys to encrypt the Connection ID following the IETF QUIC-LB specification, so only NLB can decode the routing information it needs to maintain session stickiness. Observers on the network see only opaque CID values.</p> \n<p>Keys rotate automatically every 7 days by default, and you can adjust the schedule in Secrets Manager or rotate on demand. Up to six keys can be active at once, and the oldest key is retired automatically at each rotation. Targets can retrieve keys through Secrets Manager APIs, the Secrets Manager Agent, the Amazon EKS Secrets Store CSI Driver, or Secrets Manager caching libraries.You enable CID Encryption when you create a target group.</p> \n<p>QUIC CID Encryption is available at no additional charge in all AWS commercial, AWS GovCloud (US) and China Regions where NLB supports QUIC. <a href=\"https://aws.amazon.com/secrets-manager/pricing/\">Standard Secrets Manager pricing</a> applies. To learn more, see the <a href=\"https://docs.aws.amazon.com/elasticloadbalancing/latest/network/quic-cid-encryption.html\">NLB User Guide.</a></p>",
+          "categories": [
+            "marketing:marchitecture/networking-and-content-delivery,general:products/amazon-elastic-load-balancing"
+          ]
+        },
+        {
+          "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+          "published": "2026-12-11T08:00:00+00:00",
+          "summary": "<p>AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet.</p> \n<p>You can use VPC endpoint policies to control access through the AWS Sign-In interface VPC endpoints. This helps you meet network isolation and access-control requirements for sign-in and authorization workflows that use AWS Sign-In endpoints.</p> \n<p>AWS Sign-In interface VPC endpoints are already available in all commercial AWS Regions and are now available in both AWS GovCloud (US) Regions. There is no additional charge beyond standard <a href=\"https://aws.amazon.com/privatelink/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS PrivateLink pricing</a>. To learn more, see the <a href=\"https://docs.aws.amazon.com/signin/latest/userguide/what-is-sign-in.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Sign-In User Guide</a>.</p>",
+          "categories": [
+            "general:products/aws-identity-and-access-management,marketing:marchitecture/security-identity-and-compliance"
+          ]
+        },
+        {
+          "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+          "published": "2026-12-11T08:00:00+00:00",
+          "summary": "<p>Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager_least-privilege.html#id_roles_create_role-manager_least-privilege_no-cost\" target=\"_blank\" rel=\"noopener noreferrer\">no-cost unused access analyzer</a> in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward least privilege.</p> \n<p>If your account already has a no-cost analyzer, its no-cost period extends from 90 days to 120 days, counted from the date AWS created the analyzer. If your account disabled role manager before this launch and has not received a no-cost analyzer, AWS provides one the next time you disable role manager.</p> \n<p>After the no-cost period ends, AWS removes the no-cost analyzer and its findings. The removal does not change your roles, permissions, or charges. If your account has no other unused access analyzer and you want to keep getting findings, you can create one at standard <a href=\"https://aws.amazon.com/iam/access-analyzer/pricing/\">IAM Access Analyzer pricing</a>.</p> \n<p>This capability is available in all commercial AWS Regions. To learn more, see the <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager.html\" target=\"_blank\" rel=\"noopener noreferrer\">IAM User Guide</a>.</p>",
+          "categories": [
+            "general:products/aws-iam,marketing:marchitecture/security-identity-and-compliance,marketing:marchitecture/management-tools"
+          ]
+        },
         {
           "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
@@ -59,22 +122,11 @@
           ]
         },
         {
-          "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-          "published": "2026-12-10T08:00:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/marketplace/\">AWS Marketplace</a> now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the commercial invoice.</p> \n<p>To apply the correct tax treatment, buyers in Colombia upload their tax ID and Taxpayer Registry Certificate (<i>Registro Único Tributario or RUT</i>) document in <a href=\"https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/manage-account-payment.html\">Tax Settings i</a>n the <a href=\"https://console.aws.amazon.com/costmanagement/\">AWS Billing and Cost Management console</a>. Buyers receive one commercial invoice per seller tax ID, which identifies the seller as the supplier. Colombian sellers remain responsible for issuing local electronic invoices under Colombian regulations. To support this, AWS shares the transaction details needed to issue local electronic invoices, along with the related commercial invoice.</p> \n<p>Also new, sellers can now manage tax settings, tax documents, and invoices in <a href=\"https://us-east-1.console.aws.amazon.com/partnercentral/home\">AWS Partner Central</a>. These items have moved from the AWS Marketplace Management Portal to Settings &gt; Tax and invoices, where sellers manage their tax summary, tax interview, tax registration, tax documents, and invoices in one place. Colombian sellers can complete their tax registration, upload their RUT for verification, track their registration and tax verification status, and download the buyer information they need to issue electronic invoices from their own systems.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/tax-services.html#tax-services-colombia\">Tax services: Colombia</a> and <a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/provide-tax-information.html\">Step 2: Provide tax information</a> in the AWS Marketplace Seller Guide, and <a href=\"https://aws.amazon.com/tax-help/colombia/#Additional_Information\">AWS Tax Help: Colombia</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/aws-marketplace-and-partners,marketing:marchitecture/partner-network"
-          ]
-        },
-        {
-          "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-          "published": "2026-12-10T08:00:00+00:00",
-          "summary": "<p>Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost.</p> \n<p>You can create inbound and outbound IPv4 Resolver endpoints on multi-rack second-generation Outposts. Inbound endpoints let your on-premises systems resolve names hosted on your Outpost, and outbound endpoints let your Outpost resolve on-premises names. This capability was already available on first-generation Outposts racks. Because resolution runs on the rack, DNS keeps working even when the Outpost loses its connection to the parent Region.</p> \n<p>Route 53 Resolver on multi-rack second-generation Outposts is available in US East (N. Virginia), US East (Ohio), US West (N. California), US West (Oregon). Pricing is the same as on first-generation Outposts racks, $0.125 per ENI per hour. To get started, see the <a href=\"https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/outpost-resolver.html\" target=\"_blank\" rel=\"noopener noreferrer\">Route 53 Resolver on Outposts documentation</a>. For pricing details, see <a href=\"https://aws.amazon.com/route53/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon Route 53 pricing</a>.</p>",
-          "categories": [
-            "general:products/aws-outposts,general:products/amazon-route-53"
-          ]
+          "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+          "published": "2026-12-10T15:07:00+00:00",
+          "summary": "<p>Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which customers most often request quota increases.</p> \n<p>Amazon Location Service is a fully managed service that lets developers add features such as maps, places, routes, geofences, and trackers to their applications. With today's increase, customers running high-throughput workloads such as fleet dispatch, route planning, address geocoding, and map display can scale without first requesting a quota increase, reducing friction when they are onboard new workloads or grow existing ones.</p> \n<p>The new default quotas are:</p> \n<ul> \n <li><p>Routes: The Enhanced CalculateRoutes and CalculateRouteMatrix APIs now default to 100 requests per second (previously 20 and 5). The previous version CalculateRoute and CalculateRouteMatrix APIs now default to 50 requests per second (previously 10 and 5).</p> </li> \n</ul> \n<ul> \n <li><p>Places: The Enhanced Geocode and ReverseGeocode APIs now default to 200 requests per second (previously 100), as does the SearchPlaceIndexForPosition API.</p> </li> \n</ul> \n<ul> \n <li><p>Maps: The Enhanced GetTile API now defaults to 5,000 requests per second (previously 2,000), and the Enhanced GetStaticMap API now defaults to 500 requests per second (previously 50).</p> </li> \n</ul> \n<p>The new default quotas apply automatically. To go beyond them, request an increase in the <a href=\"https://console.aws.amazon.com/servicequotas/home/services/geo/quotas\">Service Quotas console</a>. To learn more, see the Amazon Location Service <a href=\"https://docs.aws.amazon.com/general/latest/gr/location.html\">endpoints and quotas documentation</a> and the <a href=\"https://docs.aws.amazon.com/location/latest/developerguide/what-is.html\">Amazon Location Service Developer Guide</a>.</p> \n<p>The higher default quotas apply in all <a href=\"https://docs.aws.amazon.com/location/latest/developerguide/location-regions.html\">AWS Regions where Amazon Location Service is available</a>.</p>",
+          "categories": []
         },
         {
           "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
@@ -95,12 +147,48 @@
           ]
         },
         {
+          "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "summary": "<p>Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost.</p> \n<p>You can create inbound and outbound IPv4 Resolver endpoints on multi-rack second-generation Outposts. Inbound endpoints let your on-premises systems resolve names hosted on your Outpost, and outbound endpoints let your Outpost resolve on-premises names. This capability was already available on first-generation Outposts racks. Because resolution runs on the rack, DNS keeps working even when the Outpost loses its connection to the parent Region.</p> \n<p>Route 53 Resolver on multi-rack second-generation Outposts is available in US East (N. Virginia), US East (Ohio), US West (N. California), US West (Oregon). Pricing is the same as on first-generation Outposts racks, $0.125 per ENI per hour. To get started, see the <a href=\"https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/outpost-resolver.html\" target=\"_blank\" rel=\"noopener noreferrer\">Route 53 Resolver on Outposts documentation</a>. For pricing details, see <a href=\"https://aws.amazon.com/route53/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon Route 53 pricing</a>.</p>",
+          "categories": [
+            "general:products/aws-outposts,general:products/amazon-route-53"
+          ]
+        },
+        {
+          "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/marketplace/\">AWS Marketplace</a> now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the commercial invoice.</p> \n<p>To apply the correct tax treatment, buyers in Colombia upload their tax ID and Taxpayer Registry Certificate (<i>Registro Único Tributario or RUT</i>) document in <a href=\"https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/manage-account-payment.html\">Tax Settings i</a>n the <a href=\"https://console.aws.amazon.com/costmanagement/\">AWS Billing and Cost Management console</a>. Buyers receive one commercial invoice per seller tax ID, which identifies the seller as the supplier. Colombian sellers remain responsible for issuing local electronic invoices under Colombian regulations. To support this, AWS shares the transaction details needed to issue local electronic invoices, along with the related commercial invoice.</p> \n<p>Also new, sellers can now manage tax settings, tax documents, and invoices in <a href=\"https://us-east-1.console.aws.amazon.com/partnercentral/home\">AWS Partner Central</a>. These items have moved from the AWS Marketplace Management Portal to Settings &gt; Tax and invoices, where sellers manage their tax summary, tax interview, tax registration, tax documents, and invoices in one place. Colombian sellers can complete their tax registration, upload their RUT for verification, track their registration and tax verification status, and download the buyer information they need to issue electronic invoices from their own systems.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/tax-services.html#tax-services-colombia\">Tax services: Colombia</a> and <a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/provide-tax-information.html\">Step 2: Provide tax information</a> in the AWS Marketplace Seller Guide, and <a href=\"https://aws.amazon.com/tax-help/colombia/#Additional_Information\">AWS Tax Help: Colombia</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/aws-marketplace-and-partners,marketing:marchitecture/partner-network"
+          ]
+        },
+        {
+          "title": "AWS HealthOmics now supports G7 and G7e instances",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-g7-g7e-instances/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "summary": "<p>AWS HealthOmics now supports G7 and G7e instances, powered by NVIDIA RTX PRO 4500 and RTX PRO 6000 Blackwell Server Edition GPUs, respectively. Compared with G6 instances, G7 instances provide more GPU memory and higher memory bandwidth, so you can run larger biological foundation models and process larger inputs. <a href=\"https://aws.amazon.com/healthomics/\">AWS HealthOmics</a> is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.</p> \n<p>You can use G7 and G7e instances to run GPU-accelerated bioinformatics tools. G7 instances deliver up to 4.6x the AI inference performance of G6 instances, and G7e instances deliver up to 2.3x the inference performance of G6e instances. G7 instances provide 32 GB of GPU memory per GPU and up to 7.6 TB of local NVMe SSD storage. G7e instances provide 96 GB of GDDR7 GPU memory and nearly 1.6 TB/s of memory bandwidth per GPU, and up to 15.2 TB of local NVMe SSD storage. To run tasks on G7 and G7e instances, you can specify the accelerator types in your workflow definition.</p> \n<p>G7 and G7e support is available in the following AWS Regions: US East (N. Virginia, Ohio), US West (Oregon), and Europe (Frankfurt, London). For pricing, visit the <a href=\"https://aws.amazon.com/healthomics/pricing/\">AWS HealthOmics pricing page</a>. To learn more, visit <a href=\"https://docs.aws.amazon.com/omics/latest/dev/task-accelerators.html\" target=\"_blank\" rel=\"noopener noreferrer\">Task accelerators in a HealthOmics workflow</a>.</p>",
+          "categories": [
+            "marketing:industry/life-sciences,marketing:marchitecture/compute,general:products/amazon-omics"
+          ]
+        },
+        {
           "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
           "published": "2026-12-10T05:30:00+00:00",
           "summary": "<p>Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. This extends VPC origins to applications that terminate TLS at Layer 4, so your NLB handles certificate management and decryption instead of your backend targets.</p> \n<p>Previously, VPC origins supported only NLBs with TCP listeners. To terminate TLS at your NLB, you had to place it in a public subnet and restrict access with security groups, access control lists, and other controls that you had to maintain over time. Now you can place NLBs with TLS listeners in private subnets and make CloudFront the only entry point to your application. This reduces your attack surface and simplifies security management.</p> \n<p>To get started, add your NLB with a TLS listener as a VPC origin, the same way you add any NLB as a VPC origin. NLBs with TLS listeners as VPC origins are available in all AWS Commercial Regions where VPC origins is supported. There is no additional cost for using NLBs with TLS listeners as VPC origin. To learn more, visit <a href=\"https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-vpc-origins.html\">CloudFront VPC origins</a>.</p>",
           "categories": [
             "general:products/amazon-cloudfront,marketing:marchitecture/networking-and-content-delivery"
+          ]
+        },
+        {
+          "title": "AWS CloudFormation now supports organization-wide private type sharing",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/",
+          "published": "2026-12-09T19:53:00+00:00",
+          "summary": "<p>AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account. CloudFormation is an infrastructure as code service that lets you model and provision AWS and third-party resources. Previously, using a private resource type in multiple accounts meant registering it separately in each one, which added operational overhead and led to version drift across teams.</p> \n<p>With organization sharing, platform teams can publish a single, approved version of a custom resource type and make it available to every account that needs it. For example, a central platform team that builds a resource type for internal or AWS services can share it from the management account so application teams in all member accounts deploy the same vetted version.</p> \n<p>This capability is available in all commercial AWS Regions and the AWS GovCloud (US) Regions.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/registry-org-shared.html\">Sharing Private Resource Types</a> in the AWS CloudFormation User Guide, or visit the <a href=\"https://aws.amazon.com/cloudformation/\">AWS CloudFormation product page</a>.</p>",
+          "categories": [
+            "general:products/aws-cloudformation"
           ]
         },
         {
@@ -140,15 +228,6 @@
           ]
         },
         {
-          "title": "AWS Direct Connect announces maintenance signaling BGP communities",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
-          "published": "2026-12-09T08:00:00+00:00",
-          "summary": "<p>AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0).</p> \n<p>Customers can configure their routers to match these communities and reroute traffic according to their own routing policy while routes are still being advertised on the maintenance path. For example, an import policy can lower local preference or prepend the customer's own ASN when 7224:2200 is present. Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively. Once configured, the policy applies to all future maintenance events automatically — no per-event action required.</p> \n<p>This feature is available on private virtual interfaces and transit virtual interfaces across all AWS Direct Connect locations.</p> \n<p>To learn more, see the <a href=\"https://docs.aws.amazon.com/directconnect/latest/UserGuide/dx-maintenance.html\">Direct Connect maintenance documentation.</a></p>",
-          "categories": [
-            "general:products/aws-direct-connect"
-          ]
-        },
-        {
           "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
           "published": "2026-12-09T08:00:00+00:00",
@@ -164,6 +243,15 @@
           "summary": "<p><a href=\"https://aws.amazon.com/eks/\">Amazon Elastic Kubernetes Service (Amazon EKS)</a> now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and upgrades. The new insight helps platform teams keep worker nodes connected during a cluster CA rotation.</p>\n<p>Worker nodes that don't trust the successor CA lose connectivity to the cluster when it is activated. AWS automatically updates Amazon EKS Auto Mode and AWS Fargate worker nodes so they stay connected, while you update the nodes you manage, such as managed node groups. The insight appears automatically when a CA rotation on your cluster requires action, and it shows the readiness status of each worker node, along with the activation date and a recommended next step.</p>\n<p>The CA rotation worker node status insight is available in the Amazon EKS console and API at no additional cost, and there is nothing to enable. It is available in all AWS Regions where Amazon EKS CA rotation is available. To learn more, see <a href=\"https://docs.aws.amazon.com/eks/latest/userguide/certificate-authority-rotation.html\" target=\"_blank\">Rotate the EKS cluster certificate authority (CA)</a> and <a href=\"https://docs.aws.amazon.com/eks/latest/userguide/cluster-insights.html\" target=\"_blank\">the cluster insights documentation</a>.</p>",
           "categories": [
             "general:products/amazon-eks,marketing:marchitecture/compute,marketing:marchitecture/security-identity-and-compliance"
+          ]
+        },
+        {
+          "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+          "published": "2026-12-09T08:00:00+00:00",
+          "summary": "<p>AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0).</p> \n<p>Customers can configure their routers to match these communities and reroute traffic according to their own routing policy while routes are still being advertised on the maintenance path. For example, an import policy can lower local preference or prepend the customer's own ASN when 7224:2200 is present. Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively. Once configured, the policy applies to all future maintenance events automatically — no per-event action required.</p> \n<p>This feature is available on private virtual interfaces and transit virtual interfaces across all AWS Direct Connect locations.</p> \n<p>To learn more, see the <a href=\"https://docs.aws.amazon.com/directconnect/latest/UserGuide/dx-maintenance.html\">Direct Connect maintenance documentation.</a></p>",
+          "categories": [
+            "general:products/aws-direct-connect"
           ]
         },
         {
@@ -257,21 +345,21 @@
           ]
         },
         {
-          "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
-          "published": "2026-12-08T08:00:00+00:00",
-          "summary": "<p>AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role session.</p> \n<p>Your IdP applies these controls by including new AWS namespaced claims in the OIDC tokens it issues. AWS STS evaluates these claims during AssumeRoleWithWebIdentity API calls to ensure that the requested IAM role is authorized by your IdP and that the resulting role session uses the name and maximum duration your IdP specifies. These claims are optional, and existing integrations continue to work without changes.</p> \n<p>This capability is available in all AWS commercial Regions, the AWS GovCloud (US) Regions, the China Regions, and the AWS European Sovereign Cloud (Germany) Region. To learn more, see <a href=\"https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRoleWithWebIdentity.html\" target=\"_blank\" rel=\"noopener noreferrer\">AssumeRoleWithWebIdentity API Reference</a> and <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_iam-condition-keys.html#condition-keys-sts\" target=\"_blank\" rel=\"noopener noreferrer\">Available keys for AWS STS</a> in the IAM User Guide.</p>",
-          "categories": [
-            "marketing:marchitecture/security-identity-and-compliance,general:products/aws-security-token-service"
-          ]
-        },
-        {
           "title": "AWS HealthOmics now supports flexible accelerator selection",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
           "published": "2026-12-08T08:00:00+00:00",
           "summary": "<p>AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of&nbsp;resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of instances, increasing the speed at which your task is placed on an instance.&nbsp;<a href=\"https://aws.amazon.com/healthomics/\">AWS HealthOmics</a> is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows.</p> \n<p>With flexible accelerator selection, you can specify multiple compatible accelerator types and instance sizes using vCPU and memory ranges, as well as any disks requirement you set.&nbsp;HealthOmics will search every matching instance type simultaneously and run the task on the first available match, rather than searching sequentially in the cost-based or generation-based order of the predefined accelerator bundles that HealthOmics offers. Researchers and bioinformaticians running accelerator-intensive pipelines, such as variant calling, protein modeling, or whole genome sequencing (WGS), can use flexible accelerator selection to reduce time spent diagnosing and resubmitting runs due to accelerator constraints and keep production workflows running.</p> \n<p>Flexible accelerator selection is available for WDL and Nextflow workflows in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, see <a href=\"https://docs.aws.amazon.com/omics/latest/dev/flexible-accelerator-selection.html\">flexible accelerator selection</a> in the AWS HealthOmics User Guide.</p>",
           "categories": [
             "marketing:industry/life-sciences,marketing:industry/healthcare,general:products/amazon-omics,marketing:marchitecture/compute"
+          ]
+        },
+        {
+          "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+          "published": "2026-12-08T08:00:00+00:00",
+          "summary": "<p>AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role session.</p> \n<p>Your IdP applies these controls by including new AWS namespaced claims in the OIDC tokens it issues. AWS STS evaluates these claims during AssumeRoleWithWebIdentity API calls to ensure that the requested IAM role is authorized by your IdP and that the resulting role session uses the name and maximum duration your IdP specifies. These claims are optional, and existing integrations continue to work without changes.</p> \n<p>This capability is available in all AWS commercial Regions, the AWS GovCloud (US) Regions, the China Regions, and the AWS European Sovereign Cloud (Germany) Region. To learn more, see <a href=\"https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRoleWithWebIdentity.html\" target=\"_blank\" rel=\"noopener noreferrer\">AssumeRoleWithWebIdentity API Reference</a> and <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_iam-condition-keys.html#condition-keys-sts\" target=\"_blank\" rel=\"noopener noreferrer\">Available keys for AWS STS</a> in the IAM User Guide.</p>",
+          "categories": [
+            "marketing:marchitecture/security-identity-and-compliance,general:products/aws-security-token-service"
           ]
         },
         {
@@ -359,100 +447,28 @@
           "categories": [
             "marketing:marchitecture/databases,general:products/amazon-elasticache"
           ]
-        },
-        {
-          "title": "Amazon Connect Customer now supports multilingual conversational analytics",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
-          "published": "2026-12-07T08:00:00+00:00",
-          "summary": "<p>Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment analysis and redaction, are applied per language where available, and the summary is generated in the most spoken language.</p> \n<p>The set of languages is configured in a single flow block, eliminating the need for conditional logic or multiple flow blocks. For example, a flow can start by enabling conversational analytics, then provide customers with a greeting and a choice of language. Conversational analytics seamlessly transitions across the language choice and continues tracking language switches throughout the interaction.</p> \n<p>To learn more about conversational analytics, see the <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/contact-lens.html\" target=\"_blank\" rel=\"noopener noreferrer\">Connect Customer Administrator Guide</a>. For a list of conversational analytics features by AWS Region, refer to <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#contactlens_region\" target=\"_blank\" rel=\"noopener noreferrer\">Availability of Connect Customer features by Region</a>. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the <a href=\"https://aws.amazon.com/products/connect/customer/\">Amazon Connect Customer website</a>.</p>",
-          "categories": [
-            "general:products/aws-govcloud-us,general:products/amazon-connect"
-          ]
-        },
-        {
-          "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
-          "published": "2026-12-07T08:00:00+00:00",
-          "summary": "<p>New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on with AWS services. With seven activities available, choose any five and earn USD $20 for each, up to USD $100 in additional credits, on top of the USD $100 you receive when you sign up..</p>\n<p>In the Amplify activity, you launch a React, Next.js, Astro, or Nuxt app with a managed database and user sign-in. You can deploy from Git, from a zip file, or with an AI agent, and Amplify builds and hosts the app with no servers to manage. In the DynamoDB activity, you create a table and learn the essential settings for a serverless, fully managed NoSQL database.</p>\n<p>The activities are available to new customers on the Free account plan and the Paid account plan. You can find them in the Explore AWS widget on the AWS Console Home dashboard.</p>\n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier-plans-activities.html\" target=\"_blank\">Earning additional credits</a> in the AWS Billing User Guide, or visit <a href=\"https://aws.amazon.com/free/\">AWS Free Tier</a>.</p>",
-          "categories": [
-            "general:products/amazon-dynamodb,marketing:campaign/free-tier,general:products/aws-amplify,general:products/aws-account-billing"
-          ]
-        },
-        {
-          "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
-          "published": "2026-12-07T08:00:00+00:00",
-          "summary": "<p>Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations. Additionally, when automated interactions require human assistance, agents first receive a summary of the AI interaction, helping them understand context immediately and quickly address customer needs.</p> \n<p>To learn more about conversational analytics, see the <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/contact-lens.html\" target=\"_blank\" rel=\"noopener noreferrer\">Connect Customer Administrator Guide</a>. For a list of conversational analytics features by AWS Region, refer to <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#contactlens_region\" target=\"_blank\" rel=\"noopener noreferrer\">Availability of Connect Customer features by Region</a>. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the <a href=\"https://aws.amazon.com/products/connect/customer/\">Amazon Connect Customer website.</a></p>",
-          "categories": [
-            "general:products/aws-govcloud-us,general:products/amazon-connect"
-          ]
-        },
-        {
-          "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
-          "published": "2026-12-07T08:00:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/iot-core/\">AWS IoT Core</a> now enables you to use <a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-custom-endpoints-configurable.html\" target=\"_blank\">configurable endpoints</a>, including custom domain names, when your devices request temporary credentials from the <a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/authorizing-direct-aws.html\" target=\"_blank\">AWS IoT credential provider</a> to securely call other AWS services. Your devices can now use domains you own for both messaging and credentials, and hence AWS endpoint names need not be hard coded into device firmware. This makes it easier to manage, migrate, and scale your device fleet.</p> \n<p>The AWS IoT credential provider lets devices exchange their X.509 certificates for temporary credentials from <a href=\"https://docs.aws.amazon.com/STS/latest/APIReference/Welcome.html\" target=\"_blank\">AWS Security Token Service</a> (AWS STS). Devices then use these credentials to call AWS services such as <a href=\"https://aws.amazon.com/kinesis/video-streams/\">Amazon Kinesis Video Streams</a>&nbsp;and <a href=\"https://aws.amazon.com/s3/\">Amazon Simple Storage Service</a>. With the new launch, devices can use your own custom domain names to get credentials, the same way they already do for IoT messaging. This keeps your branding consistent and reduces the number of endpoints you configure on each device.</p> \n<p>Configurable endpoint support for AWS IoT credential provider endpoint is available in all AWS Regions where AWS IoT Core is available. AWS IoT credential provider endpoints are supported at no additional charge. For more information, refer to the <a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-domain-configuration-what-is.html\" target=\"_blank\">AWS IoT Core developer guide</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/internet-of-things"
-          ]
-        },
-        {
-          "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
-          "published": "2026-12-07T08:00:00+00:00",
-          "summary": "<p>Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7in-16TB instances offer 16 TiB of DDR5 memory, enabling customers to scale transaction processing throughput in a fast growing data environment.</p> \n<p>U7in-16TB instances provide 896 vCPUs, up to 100 Gbps of Amazon EBS bandwidth for faster data loading and backups, and 200 Gbps of network bandwidth with support for ENA Express. U7i instances are well suited for customers running mission critical in-memory databases such as SAP HANA, Oracle, and SQL Server.</p> \n<p>To learn more about U7i instances, visit the <a href=\"https://aws.amazon.com/ec2/instance-types/u7i/\" target=\"_blank\">Amazon EC2 U7i instances page</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/compute,general:products/amazon-ec2"
-          ]
-        },
-        {
-          "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
-          "published": "2026-12-07T08:00:00+00:00",
-          "summary": "<p>Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan.</p>\n<p>With the Japan geographic inference profile, Amazon Bedrock routes requests between the Tokyo and Osaka Regions to help maintain throughput and availability during peak demand, while customer data stays within Japan. This helps organizations with data residency requirements, including those in financial services, healthcare, and the public sector, adopt Claude Sonnet 5.5 for coding, agentic workflows, and knowledge work. Claude Sonnet 5.5 is also available with Global cross-Region inference for workloads that need the highest throughput without geographic constraints.</p>\n<p>To get started, use the inference profile ID jp.anthropic.claude-sonnet-5-5 from Asia Pacific (Tokyo) or Asia Pacific (Osaka). To learn more, see the Claude Sonnet 5.5 <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html\" target=\"_blank\">model card</a> and <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\" target=\"_blank\">regional availability</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
-          ]
-        },
-        {
-          "title": "AWS Interconnect - last mile is now generally available with Megaport",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
-          "published": "2026-12-04T22:55:00+00:00",
-          "summary": "<p>Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countries.</p>\n<p>AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA up to the Direct Connect port, with zero downtime maintenance. Traffic between AWS and partner edge devices is encrypted with MACsec by default. You can scale bandwidth from 1 Gbps to 100 Gbps on demand in the AWS Management Console.</p>\n<p>In October, Megaport launched support for AWS Interconnect - last mile in preview and adopted the open specification that powers the service. With today's GA launch, you get the same consistent, simple experience across Lumen, AT&amp;T, and Megaport, with Equinix available in preview.</p>\n<p>Interconnect - last mile connections with Megaport are available through the San Jose and Northern Virginia metros. You can create connections from the AWS Management Console or the Megaport portal, or using <a href=\"https://docs.aws.amazon.com/cli/latest/reference/interconnect/\" target=\"_blank\">AWS CLI</a>, or <a href=\"https://docs.aws.amazon.com/pdfs/interconnect/latest/api/interconnect-api.pdf\" target=\"_blank\">AWS Interconnect API</a>. For pricing, see <a href=\"https://aws.amazon.com/interconnect/lastmile/pricing/\">AWS Interconnect - last mile pricing</a>. To learn more, see the <a href=\"https://docs.aws.amazon.com/interconnect/latest/userguide/what-is-interconnect.html\" target=\"_blank\">AWS Interconnect - last mile documentation</a>.</p>",
-          "categories": [
-            "general:products/aws-direct-connect,marketing:marchitecture/networking-and-content-delivery"
-          ]
-        },
-        {
-          "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-          "published": "2026-12-04T21:43:00+00:00",
-          "summary": "<p>Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model with the security and compliance posture of AWS.</p> \n<p>GLM 5.4 is Z.ai's first model built on a Loop Transformer architecture. It runs 28 layers of the GLM-5 base model across two iterations, so it reasons more deeply at a 750B-parameter scale without adding parameters. Z.ai reports intelligence comparable to models with 2T to 3T parameters. GLM 5.4 combines a 1-million-token context window with up to 128K output tokens, and its Low, High, and Highest reasoning settings let you balance latency and token consumption against task difficulty.</p> \n<p>GLM 5.4 is available to eligible enterprise customers and is accessible through the US and Global cross-Region inference profiles. To get started, you can access the model in the Amazon Bedrock console or programmatically through supported Amazon Bedrock APIs. For information about supported AWS Regions, endpoints, APIs, features, inference profiles, and pricing, see the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-zai.html\">Amazon Bedrock documentation</a>. To learn more, visit the <a href=\"https://aws.amazon.com/bedrock/\">Amazon Bedrock product page</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
-          ]
-        },
-        {
-          "title": "AWS Cloud WAN now supports Policy Dry Run",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
-          "published": "2026-12-02T20:00:00+00:00",
-          "summary": "<p>AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections, one policy update can affect connectivity everywhere. Dry Run lets you validate changes safely, catch misconfigurations before they cause outages, and make changes to your network with confidence.</p>\n<p>Dry Run compares the routes your new policy version would produce with the routes in effect today, in every segment, network function group, and edge location. It marks each route as added, removed, modified, or unmodified, and flags overlapping routes. For a network-wide view, you can onboard AWS Ops Agent for networking to get an impact summary of the Regions, attachments, and routes that change, broken down by segment. You can also ask Network Agent more detailed questions about your latest dry run. Dry Run is read-only. It never changes how traffic is forwarded, and it doesn't block deployment. Core network owners can run it on any policy version that's ready to deploy, using the AWS Console, AWS CLI, or AWS SDKs.</p>\n<p>AWS Cloud WAN Policy Dry Run is available in all AWS Regions where AWS Cloud WAN is available. To learn more, see the <a href=\"https://docs.aws.amazon.com/network-manager/latest/cloudwan/what-is-cloudwan.html#cloudwan-policy-dry-run-impact-summary\" target=\"_blank\">AWS Cloud WAN User Guide</a>.</p>",
-          "categories": [
-            "general:products/aws-cloud-wan,general:products/amazon-vpc,marketing:marchitecture/networking-and-content-delivery,marketing:marchitecture/networking"
-          ]
-        },
-        {
-          "title": "AWS Ops Agent code change risk analysis is now generally available",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
-          "published": "2026-12-02T16:00:00+00:00",
-          "summary": "<p>AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can request an analysis through custom agents, chat, or webhooks, or turn on automatic pull request analysis for your developers' code repositories.</p> \n<p>Code change risk analysis uses production intelligence to check whether a code change will break your observability metrics and alarms. It also checks whether AWS Identity and Access Management (IAM) or resource policies in your production environments will stop the code change from working as expected, and whether data flows will fail in a target production environment.</p> \n<p>You can now set review depth for each branch in a repository. Static code analysis delivers faster, more cost-efficient reviews. Verification testing provides deeper validation, confirming findings for more accurate results. For example, reviews requested by a coding agent can run static analysis, while merges to the main branch run verification testing. You configure branch settings in the .aws-code-review.yaml file, and you can choose review depth in chat or through MCP. Verification testing environments support customer managed keys in AWS Key Management Service (AWS KMS).</p> \n<p>For <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/06/aws-devops-agent-release-management/\">preview</a> customers, release readiness review is now code change risk analysis. Release testing will no longer be available as of December 2, 2026.</p> \n<p>Code change risk analysis is available in all commercial <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html\">AWS Regions</a> where AWS Ops Agent is available. It is available at no additional cost through February 2, 2027.&nbsp;After that, static analysis and verification testing will be billed as separate line items at different rates. To learn more, visit the <a href=\"https://aws.amazon.com/devops-agent/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\">pricing page</a> and the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/working-with-devops-agent-code-change-risk-analysis-index.html\" target=\"_blank\" rel=\"noopener noreferrer\">User Guide</a>. To get started, connect your code repositories in your Agent Space.</p> \n<p>&nbsp;</p>",
-          "categories": []
         }
       ]
     },
     "aws_blog": {
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
+        {
+          "title": "Well-Architected Foundations Accelerator と継続的なアセスメント",
+          "link": "https://aws.amazon.com/jp/blogs/news/well-architected-foundations-accelerator-and-ongoing-assessment-jp/",
+          "published": "2026-12-11T12:19:53+00:00",
+          "summary": "クラウド基盤のガバナンスを確立・維持するための2つのリソース、ハンズオンワークショップ「Well-Architected Foundations Accelerator」と、組織の成熟度を評価するオープンソースツール「Well-Architected Foundations Assessment」を紹介します。",
+          "categories": [
+            "AWS Control Tower",
+            "AWS Organizations",
+            "AWS Well-Architected",
+            "AWS Well-Architected Framework",
+            "Best Practices",
+            "Enterprise governance and control",
+            "Intermediate (200)",
+            "Management & Governance"
+          ]
+        },
         {
           "title": "Amazon Redshift で Apache Iceberg テーブルのタイムトラベルが可能に",
           "link": "https://aws.amazon.com/jp/blogs/news/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
@@ -551,17 +567,6 @@
             "AWS Quick",
             "Intermediate (200)",
             "Thought Leadership"
-          ]
-        },
-        {
-          "title": "How aegise centralizes keys for remote key injection (RKI) and decryption with AWS Payment Cryptography",
-          "link": "https://aws.amazon.com/jp/blogs/news/aegise_apc_en/",
-          "published": "2026-12-10T11:50:35+00:00",
-          "summary": "This post was co-authored by aegise Corporation (former […]",
-          "categories": [
-            "Financial Services",
-            "General",
-            "Security, Identity, & Compliance"
           ]
         }
       ]
