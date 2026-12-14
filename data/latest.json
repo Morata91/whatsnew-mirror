@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:49:30.886492+00:00",
+  "generated_at": "2026-12-14T09:58:17.422224+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
@@ -129,6 +129,24 @@
           "categories": []
         },
         {
+          "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/marketplace/\">AWS Marketplace</a> now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the commercial invoice.</p> \n<p>To apply the correct tax treatment, buyers in Colombia upload their tax ID and Taxpayer Registry Certificate (<i>Registro Único Tributario or RUT</i>) document in <a href=\"https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/manage-account-payment.html\">Tax Settings i</a>n the <a href=\"https://console.aws.amazon.com/costmanagement/\">AWS Billing and Cost Management console</a>. Buyers receive one commercial invoice per seller tax ID, which identifies the seller as the supplier. Colombian sellers remain responsible for issuing local electronic invoices under Colombian regulations. To support this, AWS shares the transaction details needed to issue local electronic invoices, along with the related commercial invoice.</p> \n<p>Also new, sellers can now manage tax settings, tax documents, and invoices in <a href=\"https://us-east-1.console.aws.amazon.com/partnercentral/home\">AWS Partner Central</a>. These items have moved from the AWS Marketplace Management Portal to Settings &gt; Tax and invoices, where sellers manage their tax summary, tax interview, tax registration, tax documents, and invoices in one place. Colombian sellers can complete their tax registration, upload their RUT for verification, track their registration and tax verification status, and download the buyer information they need to issue electronic invoices from their own systems.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/tax-services.html#tax-services-colombia\">Tax services: Colombia</a> and <a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/provide-tax-information.html\">Step 2: Provide tax information</a> in the AWS Marketplace Seller Guide, and <a href=\"https://aws.amazon.com/tax-help/colombia/#Additional_Information\">AWS Tax Help: Colombia</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/aws-marketplace-and-partners,marketing:marchitecture/partner-network"
+          ]
+        },
+        {
+          "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "summary": "<p>Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost.</p> \n<p>You can create inbound and outbound IPv4 Resolver endpoints on multi-rack second-generation Outposts. Inbound endpoints let your on-premises systems resolve names hosted on your Outpost, and outbound endpoints let your Outpost resolve on-premises names. This capability was already available on first-generation Outposts racks. Because resolution runs on the rack, DNS keeps working even when the Outpost loses its connection to the parent Region.</p> \n<p>Route 53 Resolver on multi-rack second-generation Outposts is available in US East (N. Virginia), US East (Ohio), US West (N. California), US West (Oregon). Pricing is the same as on first-generation Outposts racks, $0.125 per ENI per hour. To get started, see the <a href=\"https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/outpost-resolver.html\" target=\"_blank\" rel=\"noopener noreferrer\">Route 53 Resolver on Outposts documentation</a>. For pricing details, see <a href=\"https://aws.amazon.com/route53/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon Route 53 pricing</a>.</p>",
+          "categories": [
+            "general:products/aws-outposts,general:products/amazon-route-53"
+          ]
+        },
+        {
           "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
           "published": "2026-12-10T08:00:00+00:00",
@@ -144,24 +162,6 @@
           "summary": "<p><a href=\"https://aws.amazon.com/rds/aurora/dsql/?refid=f1097432-a884-4027-abe8-3dbd6d9c5cdc\">Amazon Aurora DSQL</a> is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable retention window of up to 35 days. PITR provides continuous backups with sub-second granularity. Previously, periodic snapshots meant data written between backups could not be recovered, leaving gaps in recovery coverage. Now, customers can recover from unwanted data changes caused by human or application errors by specifying a date and time, and Aurora DSQL creates a new cluster with the data as it existed at that exact moment.</p>\n<p>Customers configure a retention window of 1 to 35 days using the Aurora DSQL console, AWS CLI, or AWS SDKs.</p>\n<p>PITR is available in all <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where Aurora DSQL is available. PITR incurs charges for storage based on average cluster size plus journal writes retained within the configured retention window, and charges for restore operations. For pricing information, see <a href=\"https://aws.amazon.com/rds/aurora/dsql/pricing/\">Aurora DSQL pricing</a>. To learn more, see <a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/point-in-time-recovery.html\" target=\"_blank\">point-in-time recovery</a> in the Aurora DSQL User Guide.</p>",
           "categories": [
             "marketing:marchitecture/databases"
-          ]
-        },
-        {
-          "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-          "published": "2026-12-10T08:00:00+00:00",
-          "summary": "<p>Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost.</p> \n<p>You can create inbound and outbound IPv4 Resolver endpoints on multi-rack second-generation Outposts. Inbound endpoints let your on-premises systems resolve names hosted on your Outpost, and outbound endpoints let your Outpost resolve on-premises names. This capability was already available on first-generation Outposts racks. Because resolution runs on the rack, DNS keeps working even when the Outpost loses its connection to the parent Region.</p> \n<p>Route 53 Resolver on multi-rack second-generation Outposts is available in US East (N. Virginia), US East (Ohio), US West (N. California), US West (Oregon). Pricing is the same as on first-generation Outposts racks, $0.125 per ENI per hour. To get started, see the <a href=\"https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/outpost-resolver.html\" target=\"_blank\" rel=\"noopener noreferrer\">Route 53 Resolver on Outposts documentation</a>. For pricing details, see <a href=\"https://aws.amazon.com/route53/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon Route 53 pricing</a>.</p>",
-          "categories": [
-            "general:products/aws-outposts,general:products/amazon-route-53"
-          ]
-        },
-        {
-          "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-          "published": "2026-12-10T08:00:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/marketplace/\">AWS Marketplace</a> now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the commercial invoice.</p> \n<p>To apply the correct tax treatment, buyers in Colombia upload their tax ID and Taxpayer Registry Certificate (<i>Registro Único Tributario or RUT</i>) document in <a href=\"https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/manage-account-payment.html\">Tax Settings i</a>n the <a href=\"https://console.aws.amazon.com/costmanagement/\">AWS Billing and Cost Management console</a>. Buyers receive one commercial invoice per seller tax ID, which identifies the seller as the supplier. Colombian sellers remain responsible for issuing local electronic invoices under Colombian regulations. To support this, AWS shares the transaction details needed to issue local electronic invoices, along with the related commercial invoice.</p> \n<p>Also new, sellers can now manage tax settings, tax documents, and invoices in <a href=\"https://us-east-1.console.aws.amazon.com/partnercentral/home\">AWS Partner Central</a>. These items have moved from the AWS Marketplace Management Portal to Settings &gt; Tax and invoices, where sellers manage their tax summary, tax interview, tax registration, tax documents, and invoices in one place. Colombian sellers can complete their tax registration, upload their RUT for verification, track their registration and tax verification status, and download the buyer information they need to issue electronic invoices from their own systems.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/tax-services.html#tax-services-colombia\">Tax services: Colombia</a> and <a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/provide-tax-information.html\">Step 2: Provide tax information</a> in the AWS Marketplace Seller Guide, and <a href=\"https://aws.amazon.com/tax-help/colombia/#Additional_Information\">AWS Tax Help: Colombia</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/aws-marketplace-and-partners,marketing:marchitecture/partner-network"
           ]
         },
         {
@@ -228,6 +228,15 @@
           ]
         },
         {
+          "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+          "published": "2026-12-09T08:00:00+00:00",
+          "summary": "<p>AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0).</p> \n<p>Customers can configure their routers to match these communities and reroute traffic according to their own routing policy while routes are still being advertised on the maintenance path. For example, an import policy can lower local preference or prepend the customer's own ASN when 7224:2200 is present. Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively. Once configured, the policy applies to all future maintenance events automatically — no per-event action required.</p> \n<p>This feature is available on private virtual interfaces and transit virtual interfaces across all AWS Direct Connect locations.</p> \n<p>To learn more, see the <a href=\"https://docs.aws.amazon.com/directconnect/latest/UserGuide/dx-maintenance.html\">Direct Connect maintenance documentation.</a></p>",
+          "categories": [
+            "general:products/aws-direct-connect"
+          ]
+        },
+        {
           "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
           "published": "2026-12-09T08:00:00+00:00",
@@ -243,15 +252,6 @@
           "summary": "<p><a href=\"https://aws.amazon.com/eks/\">Amazon Elastic Kubernetes Service (Amazon EKS)</a> now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and upgrades. The new insight helps platform teams keep worker nodes connected during a cluster CA rotation.</p>\n<p>Worker nodes that don't trust the successor CA lose connectivity to the cluster when it is activated. AWS automatically updates Amazon EKS Auto Mode and AWS Fargate worker nodes so they stay connected, while you update the nodes you manage, such as managed node groups. The insight appears automatically when a CA rotation on your cluster requires action, and it shows the readiness status of each worker node, along with the activation date and a recommended next step.</p>\n<p>The CA rotation worker node status insight is available in the Amazon EKS console and API at no additional cost, and there is nothing to enable. It is available in all AWS Regions where Amazon EKS CA rotation is available. To learn more, see <a href=\"https://docs.aws.amazon.com/eks/latest/userguide/certificate-authority-rotation.html\" target=\"_blank\">Rotate the EKS cluster certificate authority (CA)</a> and <a href=\"https://docs.aws.amazon.com/eks/latest/userguide/cluster-insights.html\" target=\"_blank\">the cluster insights documentation</a>.</p>",
           "categories": [
             "general:products/amazon-eks,marketing:marchitecture/compute,marketing:marchitecture/security-identity-and-compliance"
-          ]
-        },
-        {
-          "title": "AWS Direct Connect announces maintenance signaling BGP communities",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
-          "published": "2026-12-09T08:00:00+00:00",
-          "summary": "<p>AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0).</p> \n<p>Customers can configure their routers to match these communities and reroute traffic according to their own routing policy while routes are still being advertised on the maintenance path. For example, an import policy can lower local preference or prepend the customer's own ASN when 7224:2200 is present. Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively. Once configured, the policy applies to all future maintenance events automatically — no per-event action required.</p> \n<p>This feature is available on private virtual interfaces and transit virtual interfaces across all AWS Direct Connect locations.</p> \n<p>To learn more, see the <a href=\"https://docs.aws.amazon.com/directconnect/latest/UserGuide/dx-maintenance.html\">Direct Connect maintenance documentation.</a></p>",
-          "categories": [
-            "general:products/aws-direct-connect"
           ]
         },
         {
@@ -345,21 +345,21 @@
           ]
         },
         {
-          "title": "AWS HealthOmics now supports flexible accelerator selection",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
-          "published": "2026-12-08T08:00:00+00:00",
-          "summary": "<p>AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of&nbsp;resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of instances, increasing the speed at which your task is placed on an instance.&nbsp;<a href=\"https://aws.amazon.com/healthomics/\">AWS HealthOmics</a> is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows.</p> \n<p>With flexible accelerator selection, you can specify multiple compatible accelerator types and instance sizes using vCPU and memory ranges, as well as any disks requirement you set.&nbsp;HealthOmics will search every matching instance type simultaneously and run the task on the first available match, rather than searching sequentially in the cost-based or generation-based order of the predefined accelerator bundles that HealthOmics offers. Researchers and bioinformaticians running accelerator-intensive pipelines, such as variant calling, protein modeling, or whole genome sequencing (WGS), can use flexible accelerator selection to reduce time spent diagnosing and resubmitting runs due to accelerator constraints and keep production workflows running.</p> \n<p>Flexible accelerator selection is available for WDL and Nextflow workflows in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, see <a href=\"https://docs.aws.amazon.com/omics/latest/dev/flexible-accelerator-selection.html\">flexible accelerator selection</a> in the AWS HealthOmics User Guide.</p>",
-          "categories": [
-            "marketing:industry/life-sciences,marketing:industry/healthcare,general:products/amazon-omics,marketing:marchitecture/compute"
-          ]
-        },
-        {
           "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
           "published": "2026-12-08T08:00:00+00:00",
           "summary": "<p>AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role session.</p> \n<p>Your IdP applies these controls by including new AWS namespaced claims in the OIDC tokens it issues. AWS STS evaluates these claims during AssumeRoleWithWebIdentity API calls to ensure that the requested IAM role is authorized by your IdP and that the resulting role session uses the name and maximum duration your IdP specifies. These claims are optional, and existing integrations continue to work without changes.</p> \n<p>This capability is available in all AWS commercial Regions, the AWS GovCloud (US) Regions, the China Regions, and the AWS European Sovereign Cloud (Germany) Region. To learn more, see <a href=\"https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRoleWithWebIdentity.html\" target=\"_blank\" rel=\"noopener noreferrer\">AssumeRoleWithWebIdentity API Reference</a> and <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_iam-condition-keys.html#condition-keys-sts\" target=\"_blank\" rel=\"noopener noreferrer\">Available keys for AWS STS</a> in the IAM User Guide.</p>",
           "categories": [
             "marketing:marchitecture/security-identity-and-compliance,general:products/aws-security-token-service"
+          ]
+        },
+        {
+          "title": "AWS HealthOmics now supports flexible accelerator selection",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+          "published": "2026-12-08T08:00:00+00:00",
+          "summary": "<p>AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of&nbsp;resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of instances, increasing the speed at which your task is placed on an instance.&nbsp;<a href=\"https://aws.amazon.com/healthomics/\">AWS HealthOmics</a> is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows.</p> \n<p>With flexible accelerator selection, you can specify multiple compatible accelerator types and instance sizes using vCPU and memory ranges, as well as any disks requirement you set.&nbsp;HealthOmics will search every matching instance type simultaneously and run the task on the first available match, rather than searching sequentially in the cost-based or generation-based order of the predefined accelerator bundles that HealthOmics offers. Researchers and bioinformaticians running accelerator-intensive pipelines, such as variant calling, protein modeling, or whole genome sequencing (WGS), can use flexible accelerator selection to reduce time spent diagnosing and resubmitting runs due to accelerator constraints and keep production workflows running.</p> \n<p>Flexible accelerator selection is available for WDL and Nextflow workflows in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, see <a href=\"https://docs.aws.amazon.com/omics/latest/dev/flexible-accelerator-selection.html\">flexible accelerator selection</a> in the AWS HealthOmics User Guide.</p>",
+          "categories": [
+            "marketing:industry/life-sciences,marketing:industry/healthcare,general:products/amazon-omics,marketing:marchitecture/compute"
           ]
         },
         {
@@ -454,119 +454,132 @@
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
         {
-          "title": "Well-Architected Foundations Accelerator と継続的なアセスメント",
-          "link": "https://aws.amazon.com/jp/blogs/news/well-architected-foundations-accelerator-and-ongoing-assessment-jp/",
-          "published": "2026-12-11T12:19:53+00:00",
-          "summary": "クラウド基盤のガバナンスを確立・維持するための2つのリソース、ハンズオンワークショップ「Well-Architected Foundations Accelerator」と、組織の成熟度を評価するオープンソースツール「Well-Architected Foundations Assessment」を紹介します。",
-          "categories": [
-            "AWS Control Tower",
-            "AWS Organizations",
-            "AWS Well-Architected",
-            "AWS Well-Architected Framework",
-            "Best Practices",
-            "Enterprise governance and control",
-            "Intermediate (200)",
-            "Management & Governance"
-          ]
-        },
-        {
-          "title": "Amazon Redshift で Apache Iceberg テーブルのタイムトラベルが可能に",
-          "link": "https://aws.amazon.com/jp/blogs/news/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
-          "published": "2026-12-11T03:36:43+00:00",
-          "summary": "Amazon Redshift で、AS OF TIMESTAMP 句を使って Apache Iceberg テーブルの過去のスナップショットをクエリできるようになりました。本記事では、Iceberg タイムトラベルの仕組みと構文を説明し、誤った書き込みからの復旧、変更分の同期、AI エージェントによる変更の監査といった活用例を紹介します。",
-          "categories": [
-            "Advanced (300)",
-            "Amazon Redshift",
-            "Announcements"
-          ]
-        },
-        {
-          "title": "Aurora DSQL クラスターをポイントインタイムリカバリで保護する",
-          "link": "https://aws.amazon.com/jp/blogs/news/protect-aurora-dsql-clusters-with-point-in-time-recovery/",
-          "published": "2026-12-11T02:32:48+00:00",
-          "summary": "Amazon Aurora DSQL がネイティブのポイントインタイムリカバリ (PITR) に対応しました。1〜35 日の復旧期間内の任意のナノ秒時点に復元でき、1 TB のクラスターでも約 5 分で復元できます。本記事では、PITR の仕組み、有効化と復元の方法、IAM によるアクセス制御、料金を説明します。",
+          "title": "SAP のパブリッククラウド ERP「SAP GROW」が AWS アジアパシフィック（東京）リージョンで利用可能に",
+          "link": "https://aws.amazon.com/jp/blogs/news/sap-grow-saps-public-cloud-erp-is-now-available-on-aws-in-the-asia-pacific-tokyo-region/",
+          "published": "2026-12-14T08:04:47+00:00",
+          "summary": "SAP のパブリッククラウド ERP である SAP GROW が、AWS アジアパシフィック（東京）リージョンで一般提供されました。日本国内の AWS インフラストラクチャ上で稼働することで、APJ 12 市場のユーザーに低レイテンシーと複数アベイラビリティーゾーンによる高い回復性を提供します。本ブログでは、Amazon SES や AWS IoT SiteWise、AWS for SAP MCP Server との連携を含む導入シナリオ、RISE with SAP と組み合わせた 2 層 ERP、計画時の考慮事項を紹介します。",
           "categories": [
             "Announcements",
-            "DSQL",
-            "Intermediate (200)"
+            "Asia Pacific",
+            "AWS Global Infrastructure",
+            "Regions",
+            "SAP on AWS"
           ]
         },
         {
-          "title": "Karpenter v1.15: GPU 対応プロビジョニング、スマートなノード修復、その他の新機能",
-          "link": "https://aws.amazon.com/jp/blogs/news/karpenter-v1-15-gpu-aware-provisioning-smarter-node-repair-and-more/",
-          "published": "2026-12-11T02:28:44+00:00",
-          "summary": "Karpenter v1.15 では、GPU トポロジーとデバイスを考慮したノードプロビジョニング、PDB 対応のスマートなノード修復、コンソリデーション効率を高める Pod 削除コスト管理など、AI/ML ワークロードを含む本番 Kubernetes 環境向けの主要機能が追加されました。",
+          "title": "【開催報告】OpenAI on AWS Day Japan ― Amazon Bedrock で広がる OpenAI モデルの企業活用",
+          "link": "https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91openai-on-aws-day-japan-%E2%80%95-amazon-bedrock-%E3%81%A7%E5%BA%83%E3%81%8C%E3%82%8B-openai-%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BC%81/",
+          "published": "2026-12-14T04:29:25+00:00",
+          "summary": "はじめに 皆様こんにちは。アマゾン ウェブ サービス ジャパン合同会社 AI/ML パートナースペシャリストの […]",
           "categories": [
-            "Amazon Elastic Kubernetes Service",
+            "Amazon Bedrock",
+            "Artificial Intelligence",
+            "Events",
+            "Generative AI",
+            "Partner solutions"
+          ]
+        },
+        {
+          "title": "週刊生成AI with AWS – 2026/12/7 週",
+          "link": "https://aws.amazon.com/jp/blogs/news/weekly-genai-20261207/",
+          "published": "2026-12-14T04:06:30+00:00",
+          "summary": "みなさん、こんにちは。AWS ソリューションアーキテクトの野間です。今週も生成 AI に関する 1 週間のアッ […]",
+          "categories": [
+            "General",
+            "Generative AI",
+            "AWSサービスアップデートまとめ",
+            "週刊AWS"
+          ]
+        },
+        {
+          "title": "カスタム請求ビューのソースビューとして AWS Billing Conductor と AWS Billing Transfer のビューを利用可能に",
+          "link": "https://aws.amazon.com/jp/blogs/news/introducing-aws-billing-conductor-and-aws-billing-transfer-views-as-source-views-for-custom-billing-views/",
+          "published": "2026-12-14T04:00:30+00:00",
+          "summary": "本記事は 2026 年 11 月 10 日に公開された「Introducing AWS Billing Con […]",
+          "categories": [
             "Announcements",
-            "Expert (400)"
+            "AWS Cloud Financial Management",
+            "Billing & Account Management"
           ]
         },
         {
-          "title": "Flutter UKI における Amazon Redshift の 10 年",
-          "link": "https://aws.amazon.com/jp/blogs/news/a-decade-of-amazon-redshift-at-flutter-uki/",
-          "published": "2026-12-11T02:13:04+00:00",
-          "summary": "Flutter UKI は 10 年以上にわたり、ミッションクリティカルなワークロードを Amazon Redshift で運用してきました。本記事では、DC1 から RA3、データ共有、Redshift Serverless、そして Graviton ベースの RG インスタンスへと、本番ワークロードのリプレイによる検証を重ねて進めてきたアーキテクチャの進化を紹介します。RG への移行ではプロデューサークラスターの合計クエリ時間が 77%、キュー待ち時間が 87% 短縮されました。",
+          "title": "株式会社マーブル様の新入社員 50 名が Kiro で挑戦したハッカソ ン研修",
+          "link": "https://aws.amazon.com/jp/blogs/news/genai-case-study-marble/",
+          "published": "2026-12-14T03:26:16+00:00",
+          "summary": "本ブログは株式会社マーブル 様と Amazon Web Services Japan 合同会社が共同で執筆いた […]",
           "categories": [
-            "Advanced (300)",
-            "Amazon Redshift",
-            "Customer Solutions"
-          ]
-        },
-        {
-          "title": "米国フェニックスの AWS Quick ユーザーグループがエージェンティック AI を実践形式で体験",
-          "link": "https://aws.amazon.com/jp/blogs/news/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
-          "published": "2026-12-11T01:34:37+00:00",
-          "summary": "Phoenix Area AWS Quick User Group が開催した、ライブのハンズオンワークショップの開催報告です。セッションとワークショップ、Quick のアップデート、参加者のフィードバック、ユーザーグループへの参加方法を紹介します。",
-          "categories": [
-            "Announcements",
-            "AWS Quick",
-            "Foundational (100)"
-          ]
-        },
-        {
-          "title": "組織全体で AWS Quick と Kiro の利用状況と定着状況を監視する",
-          "link": "https://aws.amazon.com/jp/blogs/news/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-          "published": "2026-12-11T01:34:27+00:00",
-          "summary": "AWS Quick と Kiro の利用状況と導入状況を、利用状況データセットで監視する方法を説明します。ガイド付きのセットアップスクリプトでログを Amazon S3 に配信し、データセットとダッシュボードを作成して、Kiro のデータや組織データで拡張します。",
-          "categories": [
-            "Advanced (300)",
-            "AWS Quick",
+            "General",
             "Kiro",
-            "Technical How-to"
+            "AI"
           ]
         },
         {
-          "title": "ダッシュボード、データセット、エージェントを AWS Quick の 1 つの会話に統合する",
-          "link": "https://aws.amazon.com/jp/blogs/news/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
-          "published": "2026-12-11T01:34:19+00:00",
-          "summary": "ダッシュボード、データセット、エージェントを 1 つの会話に統合する、AWS Quick のアーキテクチャを紹介します。リモートの MCP サーバーへの接続、データアクセスと ID、ガバナンス、成果と得られた教訓を説明します。",
+          "title": "AWS が ISO/IEC 42001:2023 (AI マネジメントシステム) の 2 回目のサーベイランス審査を完了",
+          "link": "https://aws.amazon.com/jp/blogs/news/aws-completed-its-second-iso-iec-420012023-surveillance-audit/",
+          "published": "2026-12-14T02:07:16+00:00",
+          "summary": "2026 年 11 月、AWS は ISO/IEC 42001:2023 に基づく AI マネジメントシステム (AIMS) の 2 回目のサーベイランス審査を指摘事項なしで完了しました。また、AWS DevOps Agent を認証プログラムの対象に新たに追加しました。2024 年 11 月に Amazon Bedrock や Amazon Q Business などを対象とする認証の取得を発表しました。AWS は責任ある AI への取り組みを通じて、お客様が AWS のサービスを使い、責任ある方法で AI アプリケーションを構築・運用できるよう支援しています。",
           "categories": [
-            "AWS Quick",
-            "Intermediate (200)",
-            "Technical How-to"
-          ]
-        },
-        {
-          "title": "Microsoft Copilot のエージェントを AWS Quick に移行する",
-          "link": "https://aws.amazon.com/jp/blogs/news/migrate-your-microsoft-copilot-agents-to-aws-quick/",
-          "published": "2026-12-11T01:34:10+00:00",
-          "summary": "Microsoft Copilot のエージェントを、AWS Quick のスキルやエージェントに移行する方法を紹介します。Agent To Quick Skill ワークフローを利用し、移行元の構成の取得、ナレッジソースとツールの対応付け、代表的なプロンプトによる評価までを説明します。",
-          "categories": [
-            "AWS Quick",
+            "Announcements",
             "Foundational (100)",
-            "Technical How-to"
+            "Security, Identity, & Compliance",
+            "ISO",
+            "Security Blog"
           ]
         },
         {
-          "title": "エージェンティック OS: AWS Quick におけるエージェントの実行と連携の仕組み",
-          "link": "https://aws.amazon.com/jp/blogs/news/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
-          "published": "2026-12-11T01:34:00+00:00",
-          "summary": "AWS Quick がエージェントを実行し調整する仕組みを、コンピューターのオペレーティングシステムになぞらえて説明します。ワーカーとセッション、1 つのランタイムで複数のサーフェスを動かす構成、ディープリサーチの事例を紹介します。",
+          "title": "2026 年の ISO および CSA STAR 認証書を提供開始、AWS DevOps Agent と Kiro の 2 サービスを認証対象に追加",
+          "link": "https://aws.amazon.com/jp/blogs/news/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/",
+          "published": "2026-12-14T02:06:55+00:00",
+          "summary": "本記事では、Amazon Web Services (AWS) が ISO 9001:2015、27001:2022、27017:2015、27018:2019、27701:2019、20000-1:2018、22301:2019、および Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0 のオンボーディング監査を、指摘事項なしで完了したことを紹介します。EY Certify Point の監査人が 2026 年 8 月 24 日に認証書を再発行し、AWS DevOps Agent と Kiro の 2 つのサービスが新たに認証の対象範囲へ追加されました。認証書には、AWS マネジメントコンソールで AWS Artifact を通じてアクセスできます。",
           "categories": [
-            "AWS Quick",
-            "Intermediate (200)",
-            "Thought Leadership"
+            "Announcements",
+            "Foundational (100)",
+            "Security, Identity, & Compliance",
+            "ISO",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "AWS クラウド財務管理: FinOps の実践を加速させる 2026 年 re:Invent の主要な発表",
+          "link": "https://aws.amazon.com/jp/blogs/news/aws-cloud-financial-management-key-2026-reinvent-launches-to-turbocharge-your-finops-practice/",
+          "published": "2026-12-14T00:17:15+00:00",
+          "summary": "本記事は 2026 年 12 月 8 日に公開された「AWS Cloud Financial Manageme […]",
+          "categories": [
+            "Amazon Bedrock",
+            "Announcements",
+            "AWS Cloud Financial Management",
+            "AWS Compute Optimizer",
+            "AWS Cost and Usage Report",
+            "AWS Cost Explorer",
+            "AWS re:Invent",
+            "Billing & Account Management",
+            "Cloud Cost Optimization",
+            "Events",
+            "Launch"
+          ]
+        },
+        {
+          "title": "AWS Billing and Cost Management の AI コストガバナンスを発表",
+          "link": "https://aws.amazon.com/jp/blogs/news/ai-cost-governance/",
+          "published": "2026-12-13T23:43:39+00:00",
+          "summary": "本記事は 2026 年 12 月 8 日に公開された「Announcing AI cost governanc […]",
+          "categories": [
+            "Amazon Bedrock",
+            "Announcements",
+            "AWS Cloud Financial Management",
+            "Cloud Cost Optimization"
+          ]
+        },
+        {
+          "title": "Amazon MWAA で DuckDB 分析パイプラインをオーケストレーションする",
+          "link": "https://aws.amazon.com/jp/blogs/news/orchestrate-duckdb-analytics-pipelines-with-amazon-mwaa/",
+          "published": "2026-12-13T14:10:01+00:00",
+          "summary": "本記事では、Amazon MWAA Provisioned 環境で DuckDB を Airflow タスク内で実行し、分析パイプラインをオーケストレーションする方法を紹介します。共有推論サービスのショーバックを例に、Amazon S3 の Parquet データを DuckDB で変換し、Amazon S3 Tables の Apache Iceberg テーブルとして発行・検証する手順を説明します。単一のワーカーで処理できる、範囲が限られた SQL 中心のワークロードに適したパターンです。",
+          "categories": [
+            "Advanced (300)",
+            "Amazon Managed Workflows for Apache Airflow (Amazon MWAA)",
+            "Analytics",
+            "Technical How-to"
           ]
         }
       ]
