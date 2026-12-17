@@ -1,9 +1,124 @@
 {
-  "generated_at": "2026-12-16T09:48:25.694868+00:00",
+  "generated_at": "2026-12-17T02:19:07.344259+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "items": [
+        {
+          "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+          "published": "2026-12-16T23:00:00+00:00",
+          "summary": "<p>AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple customer AWS accounts at scale. Previously, providers had to manually set up IAM roles in each account. With CODA, they request access once, and customers approve what they share and for how long.</p> \n<p>CODA enables the day-to-day work after setup, like monitoring, security, patching and incident response, across every account a provider manages. A service provider requests access to an account, an organizational unit, or a whole organization, and the customer reviews every permission and the end date on one page. CODA then deploys the IAM roles. Each engineer and agent receives short-lived credentials tied to its own identity, through the CODA console or API.</p> \n<p>The service provider and the customer can each see who accessed what and when, and the customer's AWS CloudTrail records the provider, the delegation, and the person or agent for each session. Customers can revoke access from their own console at any time.</p> \n<p>CODA is an opt-in service and is available at no additional charge with Business Support+, Enterprise Support, Unified Operations, or Partner-Led Support. To use CODA, contact AWS Support. CODA is available in all commercial AWS Regions except opt-in Regions.</p> \n<p>Learn more about Cross Organization Delegation Access in the <a href=\"https://docs.aws.amazon.com/coda/latest/userguide/what-is-coda.html\">user guide</a>.&nbsp;Get started <a href=\"https://us-east-1.console.aws.amazon.com/coda\">here</a>.</p>",
+          "categories": []
+        },
+        {
+          "title": "Amazon Aurora DSQL now supports savepoints",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+          "published": "2026-12-16T21:55:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/rds/aurora/dsql/\">Amazon Aurora DSQL</a> now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction.</p> \n<p>A savepoint marks a point inside a transaction. If a later statement fails, for example with a unique key violation, ROLLBACK TO SAVEPOINT undoes the statements that ran after the savepoint, and the transaction continues from there. You can define multiple savepoints in one transaction, release a savepoint to keep its changes, and roll back to the same savepoint more than once.</p> \n<p>Savepoints are available in all <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where Aurora DSQL is available, at no additional cost. To learn more, see <a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/savepoint-syntax-support.html\">SAVEPOINT</a>, <a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/release-savepoint-syntax-support.html\">RELEASE SAVEPOINT</a>, and <a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/rollback-to-savepoint-syntax-support.html\">ROLLBACK TO SAVEPOINT</a> in the Aurora DSQL User Guide.</p>",
+          "categories": [
+            "marketing:marchitecture/databases"
+          ]
+        },
+        {
+          "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
+          "published": "2026-12-16T19:58:00+00:00",
+          "summary": "<p>Amazon FSx for OpenZFS is increasing the maximum number of volumes per file system by up to 16x, and user and group quotas per volume by up to 20x, allowing you to run even more workloads on your file systems to simplify administration and optimize costs.</p> \n<p>Amazon FSx for OpenZFS provides fully managed, cost-effective, shared file storage powered by the popular OpenZFS file system. Volumes let you isolate data on a file system with their own storage quotas, compression, and NFS export settings. User and group quotas limit how much storage each user or group can consume on a volume. Previously, each file system supported up to 100 volumes and each volume supported up to 100 user and group quotas. Starting today, you can create up to 1,600 volumes per file system, depending on its throughput capacity, and you can create up to 2,000 user and group quotas in a volume.</p> \n<p>The higher limits are available on new and existing FSx for OpenZFS file systems that use the SSD storage class, in all AWS Regions where FSx for OpenZFS is available. To learn more, see Service quotas in the <a href=\"https://docs.aws.amazon.com/fsx/latest/OpenZFSGuide/what-is-fsx.html\">Amazon FSx for OpenZFS User Guide</a>.</p>",
+          "categories": [
+            "general:products/amazon-fsx-for-openzfs,marketing:marchitecture/storage"
+          ]
+        },
+        {
+          "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
+          "published": "2026-12-16T19:00:00+00:00",
+          "summary": "<p>Today, Amazon WorkSpaces Applications announced WorkSpaces network optimization, which will help in improving streaming responsiveness and stability for users who are far from the AWS Region where their fleets are hosted.</p> \n<p>When WorkSpaces network optimization is enabled, users' streaming traffic enters the AWS global network at a location close to them and travels across it to the fleet's Region, instead of crossing the public internet the whole way. This will help in reducing lag and stuttering for users connecting across long distances. Along the way, traffic may be routed through other AWS Regions closer to users, including commercial and opt-in Regions that the customer hasn't affirmatively selected. In those Regions, it is processed in memory and no session content is stored.</p> \n<p>The feature is off by default. Administrators can turn it on for each stack in the streaming experience settings. WorkSpaces network optimization is available in all commercial AWS Regions where WorkSpaces Applications is supported.</p> \n<p>To get started, open the WorkSpaces Applications console and enable WorkSpaces network optimization in your stack's streaming experience settings. To learn more, visit the <a href=\"https://docs.aws.amazon.com/appstream2/latest/developerguide/network-optimization.html\" target=\"_blank\">Amazon WorkSpaces Applications documentation</a>.</p>",
+          "categories": [
+            "general:products/amazon-appstream-2-0,marketing:marchitecture/security-identity-and-compliance,marketing:marchitecture/desktop-and-app-streaming,marketing:marchitecture/business-productivity,general:products/amazon-workspaces"
+          ]
+        },
+        {
+          "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+          "published": "2026-12-16T17:58:00+00:00",
+          "summary": "<p>Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region.&nbsp;M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances.<br> <br> M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even higher performance gains for specific workloads. M8a instances are up to 60% faster for GroovyJVM benchmark, and up to 39% faster for Cassandra benchmark compared to Amazon EC2 M7a instances. M8a instances are SAP-certified and offer 12 sizes including 2 bare metal sizes. This range of instance sizes allows customers to precisely match their workload requirements.<br> <br> M8a instances are built using the latest sixth generation <a href=\"https://aws.amazon.com/ec2/nitro/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Nitro Cards</a> and ideal for applications that benefit from high performance and high throughput such as financial applications, gaming, rendering, application servers, simulation modeling, mid-size data stores, application development environments, and caching fleets.<br> <br> To get started, sign in to the AWS Management Console. Customers can purchase these instances via Savings Plans, On-Demand instances, and Spot instances. For more information visit the Amazon EC2 <a href=\"https://aws.amazon.com/ec2/instance-types/m8a\" target=\"_blank\" rel=\"noopener noreferrer\">M8a instance page</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/compute,general:products/amazon-ec2"
+          ]
+        },
+        {
+          "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+          "published": "2026-12-16T17:13:00+00:00",
+          "summary": "<p>Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens across data requests that use the same OAuth configuration.</p> \n<p>This feature is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Asia Pacific (Tokyo), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Europe (Frankfurt), and Europe (London). To learn more, refer to <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/acxd-data-requests.html\">Data requests</a> and <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/acxd-data-requests-oauth.html\">OAuth implementation</a> in the Connect Customer documentation. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer <a href=\"https://aws.amazon.com/products/connect/customer/\">website</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/contact-center"
+          ]
+        },
+        {
+          "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
+          "published": "2026-12-16T17:00:00+00:00",
+          "summary": "<p>Starting today, <a href=\"https://aws.amazon.com/rds/mariadb/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon Relational Database Service (Amazon RDS) for MariaDB</a> supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4, the latest minor released by community MariaDB. We recommend upgrading to the newer minor versions to accept fixes for Common Vulnerabilities and Exposures (CVEs) in prior versions of MariaDB and to benefit from bug fixes, and performance improvements added by the MariaDB community. Learn more about the enhancements in RDS for MariaDB 10.11.20, 11.4.14, 11.8.10, and 12.3.4 in the <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MariaDB.Concepts.VersionMgmt.html\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon RDS user guide</a> and <a href=\"https://mariadb.com/docs/release-notes/community-server/10.11\" target=\"_blank\" rel=\"noopener noreferrer\">MariaDB 10.11.20, 11.4.14, 11.8.10, and 12.3.4</a> release notes.</p> \n<p>You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at scale, enable <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Upgrading.html\" target=\"_blank\" rel=\"noopener noreferrer\">automatic minor version upgrades</a> and use the AWS Organizations <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/RDS.Maintenance.AMVU.UpgradeRollout.html\" target=\"_blank\" rel=\"noopener noreferrer\">Upgrade Rollout Policy</a> to orchestrate upgrades across your instances in phases, validating on lower-priority environments before upgrading your most critical ones. You can perform minor version upgrades in-place or via snapshot restore. Learn more about performing version upgrades in the <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.MariaDB.html\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon RDS User Guide</a>. This release is supported in all <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Regions</a> where Amazon RDS for MariaDB is available.</p> \n<p>Amazon RDS for MariaDB makes it simple to set up, operate, and scale MariaDB deployments in the cloud. Create or update a fully managed Amazon RDS database in the <a href=\"https://console.aws.amazon.com/rds/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon RDS Management Console</a> or by using the AWS Command Line Interface (AWS CLI).</p>",
+          "categories": [
+            "marketing:marchitecture/databases,general:products/amazon-rds"
+          ]
+        },
+        {
+          "title": "Amazon ElastiCache now supports Valkey 9.2",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
+          "published": "2026-12-16T17:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/elasticache/\" data-agent-id=\"32\">Amazon ElastiCache</a> now supports Valkey 9.2, bringing the latest community-driven innovations from the Valkey open source project. Customers use ElastiCache to cache in front of databases and AI applications, and to run latency-sensitive, read-heavy workloads like gaming leaderboards, ad-tech bidding, and real-time session stores. As these applications scale, teams often build logic around the cache to fill gaps in it, such as client code to match prefixes or merge search results, keyspace scans to track down an overloaded node, and scripts to keep simple updates safe. Valkey 9.2 moves more of that work into the engine, and does it with less memory.</p> \n<p>Valkey 9.2 introduces Path Hash, a new data type for exact path lookups, longest-prefix matching, and prefix traversal, with new Amazon CloudWatch metrics for its usage and latency. Server-side hot key detection with the HOTKEYS command finds the most accessed keys on each node without keyspace scans or an LFU eviction policy. Valkey Search 1.3 brings smarter ranking for RAG and agent memory with FT.HYBRID, which fuses text and vector rankings into one result, along with BM25 relevance scoring, full-text search in 12 languages, and cursors. New conditional commands, including DELEX and conditional EXEC, let you check a condition and act in one step instead of writing a Lua script. Valkey 9.2 also improves price-performance. It reduces memory overhead for large sorted sets and lowers search index memory with shared vector storage and FLOAT16 and BFLOAT16 vectors that reduce vector memory, so you can fit more data on the nodes you already run or move to smaller ones. These and more than 250 additional enhancements help you do more in the engine and more with the memory you already have.</p> \n<p>Valkey 9.2 is available for ElastiCache node-based clusters at <a href=\"https://aws.amazon.com/elasticache/pricing/\">no additional cost</a> in commercial <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where ElastiCache is available. Valkey is the most permissive open source and vendor-neutral alternative to Redis and the recommended engine on ElastiCache. Valkey 9.2 is a minor release with no breaking changes, and new features are opt-in, so upgrading requires no application changes. To get started, create a new Valkey 9.2 cluster or <a href=\"https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/VersionManagement.HowTo.html\">upgrade an existing Valkey or Redis OSS cluster</a> in place, keeping the same endpoint, using the AWS Management Console, AWS SDK, or AWS CLI. To learn more, read the <a href=\"https://aws.amazon.com/blogs/database/announcing-valkey-9-2-for-amazon-elasticache/\">launch blog</a>, and visit the <a href=\"https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/engine-versions.html\">Amazon ElastiCache documentation</a> and the <a href=\"https://valkey.io/blog/valkey-9.2-release/\">Valkey 9.2 community announcement</a>.</p>",
+          "categories": [
+            "general:products/amazon-elasticache,marketing:marchitecture/databases"
+          ]
+        },
+        {
+          "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+          "published": "2026-12-16T16:30:00+00:00",
+          "summary": "<p>Amazon RDS now supports encrypting an unencrypted DB instance, or changing the AWS KMS key of an encrypted one, when you restore from a DB snapshot, restore to a point in time, or create a read replica. Separately, you can now restore a DB instance directly from an encrypted DB snapshot that another AWS account shared with you.</p> \n<p>Previously, you could turn on storage encryption only when you created a DB instance, so changing it meant taking a snapshot, copying the snapshot with a new key, and restoring the copy. Now you pass KmsKeyId to RestoreDBInstanceFromDBSnapshot, RestoreDBInstanceToPointInTime, or CreateDBInstanceReadReplica to encrypt an unencrypted source or move an encrypted instance to a different KMS key. For minimal downtime, set TargetKmsKeyId in a blue/green deployment to build the green environment with the new key, then switch over.</p> \n<p>For cross-account DB snapshot restores, you previously had to copy the shared encrypted snapshot into the target account and then restore the copy. You can now restore it directly in the target account, which removes the copy step, its storage cost, and the leftover snapshot, and shortens total restore time. The snapshot must be a manual snapshot encrypted with a customer managed key, and the source account must grant you access to that key.</p> \n<p>These capabilities are available for all Amazon RDS database engines in all commercial AWS Regions and the AWS GovCloud (US) Regions. To get started, use the Amazon RDS console, AWS Command Line Interface (CLI), or AWS SDKs. To learn more, see <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html#Overview.Encryption.Changing\" target=\"_blank\">Encrypting Amazon RDS resources</a> and <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_RestoreFromSnapshot.html\" target=\"_blank\">Restoring from a DB snapshot</a> in the Amazon RDS User Guide.</p>",
+          "categories": [
+            "general:products/amazon-rds,marketing:marchitecture/databases"
+          ]
+        },
+        {
+          "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+          "published": "2026-12-16T15:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/ecs/\">Amazon Elastic Container Service</a> (Amazon ECS) Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon Elastic Block Store (Amazon EBS) data volume attached to each instance. You can give I/O-intensive workloads, such as those that pull large container images or write heavily to bind mounts, the storage performance they need, and avoid paying for performance your workloads don't use.</p> \n<p>With configurable data volumes, you can tune storage for each capacity provider without changing the instance types you run. You choose an SSD volume type of gp2, gp3, io1, or io2. For gp3, io1, and io2, you can set provisioned IOPS, and for gp3, you can also set throughput. Amazon ECS then provisions every Managed Instance launched by that capacity provider with the data volume you defined. The data volume stores your container images, container writable layers, and bind mounts, and is separate from the root volume that Amazon ECS manages for platform components. Amazon ECS validates your configuration when you create or update the capacity provider, before any instance launches. Capacity providers that don't specify these configurations continue to use a gp3 volume as the default.</p> \n<p>To get started, use the AWS Management Console, AWS CLI, AWS SDKs, AWS CloudFormation, or AWS CDK to create or update an Amazon ECS Managed Instances capacity provider and set the volume type, IOPS, and throughput in its storage configuration. Standard Amazon EBS pricing applies to the volumes you configure. This capability is available in all AWS commercial and AWS GovCloud (US) <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">Regions</a>. To learn more, visit the Amazon ECS Managed Instances <a href=\"https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ManagedInstances.html#managed-instances-storage\">documentation</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/containers,general:products/amazon-ecs"
+          ]
+        },
+        {
+          "title": "AWS Security Hub now includes core capabilities at no additional charge",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+          "published": "2026-12-16T14:00:00+00:00",
+          "summary": "<p>AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from the AWS security services you use in one place. Add the Essentials plan when you need it.</p> \n<p><br> With the core capabilities, Security Hub collects findings from any enabled AWS Security Services such as Amazon GuardDuty, Amazon Inspector, AWS Security Hub CSPM and Amazon Macie in Open Cybersecurity Schema Framework (OCSF) format, and aggregates them across your accounts and Regions. You can track your security posture on the summary dashboard, update findings automatically with automation rules, and create tickets in Jira Cloud and ServiceNow. You can use these capabilities through the Security Hub console or APIs. You continue to pay for the AWS security services that generate the findings.</p> \n<p><br> The Essentials plan helps you prioritize and fix risk at scale. It correlates findings into exposure findings that show potential attack paths. It also adds remediation plans, resource inventory, AI inventory, a software bill of materials (SBOM), network scanning, unused access findings, and integrations with Microsoft Azure and Google Cloud. If you already use Essentials, your plan stays in place and nothing changes. Otherwise, you can turn on Essentials for any account and Region with a 30-day free trial.</p> \n<p><br> These capabilities are available in all AWS commercial Regions where Security Hub is available. To learn more, see <a href=\"https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub-v2.html\">Introduction to AWS Security Hub</a> and <a href=\"https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-v2-enable.html\">Enabling Security Hub</a> in the AWS Security Hub User Guide, and the <a href=\"https://aws.amazon.com/security-hub/pricing/\">AWS Security Hub pricing page</a>. For Region availability, see the <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regional Services List</a>.</p>",
+          "categories": [
+            "general:products/amazon-inspector,general:products/amazon-macie,general:products/aws-security-hub,general:products/amazon-guardduty"
+          ]
+        },
+        {
+          "title": "AWS IAM Identity Center now supports multiple external identity providers",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+          "published": "2026-12-16T08:00:00+00:00",
+          "summary": "<p>AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID, or Ping Identity, and each IdP provisions its own users and groups. Your users sign in with their existing credentials to access their assigned AWS accounts and applications.</p> \n<p>Previously, IAM Identity Center supported one external IdP per instance. Organizations with users in more than one IdP had to consolidate them into a single IdP, use a third-party IdP broker, or create a separate IAM Identity Center instance for each IdP. Each of these options added cost and management overhead.</p> \n<p>Now, you can connect the IdPs of your subsidiaries, business units, or acquired companies to one IAM Identity Center instance. You can manage access to AWS accounts and applications for users from all connected IdPs in one IAM Identity Center instance. You can also give external partners access to your AWS accounts and applications through their own IdP. You control sign-in for each connected IdP, and adding an IdP doesn't affect how users from your existing IdP sign in.</p> \n<p>This feature is available at no additional cost for IAM Identity Center instances that use an external IdP with SCIM provisioning as their identity source, in the <a href=\"https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-regions.html#manage-acct-regions-regional-availability?trk=d8ec3b19-0f37-4f8c-8c12-189f913e205c&amp;sc_channel=el\" target=\"_blank\" rel=\"noopener noreferrer\">17 enabled-by-default commercial AWS Regions</a>. For Regional availability, visit the <a href=\"https://builder.aws.amazon.com/build/capabilities/explore?trk=d8ec3b19-0f37-4f8c-8c12-189f913e205c&amp;sc_channel=el\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Capabilities by Region</a>. To learn more, see <a href=\"https://docs.aws.amazon.com/singlesignon/latest/userguide/connect-multiple-idps.html\" target=\"_blank\" rel=\"noopener noreferrer\">Connect multiple external identity providers</a> in the <a href=\"https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html\" target=\"_blank\" rel=\"noopener noreferrer\">IAM Identity Center User Guide</a>.</p>",
+          "categories": [
+            "general:products/aws-iam-identity-center"
+          ]
+        },
+        {
+          "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+          "published": "2026-12-16T05:01:00+00:00",
+          "summary": "<p>DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently accessed DynamoDB data. Previously, if you needed faster reads than the single-digit millisecond latency of DynamoDB, you had to provision and scale DAX nodes or run your own cache and keep it in sync with DynamoDB. Now you can access DynamoDB table data from a write-through cache that updates as data changes and scales automatically to meet changing workload demands, with no clusters or nodes to manage.</p> \n<p>DynamoDB caching requires no application logic changes and minimal configuration. You choose which DynamoDB tables and APIs to cache and how long to retain cached data. Your application's IAM credentials are used to access DynamoDB, so existing access control policies are automatically applied.</p> \n<p>DynamoDB caching is offered at no additional cost, so you pay only for the ElastiCache Serverless and DynamoDB resources your applications use. To get started, see the <a href=\"https://docs.aws.eu/AmazonElastiCache/latest/dg/ddb-caching.html\"><u>ElastiCache Developer Guide</u></a>.</p>",
+          "categories": [
+            "marketing:marchitecture/databases,general:products/amazon-elasticache,general:products/amazon-dynamodb"
+          ]
+        },
         {
           "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
@@ -38,6 +153,15 @@
           "summary": "<p>Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-off request events including creation, approval, rejection, and cancellation, are published to Amazon EventBridge. You can use these events to update your HR systems automatically and to notify agents as soon as a request is updated. This eliminates duplicate data entry and cross-system lookups, reducing administrative overhead.</p> \n<p>This feature is available in all &nbsp;<a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#optimization_region\">AWS Regions&nbsp;</a> where Amazon Connect Customer agent scheduling is available. To learn more about Amazon Connect Customer agent scheduling, click &nbsp;<a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/forecasting-capacity-planning-scheduling.html\">here&nbsp;</a>.</p>",
           "categories": [
             "marketing:marchitecture/contact-center,general:products/aws-govcloud-us,general:products/amazon-connect,marketing:marchitecture/business-productivity"
+          ]
+        },
+        {
+          "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+          "published": "2026-12-15T18:52:00+00:00",
+          "summary": "<p>AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's identity with the request, and AWS CloudTrail records which user made it. For data governed by AWS Lake Formation, permissions defined in Lake Formation, including table- and column-level access, are enforced for that user rather than relying only on a shared execution role. Customers can extend their existing data governance to analytics and AI experiences while retaining their IAM federation setup. This expands the existing support in Quick through IAM Identity Center to IAM-federated accounts.</p> \n<p>To get started, administrators configure trusted identity propagation on their IAM SAML provider, then turn it on in Quick for each data source or knowledge base that needs per-user access.&nbsp;For Athena and Redshift, administrators also grant Quick access to those services and assign users the required permissions in Lake Formation. For Athena, they configure a customer-managed engine version 3 workgroup for trusted identity propagation. For provisioned Redshift, they configure a Lake Formation external schema or catalog mount to use the user's session identity, and grant the required SQL permissions separately. This configuration covers same-account data access.<br> <br> Trusted identity propagation for IAM-federated users is available for customers with AWS Quick Essential, Professional, and Enterprise plans using IAM and IdC, in all <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html\">AWS Regions where AWS Quick is available</a>.</p> \n<p>For steps to get started, see <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/trusted-identity-propagation.html\">Trusted identity propagation in AWS Quick</a>. To learn more about knowledge bases, see <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/quick-byo-bedrock-kb.html\">Bring your own Amazon Bedrock managed knowledge base</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/business-productivity,marketing:marchitecture/artificial-intelligence"
           ]
         },
         {
@@ -325,136 +449,94 @@
           "categories": [
             "marketing:marchitecture/databases"
           ]
-        },
-        {
-          "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
-          "published": "2026-12-11T15:58:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/rds/sqlserver/\" target=\"_blank\"><u>Amazon RDS for SQL Server</u></a> and <a href=\"https://aws.amazon.com/rds/oracle/\" target=\"_blank\"><u>Amazon RDS for Oracle</u></a> now support cross-Region automated backups for DB instances that use <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIOPS.ModifyingExisting.AdditionalVolumes.html\" target=\"_blank\"><u>additional storage volumes</u></a>. Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases.</p> \n<p>Additional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a few steps. RDS then copies your automated snapshots and transaction logs to the target Region as soon as they are ready, so there is no copy process for you to manage. As transaction logs are uploaded to the target AWS Region frequently, you can achieve a Recovery Point Objective (RPO) of within the last few minutes. In the event of a disaster such as a source Region failure, you can perform a point-in-time-restore within minutes and recover the instance in the target Region with minimal data loss.</p> \n<p>This feature is available for Amazon RDS for SQL Server and Amazon RDS for Oracle in all commercial AWS Regions and the AWS GovCloud (US) Regions where cross-Region automated backup is supported. To learn more on how to set up cross-Region automated backup as well as supported Region pairs, please visit the <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReplicateBackups.html\" target=\"_blank\">Amazon RDS user guide</a>.&nbsp;</p>",
-          "categories": [
-            "marketing:marchitecture/databases,general:products/amazon-rds"
-          ]
-        },
-        {
-          "title": "Amazon S3 Vectors now supports server access logging",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
-          "published": "2026-12-11T14:00:00+00:00",
-          "summary": "<p>Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files.</p> \n<p>When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector indexes in that bucket to a general purpose bucket in the same account and AWS Region. Each record captures the requester, operation, vector bucket, vector index, response status, and request timing, using the same space-delimited format as S3 server access logs for general purpose buckets. Records for query requests also show whether the request included a query vector, query text, a metadata filter, or a pagination token. This lets you reuse your existing log analysis workflows to query S3 Vectors logs with any query engine of your choice such as Amazon Athena or DuckDB.</p> \n<p>Server access logging for S3 Vectors is available in all AWS Regions except for AWS GovCloud (US) Regions. You can enable it using the AWS Management Console, AWS CLI, or the S3 Vectors API. To learn more, visit the <a href=\"https://aws.amazon.com/s3/features/vectors/\" target=\"_blank\" rel=\"noopener noreferrer\">S3 Vectors overview page</a> and <a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html\" target=\"_blank\" rel=\"noopener noreferrer\">S3 Vectors server access logging</a> in the Amazon S3 User Guide.</p>",
-          "categories": [
-            "marketing:marchitecture/storage,general:products/amazon-s3"
-          ]
-        },
-        {
-          "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
-          "published": "2026-12-11T08:00:00+00:00",
-          "summary": "<p>AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or mapping your backend infrastructure.</p> \n<p>When you enable CID Encryption, NLB generates encryption keys, and stores them in an ELB-managed secret in AWS Secrets Manager. Your targets use these keys to encrypt the Connection ID following the IETF QUIC-LB specification, so only NLB can decode the routing information it needs to maintain session stickiness. Observers on the network see only opaque CID values.</p> \n<p>Keys rotate automatically every 7 days by default, and you can adjust the schedule in Secrets Manager or rotate on demand. Up to six keys can be active at once, and the oldest key is retired automatically at each rotation. Targets can retrieve keys through Secrets Manager APIs, the Secrets Manager Agent, the Amazon EKS Secrets Store CSI Driver, or Secrets Manager caching libraries.You enable CID Encryption when you create a target group.</p> \n<p>QUIC CID Encryption is available at no additional charge in all AWS commercial, AWS GovCloud (US) and China Regions where NLB supports QUIC. <a href=\"https://aws.amazon.com/secrets-manager/pricing/\">Standard Secrets Manager pricing</a> applies. To learn more, see the <a href=\"https://docs.aws.amazon.com/elasticloadbalancing/latest/network/quic-cid-encryption.html\">NLB User Guide.</a></p>",
-          "categories": [
-            "marketing:marchitecture/networking-and-content-delivery,general:products/amazon-elastic-load-balancing"
-          ]
-        },
-        {
-          "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
-          "published": "2026-12-11T08:00:00+00:00",
-          "summary": "<p>Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager_least-privilege.html#id_roles_create_role-manager_least-privilege_no-cost\" target=\"_blank\" rel=\"noopener noreferrer\">no-cost unused access analyzer</a> in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward least privilege.</p> \n<p>If your account already has a no-cost analyzer, its no-cost period extends from 90 days to 120 days, counted from the date AWS created the analyzer. If your account disabled role manager before this launch and has not received a no-cost analyzer, AWS provides one the next time you disable role manager.</p> \n<p>After the no-cost period ends, AWS removes the no-cost analyzer and its findings. The removal does not change your roles, permissions, or charges. If your account has no other unused access analyzer and you want to keep getting findings, you can create one at standard <a href=\"https://aws.amazon.com/iam/access-analyzer/pricing/\">IAM Access Analyzer pricing</a>.</p> \n<p>This capability is available in all commercial AWS Regions. To learn more, see the <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager.html\" target=\"_blank\" rel=\"noopener noreferrer\">IAM User Guide</a>.</p>",
-          "categories": [
-            "general:products/aws-iam,marketing:marchitecture/security-identity-and-compliance,marketing:marchitecture/management-tools"
-          ]
-        },
-        {
-          "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
-          "published": "2026-12-11T08:00:00+00:00",
-          "summary": "<p>AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet.</p> \n<p>You can use VPC endpoint policies to control access through the AWS Sign-In interface VPC endpoints. This helps you meet network isolation and access-control requirements for sign-in and authorization workflows that use AWS Sign-In endpoints.</p> \n<p>AWS Sign-In interface VPC endpoints are already available in all commercial AWS Regions and are now available in both AWS GovCloud (US) Regions. There is no additional charge beyond standard <a href=\"https://aws.amazon.com/privatelink/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS PrivateLink pricing</a>. To learn more, see the <a href=\"https://docs.aws.amazon.com/signin/latest/userguide/what-is-sign-in.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Sign-In User Guide</a>.</p>",
-          "categories": [
-            "general:products/aws-identity-and-access-management,marketing:marchitecture/security-identity-and-compliance"
-          ]
-        },
-        {
-          "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
-          "published": "2026-12-10T21:22:00+00:00",
-          "summary": "<p>Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS Management Console, choose your domain, point to your S3 bucket, and start ingestion in one click, or start it with a single API call.</p> \n<p>Intelligent ingestion reads records from JSON, NDJSON, and JSON array objects in S3, and applies the transformations you select and indexes the results into your domain. You can also generate sparse vector embeddings during ingestion through automatic semantic enrichment, so the same records support semantic search alongside keyword queries and aggregations. Use an ingestion job to migrate or backfill existing data, or an ingestion stream to keep an index in sync as new logs, events, and records arrive in S3. Source buckets can be in the same AWS account as the domain or in a different one. Because intelligent ingestion is native to the domain, access is governed by the domain's fine-grained access control and customers don't need to manage network configurations. Processing scales with your workload within the compute capacity of your domain instances, and stop consuming processing when ingestion completes.</p> \n<p>Intelligent ingestion for managed domains is available in seven AWS Regions: US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland), Europe (Frankfurt), Europe (Stockholm), and Asia Pacific (Tokyo). To get started, open your domain in the Amazon OpenSearch Service console and choose the <b>Ingestion</b> tab. To learn more, see <a href=\"https://docs.aws.amazon.com/opensearch-service/latest/developerguide/intelligent-ingestion.html\">Intelligent ingestion</a> in the <i>Amazon OpenSearch Service Developer Guide</i> and the <a href=\"https://aws.amazon.com/opensearch-service/\">Amazon OpenSearch Service</a> product page.</p>",
-          "categories": [
-            "general:products/amazon-opensearch-service,marketing:marchitecture/analytics"
-          ]
-        },
-        {
-          "title": "AWS Quick is now available in the South America (São Paulo) Region",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
-          "published": "2026-12-10T19:57:00+00:00",
-          "summary": "<p>You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.</p> \n<p>Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spending against plan, pull in context from your email, and draft a summary to share.</p> \n<p>Quick connects to your business apps and knowledge bases through built-in connectors and brings pending approvals into one activity feed. Administrators can manage access and governance, including encryption with customer managed keys.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Regions in the AWS Quick User Guide</a> and the <a href=\"https://aws.amazon.com/quick/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Quick product page</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/business-productivity,marketing:marchitecture/artificial-intelligence"
-          ]
-        },
-        {
-          "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
-          "published": "2026-12-10T19:52:00+00:00",
-          "summary": "<p>You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.</p> \n<p>Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spending against plan, pull in context from your email, and draft a summary to share.</p> \n<p>Quick connects to your business apps and knowledge bases through built-in connectors and brings pending approvals into one activity feed. Administrators can manage access and governance, including encryption with customer managed keys.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Regions in the AWS Quick User Guide</a> and the <a href=\"https://aws.amazon.com/quick/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Quick product page</a>.&nbsp;</p>",
-          "categories": [
-            "marketing:marchitecture/business-productivity,marketing:marchitecture/artificial-intelligence"
-          ]
-        },
-        {
-          "title": "AWS Quick is now available in the Europe (Paris) Region",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
-          "published": "2026-12-10T19:46:00+00:00",
-          "summary": "<p>You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.</p> \n<p>Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spending against plan, pull in context from your email, and draft a summary to share.</p> \n<p>Quick connects to your business apps and knowledge bases through built-in connectors and brings pending approvals into one activity feed. Administrators can manage access and governance, including encryption with customer managed keys.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/regions.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Regions in the AWS Quick User Guide</a> and the <a href=\"https://aws.amazon.com/quick/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Quick product page</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/business-productivity,marketing:marchitecture/artificial-intelligence"
-          ]
-        },
-        {
-          "title": "AWS Advanced Rust Driver Wrapper is generally available",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
-          "published": "2026-12-10T19:00:00+00:00",
-          "summary": "<p>The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS Identity and Access Management (IAM).</p> \n<p>The <a href=\"https://github.com/aws/aws-advanced-rust-driver-wrapper\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Advanced Rust Driver Wrapper</a>&nbsp;builds on top of the community <a href=\"https://crates.io/crates/tokio-postgres\" target=\"_blank\" rel=\"noopener noreferrer\">tokio-postgres</a>&nbsp;(PostgreSQL) and <a href=\"https://crates.io/crates/sqlx\" target=\"_blank\" rel=\"noopener noreferrer\">SQLx</a> (PostgreSQL and MySQL) drivers to provide enhanced functionality beyond standard database connectivity. The wrapper is natively integrated with Aurora and RDS databases, enabling it to monitor database cluster status and quickly connect to newly promoted writers during unexpected failures that trigger database failovers. Furthermore, the wrapper preserves the API of the underlying community driver, so you can adopt it with minimal changes to your application code. It also includes optional connection pooling through <a href=\"https://crates.io/crates/deadpool\" target=\"_blank\" rel=\"noopener noreferrer\">deadpool</a>.</p> \n<p>The driver is available as an open-source project under the Apache 2.0 license. Refer to the instructions on the <a href=\"https://github.com/aws/aws-advanced-rust-driver-wrapper\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>&nbsp;repository to get started.</p>",
-          "categories": [
-            "general:products/amazon-rds,general:products/amazon-aurora,marketing:marchitecture/databases"
-          ]
-        },
-        {
-          "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
-          "published": "2026-12-10T17:07:00+00:00",
-          "summary": "<p>Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons behind decisions, and cannot share what they learned. NeptuneMemory keeps that knowledge in a shared context graph on Amazon Neptune Analytics, so every agent starts with what the team already knows, without managing memory files and copying them between projects and tools.</p> \n<p>NeptuneMemory is a Model Context Protocol (MCP) server that works with Kiro CLI, Claude Code, Codex, Cursor, and any other MCP-compatible harness, so memory is not tied to one tool. Several people and several agents can share the same memory, each picking up where another left off. Every turn is captured and the current project's rules are added to each prompt, so agents follow team conventions without being reminded.</p> \n<p>The graph keeps decisions with their reasoning and evidence, the rules that came from them, and procedures that agents rate after use, so the best ones rise to the top. Agents search it by meaning and follow its links to related knowledge.&nbsp;&nbsp;In internal testing, graph-based retrieval and injection used up to 80 times fewer context tokens than loading the same knowledge from markdown files.</p> \n<p>NeptuneMemory runs in your own AWS account, on a provisioned Neptune Analytics graph for teams with continuous, heavy use, or on Neptune Graph Sessions for individuals and teams with lighter or occasional use, which scale to zero when idle. It is available on GitHub under the Apache 2.0 license;&nbsp;you pay only for the Neptune Analytics resources it uses.\"</p> \n<p>To get started, ask your coding agent: \"Set up NeptuneMemory for me using the NeptuneMemory <a href=\"https://github.com/aws/neptune-memory/blob/main/skills/neptune-memory-get-started/SKILL.md\">get-started skill</a>.\" The skill chooses the right graph type for you or your team and connects your agents to it.</p>",
-          "categories": [
-            "marketing:marchitecture/databases,general:products/amazon-neptune"
-          ]
-        },
-        {
-          "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
-          "published": "2026-12-10T15:07:00+00:00",
-          "summary": "<p>Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which customers most often request quota increases.</p> \n<p>Amazon Location Service is a fully managed service that lets developers add features such as maps, places, routes, geofences, and trackers to their applications. With today's increase, customers running high-throughput workloads such as fleet dispatch, route planning, address geocoding, and map display can scale without first requesting a quota increase, reducing friction when they are onboard new workloads or grow existing ones.</p> \n<p>The new default quotas are:</p> \n<ul> \n <li><p>Routes: The Enhanced CalculateRoutes and CalculateRouteMatrix APIs now default to 100 requests per second (previously 20 and 5). The previous version CalculateRoute and CalculateRouteMatrix APIs now default to 50 requests per second (previously 10 and 5).</p> </li> \n</ul> \n<ul> \n <li><p>Places: The Enhanced Geocode and ReverseGeocode APIs now default to 200 requests per second (previously 100), as does the SearchPlaceIndexForPosition API.</p> </li> \n</ul> \n<ul> \n <li><p>Maps: The Enhanced GetTile API now defaults to 5,000 requests per second (previously 2,000), and the Enhanced GetStaticMap API now defaults to 500 requests per second (previously 50).</p> </li> \n</ul> \n<p>The new default quotas apply automatically. To go beyond them, request an increase in the <a href=\"https://console.aws.amazon.com/servicequotas/home/services/geo/quotas\">Service Quotas console</a>. To learn more, see the Amazon Location Service <a href=\"https://docs.aws.amazon.com/general/latest/gr/location.html\">endpoints and quotas documentation</a> and the <a href=\"https://docs.aws.amazon.com/location/latest/developerguide/what-is.html\">Amazon Location Service Developer Guide</a>.</p> \n<p>The higher default quotas apply in all <a href=\"https://docs.aws.amazon.com/location/latest/developerguide/location-regions.html\">AWS Regions where Amazon Location Service is available</a>.</p>",
-          "categories": []
-        },
-        {
-          "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
-          "published": "2026-12-10T08:00:00+00:00",
-          "summary": "<p>Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agents. Businesses can turn order confirmations, appointment reminders, newsletters, and other communications into interactive experiences where recipients can ask questions, make requests, and complete tasks without leaving their email inbox. Autonomous Replies also supports customer-initiated conversations through dedicated email addresses, such as support or booking addresses.</p> \n<p>With Autonomous Replies, customers can connect AI agents running on Amazon Bedrock AgentCore or integrate their own agents and business logic using AWS Lambda. Amazon SES manages email receiving, message threading, conversation history, and response delivery, enabling developers to focus on their agent's intelligence and business logic. Customers can configure, test, and monitor their conversational email experiences through a guided setup experience in the Amazon SES console or configure the underlying capabilities through APIs.</p> \n<p>Autonomous Replies is available in all <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where <a href=\"https://aws.amazon.com/ses/\">Amazon SES</a> is available. The guided console experience is available to customers on SES Essentials, Pro, and Enterprise pricing plans in Regions where Amazon Bedrock AgentCore is available. Customers using à la carte pricing can configure the capability through APIs.</p> \n<p>To get started, open Autonomous replies in the <a href=\"https://console.aws.amazon.com/ses/home#/autonomous-replies/overview\">Amazon SES console</a>, where a setup wizard creates every resource in a few steps. To learn more, visit Autonomous Replies in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/autonomous-replies.html\"><i>Amazon SES Developer Guide</i></a>, and <a href=\"https://aws.amazon.com/ses/pricing/\">Amazon SES pricing</a> page.</p>",
-          "categories": [
-            "general:products/aws-lambda,general:products/amazon-ses,marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
-          ]
-        },
-        {
-          "title": "Amazon Aurora DSQL now supports point-in-time recovery",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
-          "published": "2026-12-10T08:00:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/rds/aurora/dsql/?refid=f1097432-a884-4027-abe8-3dbd6d9c5cdc\">Amazon Aurora DSQL</a> is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable retention window of up to 35 days. PITR provides continuous backups with sub-second granularity. Previously, periodic snapshots meant data written between backups could not be recovered, leaving gaps in recovery coverage. Now, customers can recover from unwanted data changes caused by human or application errors by specifying a date and time, and Aurora DSQL creates a new cluster with the data as it existed at that exact moment.</p>\n<p>Customers configure a retention window of 1 to 35 days using the Aurora DSQL console, AWS CLI, or AWS SDKs.</p>\n<p>PITR is available in all <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where Aurora DSQL is available. PITR incurs charges for storage based on average cluster size plus journal writes retained within the configured retention window, and charges for restore operations. For pricing information, see <a href=\"https://aws.amazon.com/rds/aurora/dsql/pricing/\">Aurora DSQL pricing</a>. To learn more, see <a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/point-in-time-recovery.html\" target=\"_blank\">point-in-time recovery</a> in the Aurora DSQL User Guide.</p>",
-          "categories": [
-            "marketing:marchitecture/databases"
-          ]
         }
       ]
     },
     "aws_blog": {
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
+        {
+          "title": "Splunk SecOps on AWS のご紹介: AWS 向けに構築されたエージェント型セキュリティ運用",
+          "link": "https://aws.amazon.com/jp/blogs/news/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
+          "published": "2026-12-17T00:01:30+00:00",
+          "summary": "本記事では、AWS のセキュリティサービスと Splunk のセキュリティ分析を組み合わせたエージェント型のセキュリティ運用ソリューション「Splunk SecOps on AWS」を紹介します。ガイド付きのオンボーディングで AWS Security Hub、Amazon GuardDuty、Amazon CloudWatch に直接接続し、Amazon Bedrock で動作する AI エージェントが検出結果のトリアージと調査を担います。対応アクションはデフォルトでアナリストが承認し、ガードレールの設定も人間が行います。データはお客様の AWS アカウント内に保持されます。責任共有モデルにおける位置付けや対象となる組織も解説します。",
+          "categories": [
+            "Announcements",
+            "Foundational (100)",
+            "Security, Identity, & Compliance",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "AWS CloudHSM から AWS KMS への移行で運用負荷を削減",
+          "link": "https://aws.amazon.com/jp/blogs/news/reduce-operational-overhead-by-migrating-from-aws-cloudhsm-to-aws-kms/",
+          "published": "2026-12-17T00:01:08+00:00",
+          "summary": "AWS CloudHSM から AWS KMS に移行すると、HSM のプロビジョニング、パッチ適用、高可用性の管理が不要になり、運用負荷とコストを削減できます。この記事では、移行が適しているかを判断するポイントを示し、デジタル署名ワークロードと暗号化ワークロードをダウンタイムなしで段階的に移行する方法を説明します。AWS KMS API による直接暗号化と AWS Encryption SDK によるエンベロープ暗号化の使い分け、ポスト量子暗号 (PQC) の導入、金融サービス企業の移行事例も紹介します。",
+          "categories": [
+            "AWS CloudHSM",
+            "AWS Key Management Service",
+            "Security, Identity, & Compliance",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "AWS IAM アウトバウンド ID フェデレーションによるクロスパーティションアクセスの簡素化",
+          "link": "https://aws.amazon.com/jp/blogs/news/simplify-cross-partition-access-with-aws-iam-outbound-identity-federation/",
+          "published": "2026-12-17T00:00:21+00:00",
+          "summary": "AWS IAM アウトバウンド ID フェデレーションを使用して、別の AWS パーティションのロールを引き受けられるようになりました。本記事では、送信元パーティションで sts:GetWebIdentityToken により取得した有効期間の短い JWT を、送信先パーティションで sts:AssumeRoleWithWebIdentity により一時的な認証情報と交換する仕組みと、GovCloud (米国) から Commercial の S3 バケットにアクセスする設定手順を説明します。RCP や SCP によるアクセス制御、CloudTrail での監査も紹介します。",
+          "categories": [
+            "Advanced (300)",
+            "AWS Identity and Access Management (IAM)",
+            "Security, Identity, & Compliance",
+            "Technical How-to",
+            "AWS IAM",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "AWS Quick イベント「AWS Quickで進めるデータ活用の次の一手 〜活用企業・パートナー・AWS社員による事例紹介〜」東京・大阪【開催報告】",
+          "link": "https://aws.amazon.com/jp/blogs/news/aws-quick-data-utilization-event-tokyo-osaka-report/",
+          "published": "2026-12-16T17:02:54+00:00",
+          "summary": "アマゾン ウェブ サービス ジャパン合同会社（以下、AWS ジャパン）は、AWS Quick の活用事例を紹介するイベント「AWS Quickで進めるデータ活用の次の一手 〜活用企業・パートナー・AWS社員による事例紹介〜」を、2026 年 11 月 18 日に東京会場とオンラインで、2026 年 11 月 20 日に大阪会場（TKP ガーデンシティ PREMIUM 大阪梅田新道）で開催しました。",
+          "categories": [
+            "Analytics",
+            "Artificial Intelligence",
+            "AWS Quick",
+            "AWS Quick Sight",
+            "General",
+            "イベント",
+            "事例",
+            "開催報告"
+          ]
+        },
+        {
+          "title": "Cross-Functional AI BPR: The Day We Stopped Asking “Are You Using AI?”",
+          "link": "https://aws.amazon.com/jp/blogs/news/cross-functional-ai-bpr/",
+          "published": "2026-12-16T15:27:40+00:00",
+          "summary": "Many readers of this post have been asked “Are yo […]",
+          "categories": [
+            "Amazon Bedrock",
+            "Announcements",
+            "Artificial Intelligence",
+            "Best Practices",
+            "General",
+            "Generative AI"
+          ]
+        },
+        {
+          "title": "部門横断の AI BPR :「AI を使っていますか？」と聞くのをやめた日",
+          "link": "https://aws.amazon.com/jp/blogs/news/cross-functional-aibpr-jp/",
+          "published": "2026-12-16T15:10:33+00:00",
+          "summary": "この記事を読む多くの方が、「AI を使っていますか？」「何に使っていますか？」と聞かれたことがあるでしょう。A […]",
+          "categories": [
+            "Amazon Bedrock",
+            "Announcements",
+            "Artificial Intelligence",
+            "Best Practices",
+            "General",
+            "Generative AI"
+          ]
+        },
         {
           "title": "AI エージェントで Amazon Redshift を診断する「Redshift APEX Skills」を公開しました",
           "link": "https://aws.amazon.com/jp/blogs/news/introducing-redshift-apex-skills/",
@@ -507,81 +589,6 @@
             "Thought Leadership",
             "automated reasoning",
             "Security Blog"
-          ]
-        },
-        {
-          "title": "BenchProofer: 自動推論による形式的検証済みのコーディングベンチマークをオンデマンドで構築",
-          "link": "https://aws.amazon.com/jp/blogs/news/benchproofer-formally-verified-coding-benchmarks-on-demand/",
-          "published": "2026-12-15T23:42:46+00:00",
-          "summary": "本記事では、Amazon がオープンソースとして公開したツール BenchProofer を紹介します。BenchProofer は自動推論を使用して、コーディングベンチマークの各タスクのリファレンスソリューションから形式仕様、リファレンス実装、証明を生成し、テストだけでは見逃してしまうバグのある解答を検出します。SWE-Bench Verified の 500 件すべてのタスクにこれらを追加した SWE-Proof での評価では、テストに合格した Claude Opus 4.8 のパッチのほぼ 3 件に 1 件で、追加テストによって動作の違いが検出されました。",
-          "categories": [
-            "Expert (400)",
-            "Security, Identity, & Compliance",
-            "Technical How-to",
-            "automated reasoning",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "自動推論でネットワーク設定を数学的に検証",
-          "link": "https://aws.amazon.com/jp/blogs/news/using-mathematics-to-validate-network-configurations/",
-          "published": "2026-12-15T23:41:09+00:00",
-          "summary": "本記事では、Amazon Web Services の自動推論ツール Tiros を使用して、AWS Cloud WAN サービスで構築した大規模な WAN のネットワークセグメンテーションを静的に検証する手法を紹介します。ルートテーブル、アタッチメント、ポリシードキュメントから収集した設定を論理命題に変換し、ポリシーで分離すべきセグメント間にパスが存在しないことを確認します。パケットによるサンプリングに頼らず、モデル化されたすべてのパスを対象に検証できるため、機密データの漏洩リスクの低減に役立ちます。",
-          "categories": [
-            "Expert (400)",
-            "Security, Identity, & Compliance",
-            "Technical How-to",
-            "automated reasoning",
-            "Security",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "Amazon が自動推論を支える Lean 言語を開発する Lean Focused Research Organization を支援",
-          "link": "https://aws.amazon.com/jp/blogs/news/amazon-is-investing-in-the-lean-focused-research-organization/",
-          "published": "2026-12-15T23:38:56+00:00",
-          "summary": "本記事では、Amazon による Lean Focused Research Organization (FRO) への多額の長期的な財政支援と、その理由を紹介します。AI エージェントが重大な意思決定を担う場面が増える中、プログラミング言語 Lean を使用すると、AI エージェントが安全に動作することを数学的に証明できます。Policy in Amazon Bedrock AgentCore、AWS Clean Rooms、AWS Neuron、Amazon Aurora での活用例を取り上げます。また、生成 AI と Lean を組み合わせて信頼できる AI エージェントを実現する取り組みと、Lean をオープンに開発する意義も解説します。",
-          "categories": [
-            "Announcements",
-            "Security, Identity, & Compliance",
-            "automated reasoning",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "自動推論を支える Lean 言語がつなぐ数学とコーディング",
-          "link": "https://aws.amazon.com/jp/blogs/news/how-the-lean-language-brings-math-to-coding-and-coding-to-math/",
-          "published": "2026-12-15T23:36:31+00:00",
-          "summary": "本記事では、Lean プロジェクトを立ち上げた Leo de Moura が、2024 年 7 月の CAV での基調講演を基に、オープンソースの関数型プログラミング言語であり対話型定理証明器でもある Lean を紹介します。形式数学、ソフトウェアとハードウェアの検証、数学とコード合成のための AI、数学とコンピュータサイエンスの教育という 4 つのユースケースを説明し、簡単なコード例で証明の流れを解説します。さらに、AWS での活用例として、形式的検証に Lean を使用する Cedar、LNSym、SampCert と、大規模言語モデル (LLM) と形式数学の関係を探求する AILean を取り上げます。",
-          "categories": [
-            "Expert (400)",
-            "Security, Identity, & Compliance",
-            "Technical How-to",
-            "automated reasoning",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "【開催報告】 AWS 公共機関向け AX/DX MeetUp セミナー 2026    〜府省庁の垣根を越えて、AX/DX の実践知をつなぐ〜",
-          "link": "https://aws.amazon.com/jp/blogs/news/aws-public-sector-axdx-meetup2026/",
-          "published": "2026-12-15T06:29:02+00:00",
-          "summary": "アマゾン ウェブ サービス ジャパン合同会社（以下、AWS）は、2026 年 11 月 18 日（水）に、府省 […]",
-          "categories": [
-            "Public Sector"
-          ]
-        },
-        {
-          "title": "AWS でエージェントのデータ活用能力を最大化",
-          "link": "https://aws.amazon.com/jp/blogs/news/aws-helps-agents-do-more-with-your-data/",
-          "published": "2026-12-15T05:55:36+00:00",
-          "summary": "データベース、分析、ビジネスコンテキストにおける新しい AWS イノベーションは、エージェントがアプリケーショ […]",
-          "categories": [
-            "Amazon Athena",
-            "Amazon Aurora",
-            "Amazon EMR",
-            "Amazon Redshift",
-            "Amazon S3 Tables",
-            "AWS re:Invent"
           ]
         }
       ]
