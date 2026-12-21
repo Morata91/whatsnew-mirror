@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:52:52.409594+00:00",
+  "generated_at": "2026-12-21T01:12:55.602394+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
@@ -86,6 +86,15 @@
           ]
         },
         {
+          "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+          "published": "2026-12-18T08:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/ses/\">Amazon Simple Email Service (SES)</a> now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf.</p> \n<p>Previously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider, and approve the records SES needs. The records are then added to your domain automatically. This can help reduce the manual steps and the chance of typos or misplaced records that may cause a domain verification to fail.</p> \n<p>To get started, open the Amazon SES console, create a new domain identity, and select the option to verify with your DNS provider. This capability is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available.</p> \n<p>To learn more, refer to the documentation in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html#just-verify-domain-proc\">Amazon SES Developer Guide</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
+          ]
+        },
+        {
           "title": "Amazon VPC IPAM policies now support Network Load Balancers",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
           "published": "2026-12-18T08:00:00+00:00",
@@ -104,15 +113,6 @@
           ]
         },
         {
-          "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/ses/\">Amazon Simple Email Service (SES)</a> now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf.</p> \n<p>Previously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider, and approve the records SES needs. The records are then added to your domain automatically. This can help reduce the manual steps and the chance of typos or misplaced records that may cause a domain verification to fail.</p> \n<p>To get started, open the Amazon SES console, create a new domain identity, and select the option to verify with your DNS provider. This capability is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available.</p> \n<p>To learn more, refer to the documentation in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html#just-verify-domain-proc\">Amazon SES Developer Guide</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
-          ]
-        },
-        {
           "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
           "published": "2026-12-18T08:00:00+00:00",
@@ -122,21 +122,21 @@
           ]
         },
         {
-          "title": "AWS WAF introduces granular IP category labels for anonymization sources",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "<p>AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with the Anonymous IP list managed rule group, IP category labels are more granular and cover a broader set of IP addresses. You don't need to use the managed rule group to get them.</p> \n<p>You can use these labels in custom rules to tailor protections to your application. For example, you can rate limit residential proxy traffic on sign-in or checkout paths, challenge VPN traffic, or block anonymization network traffic from sensitive endpoints. The labels are available independently of the Anonymous IP managed rule group, and they don't change how requests are handled.</p> \n<p>IP category labels are available in all AWS Regions where AWS WAF is available, except the Middle East (Bahrain) Region. There is no additional charge for label generation. To get started, see <a href=\"https://docs.aws.amazon.com/waf/latest/developerguide/waf-ip-category-labels.html\" target=\"_blank\" rel=\"noopener noreferrer\">IP category labels in AWS WAF</a>.</p>",
-          "categories": [
-            "general:products/aws-waf,marketing:marchitecture/security-identity-and-compliance"
-          ]
-        },
-        {
           "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
           "published": "2026-12-18T08:00:00+00:00",
           "summary": "<p>Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker AI shows which benchmarked configurations meet the target and their costs.</p> \n<p>Teams deploying models to production have performance requirements, such as 90% of responses within 8.5 seconds. Previously, jobs optimized for cost, latency, or throughput without specific targets, so customers checked results manually</p> \n<p>With this launch, customers add one of these target to a recommendation job: time to first token, end-to-end latency, requests per second, or cost per million output tokens. For latency targets, customers choose p50 (median response) or p90 (90% of responses). SageMaker AI benchmarks the model on up to three instance types, selecting the instance count that runs customer concurrency within GPU budget. Each recommendation reports the measured value, a MET or NOT_MET result, and estimated cost. Recommendations meeting the target come first, ordered by increasing cost. If no configuration meets the target, the job lists options that miss by the least.</p> \n<p>Customers set PerformanceTarget in CreateAIRecommendationJob and describe the load as concurrency in the AI workload configuration. Each recommendation includes the serving image, instance type and count, and routing configuration needed to deploy to a SageMaker AI real-time endpoint. This capability is available in US East (N. Virginia), US West (Oregon), US East (Ohio), Europe (Ireland), Europe (Frankfurt), Asia Pacific (Singapore), and Asia Pacific (Tokyo). There is no additional charge for numeric targets. Standard compute costs apply for benchmark instances.&nbsp;To learn more, visit the <a href=\"https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/\">blog post</a> or the <a href=\"https://docs.aws.amazon.com/sagemaker/latest/dg/generative-ai-inference-recommendations-numeric-targets.html\">documentation</a>.</p>",
           "categories": [
             "general:products/amazon-sagemaker,marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+          "published": "2026-12-18T08:00:00+00:00",
+          "summary": "<p>AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with the Anonymous IP list managed rule group, IP category labels are more granular and cover a broader set of IP addresses. You don't need to use the managed rule group to get them.</p> \n<p>You can use these labels in custom rules to tailor protections to your application. For example, you can rate limit residential proxy traffic on sign-in or checkout paths, challenge VPN traffic, or block anonymization network traffic from sensitive endpoints. The labels are available independently of the Anonymous IP managed rule group, and they don't change how requests are handled.</p> \n<p>IP category labels are available in all AWS Regions where AWS WAF is available, except the Middle East (Bahrain) Region. There is no additional charge for label generation. To get started, see <a href=\"https://docs.aws.amazon.com/waf/latest/developerguide/waf-ip-category-labels.html\" target=\"_blank\" rel=\"noopener noreferrer\">IP category labels in AWS WAF</a>.</p>",
+          "categories": [
+            "general:products/aws-waf,marketing:marchitecture/security-identity-and-compliance"
           ]
         },
         {
@@ -185,21 +185,21 @@
           ]
         },
         {
-          "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
-          "published": "2026-12-17T18:00:00+00:00",
-          "summary": "<p>Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint.</p> \n<p>Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe storage for vSAN, giving you a new VMware Cloud Foundation (VCF) 9.x cluster option for storage-heavy environments that need more capacity per host.&nbsp;Compared with i7i instances, i7ie can lower your cost per GB of instance storage by up to 45%. You can deploy i7ie.metal-24xl hosts with VCF 9.0.x or 9.1.x through the Amazon EVS console or the Amazon EVS Deployment Orchestrator (EDO).</p> \n<p>The Amazon EVS Sizer analyzes an RVTools export of your current VMware estate and calculates host and storage options on Amazon EVS. You can run it as a standalone tool, or you can ask your AI agent for solution options using the Amazon EVS Agent Skill. We're also inviting partners to use the Amazon EVS Sizer as the calculation engine for their own sizing and migration planning tools.</p> \n<p>To get started, download the latest release from the Solutions for Amazon EVS <a href=\"https://github.com/aws/solutions-for-amazon-evs\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository</a>. You can also point your AI agent to the repository to work with the Amazon EVS Sizer and other published tools such as EDO. Support for i7ie.metal-24xl is available in all AWS Regions where both Amazon EVS and Amazon EC2 i7ie instances are offered. To learn more, visit the <a href=\"https://aws.amazon.com/evs/\">Amazon EVS product detail page</a> and <a href=\"https://docs.aws.amazon.com/evs/latest/userguide/what-is-evs.html\" target=\"_blank\" rel=\"noopener noreferrer\">user guide</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/migration,general:products/amazon-ec2"
-          ]
-        },
-        {
           "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
           "published": "2026-12-17T18:00:00+00:00",
           "summary": "<p>Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow.</p> \n<p>You can create Amazon MWAA Provisioned environments in AWS GovCloud (US) using the AWS Management Console, AWS CLI, AWS SDKs, and AWS CloudFormation.</p> \n<p>To learn more, see the <a href=\"https://aws.amazon.com/managed-workflows-for-apache-airflow/faqs/#Availability\">Regions FAQ</a>, the <a href=\"https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-mwaa.html\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon MWAA in AWS GovCloud (US)</a>, and the <a href=\"https://docs.aws.amazon.com/mwaa/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon MWAA documentation</a>.</p>",
           "categories": [
             "general:products/aws-govcloud-us,general:products/amazon-mwaa"
+          ]
+        },
+        {
+          "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+          "published": "2026-12-17T18:00:00+00:00",
+          "summary": "<p>Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint.</p> \n<p>Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe storage for vSAN, giving you a new VMware Cloud Foundation (VCF) 9.x cluster option for storage-heavy environments that need more capacity per host.&nbsp;Compared with i7i instances, i7ie can lower your cost per GB of instance storage by up to 45%. You can deploy i7ie.metal-24xl hosts with VCF 9.0.x or 9.1.x through the Amazon EVS console or the Amazon EVS Deployment Orchestrator (EDO).</p> \n<p>The Amazon EVS Sizer analyzes an RVTools export of your current VMware estate and calculates host and storage options on Amazon EVS. You can run it as a standalone tool, or you can ask your AI agent for solution options using the Amazon EVS Agent Skill. We're also inviting partners to use the Amazon EVS Sizer as the calculation engine for their own sizing and migration planning tools.</p> \n<p>To get started, download the latest release from the Solutions for Amazon EVS <a href=\"https://github.com/aws/solutions-for-amazon-evs\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository</a>. You can also point your AI agent to the repository to work with the Amazon EVS Sizer and other published tools such as EDO. Support for i7ie.metal-24xl is available in all AWS Regions where both Amazon EVS and Amazon EC2 i7ie instances are offered. To learn more, visit the <a href=\"https://aws.amazon.com/evs/\">Amazon EVS product detail page</a> and <a href=\"https://docs.aws.amazon.com/evs/latest/userguide/what-is-evs.html\" target=\"_blank\" rel=\"noopener noreferrer\">user guide</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/migration,general:products/amazon-ec2"
           ]
         },
         {
@@ -284,21 +284,21 @@
           ]
         },
         {
-          "title": "Amazon Connect Customer now supports persisted flow attributes",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p>Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the same interaction.</p>\n<p>To learn more about this feature, see the <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/connect-attrib-list.html#persisted-flow-attributes\" target=\"_blank\">Connect Customer Administrator Guide</a>. Persisted flow attributes are available in all AWS Regions where Amazon Connect Customer is available. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the <a href=\"https://aws.amazon.com/products/connect/customer/\">Amazon Connect Customer website</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/contact-center,general:products/aws-govcloud-us,general:products/amazon-connect"
-          ]
-        },
-        {
           "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
           "published": "2026-12-17T08:00:00+00:00",
           "summary": "<p>AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions.</p> \n<p>Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-based policies. Now you can manage layer versions within a layer, and you can share or delete a layer and all of its layer versions in one operation. Layers support tags, so you can use tag-based policies to control access to a layer and its layer versions.</p> \n<p>Layers, layer tagging, and ABAC are available in all AWS Regions where AWS Lambda is available, at no additional charge.</p> \n<p>You can manage and tag layers using the AWS Lambda console, AWS CLI, AWS SDKs, and AWS CloudFormation. Your existing layer versions and publishing workflows keep working with no changes. To use tag-based policies, create the layer first. To get started, visit <a href=\"https://docs.aws.amazon.com/lambda/latest/dg/layers-resource.html\">Creating and managing a layer</a> in the AWS Lambda Developer Guide.</p>",
           "categories": [
             "marketing:marchitecture/security-identity-and-compliance,general:products/aws-lambda,general:products/aws-iam,general:products/aws-cloudformation,marketing:marchitecture/serverless,marketing:marchitecture/compute"
+          ]
+        },
+        {
+          "title": "Amazon Connect Customer now supports persisted flow attributes",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
+          "published": "2026-12-17T08:00:00+00:00",
+          "summary": "<p>Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the same interaction.</p>\n<p>To learn more about this feature, see the <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/connect-attrib-list.html#persisted-flow-attributes\" target=\"_blank\">Connect Customer Administrator Guide</a>. Persisted flow attributes are available in all AWS Regions where Amazon Connect Customer is available. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the <a href=\"https://aws.amazon.com/products/connect/customer/\">Amazon Connect Customer website</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/contact-center,general:products/aws-govcloud-us,general:products/amazon-connect"
           ]
         },
         {
@@ -458,6 +458,109 @@
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
         {
+          "title": "AWS におけるソフトウェアライフサイクル全体の脆弱性管理",
+          "link": "https://aws.amazon.com/jp/blogs/news/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
+          "published": "2026-12-20T23:39:59+00:00",
+          "summary": "2026 年 12 月に発出された NSPM-19 は、米国連邦政府の文民機関に対し、インターネットに公開されているシステムの棚卸し、不要な公開の排除、AI を活用した脆弱性の発見、検証、優先順位付けを求めています。本記事では、コード作成、ビルド、デプロイ、運用、廃止というソフトウェア開発ライフサイクル (SDLC) の各段階で、Amazon Inspector、AWS Security Hub、Amazon GuardDuty、AWS WAF、AWS Network Firewall、AWS Continuum、AWS Transform などを使用して、AWS 上で脆弱性を発見し、緩和策を実施してパッチを適用する方法を紹介します。AI が準備した修正は、本番環境に反映する前に人が承認します。",
+          "categories": [
+            "Best Practices",
+            "Security",
+            "Security, Identity, & Compliance",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "AWS 環境における ARTEX AI エージェントのアクティビティを検出・防御する方法",
+          "link": "https://aws.amazon.com/jp/blogs/news/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+          "published": "2026-12-20T23:39:38+00:00",
+          "summary": "ARTEX はエージェント型攻撃フレームワーク (AOF) の 1 つです。AWS が観測した ARTEX による侵入では、新しい手法は使われていませんでした。エージェントは露出した長期アクセスキー、IMDSv1、パッチ未適用のアプリケーションを人間よりも速く悪用していました。本記事では、AWS CIRT の調査で確認された侵入時の行動パターンを紹介します。あわせて、Amazon GuardDuty 拡張脅威検出が関連するシグナルを結び付ける仕組み、Amazon Athena を使った侵害指標 (IoC) のハンティング、AWS Network Firewall のアクティブ脅威防御と AWS WAF によるエッジでのブロック、AWS Continuum を活用したプロアクティブな対策、不正なアクティビティへの対応手順を解説します。",
+          "categories": [
+            "Best Practices",
+            "Security",
+            "Security, Identity, & Compliance",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "PHP2Shell: AWS Transform でレガシー PHP をパッチ適用済みのランタイムへ移行",
+          "link": "https://aws.amazon.com/jp/blogs/news/php2shell-using-aws-transform-to-move-legacy-php-onto-a-patched-runtime/",
+          "published": "2026-12-20T23:34:01+00:00",
+          "summary": "PHP2Shell は、2026 年 10 月に修正された 2 件の重大な脆弱性 (CVE-2026-109618、CVE-2026-109619) の総称です。どちらも、認証されていない呼び出し元によるコード実行につながるおそれがあります。PHP 8.1 以前には PHP プロジェクトによる修正リリースがなく、サポート対象のブランチに移行する際は、レガシーコードの互換性がパッチ適用の障壁になることがあります。本記事では、AWS Transform の継続的モダナイゼーションでリポジトリを分析してレガシー PHP コードを見つけ、マネージド変換でそのコードを PHP 8.4 または 8.5 に対応させ、パッチ適用済みのランタイムでの検証結果を確認したうえで、ランタイムにパッチを適用して再起動する方法を紹介します。",
+          "categories": [
+            "Advanced (300)",
+            "AWS Transform",
+            "Security, Identity, & Compliance",
+            "Technical How-to",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "AWS インフラストラクチャ全体で IMDSv1 を無効化し、IMDSv2 のメリットを最大限に活用",
+          "link": "https://aws.amazon.com/jp/blogs/news/get-the-full-benefits-of-imdsv2-and-disable-imdsv1-across-your-aws-infrastructure/",
+          "published": "2026-12-20T23:28:48+00:00",
+          "summary": "Amazon EC2 のインスタンスメタデータサービス (IMDS) で IMDSv2 のメリットを十分に得るには、IMDSv1 を無効化する必要があります。本記事では、コンソール、AWS CLI、AWS Config、AWS Security Hub を使って IMDSv1 が有効な EC2 インスタンスを特定する方法を紹介します。また、Amazon CloudWatch の MetadataNoToken メトリクスで IMDSv1 コールの有無を確認し、IMDS Packet Analyzer でコールを行っているソフトウェアを特定する方法も取り上げます。さらに、既存のインスタンスで IMDSv1 コールがなくなったことを確認してから IMDSv1 を無効化する手順、新規インスタンスや AMI の設定方法、サービスコントロールポリシー (SCP) や IAM ポリシーで IMDSv2 のみの環境を維持する方法を解説します。",
+          "categories": [
+            "Intermediate (200)",
+            "Security, Identity, & Compliance",
+            "Technical How-to",
+            "Amazon EC2",
+            "AWS Organizations",
+            "EC2",
+            "IAM",
+            "Security",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "ポリシーで EC2 インスタンスの認証情報を使用できる場所を制限する方法",
+          "link": "https://aws.amazon.com/jp/blogs/news/how-to-use-policies-to-restrict-where-ec2-instance-credentials-can-be-used-from/",
+          "published": "2026-12-20T23:19:32+00:00",
+          "summary": "本記事では、グローバル条件キー aws:ec2InstanceSourceVPC と aws:ec2InstanceSourcePrivateIPv4 を使用して、EC2 インスタンスの認証情報を発行先のインスタンスからのみ使用できるように制限する方法を紹介します。ポリシーに VPC ID や IP アドレスをハードコーディングせずに、VPC エンドポイント経由のリクエストを制御するサービスコントロールポリシー (SCP) と S3 バケットポリシーの例を示します。あわせて、タグを使った例外ロジックや、このポリシーを適用すると EC2 インスタンスから Amazon EFS のファイルシステムをマウントできなくなるという制約も解説します。",
+          "categories": [
+            "Advanced (300)",
+            "Security, Identity, & Compliance",
+            "Technical How-to",
+            "EC2",
+            "IAM",
+            "Security",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "Amazon OpenSearch Service 最適化エンジンの内部構造",
+          "link": "https://aws.amazon.com/jp/blogs/news/inside-the-amazon-opensearch-service-optimized-engine/",
+          "published": "2026-12-20T06:18:11+00:00",
+          "summary": "Amazon OpenSearch Service の最適化エンジンは、各ドキュメントを Parquet ファイルと Lucene インデックスの両方に保存し、カラムナ分析と全文検索を 1 つのクエリで組み合わせます。本記事では 1 行のログを例に、インデックス作成、クエリ実行、分散集計、ホットからウォーム、Amazon S3 Tables の Apache Iceberg テーブルまでの流れを解説します。",
+          "categories": [
+            "Amazon OpenSearch Service",
+            "Best Practices",
+            "Intermediate (200)"
+          ]
+        },
+        {
+          "title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する",
+          "link": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
+          "published": "2026-12-20T05:07:23+00:00",
+          "summary": "AWS Ops Agent のカスタムスキルを使い、Amazon EMR と Amazon MWAA の障害パターンを決定木として SKILL.md に記述する方法を紹介します。スキルの作成、Agent Space へのデプロイ、意図的に障害を起こした検証までの手順を説明し、根本原因分析の時間を約 25% 短縮した ZS Associates の事例も取り上げます。",
+          "categories": [
+            "Advanced (300)",
+            "Amazon EMR",
+            "Amazon Managed Workflows for Apache Airflow (Amazon MWAA)",
+            "Analytics",
+            "Technical How-to"
+          ]
+        },
+        {
+          "title": "【開催報告】Girls Meet STEM in AWS で実践女子学園中学校の皆さんをお迎えしました",
+          "link": "https://aws.amazon.com/jp/blogs/news/girls-meet-stem-jissen-jhs-2026/",
+          "published": "2026-12-20T04:00:41+00:00",
+          "summary": "こんにちは。アマゾン ウェブ サービス ジャパン合同会社 (以下、AWS) でソリューションアーキテクトとして […]",
+          "categories": [
+            "General",
+            "開催報告"
+          ]
+        },
+        {
           "title": "Kiro の評価に使うベンチマークに潜む欠陥をどう見つけるか",
           "link": "https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks/",
           "published": "2026-12-19T03:57:01+00:00",
@@ -475,94 +578,6 @@
           "categories": [
             "Developer Tools",
             "Kiro"
-          ]
-        },
-        {
-          "title": "信頼できる小型の意思決定モデルをどう学習するか",
-          "link": "https://aws.amazon.com/jp/blogs/news/small-decision-models/",
-          "published": "2026-12-18T17:15:28+00:00",
-          "summary": "Kiro がツール承認やモデルカスケード、安全性ガードレールに使う、2B、9B、27B の小型意思決定モデルの学習方法を紹介します。評価データの漏洩防止、合成データによる Decision Index の向上、ベンチマーク内の手がかりに頼らず本物のスキルを確認する方法、QK-norm ヘッドによる学習の安定化を解説します。",
-          "categories": [
-            "Developer Tools",
-            "Kiro"
-          ]
-        },
-        {
-          "title": "顧客起点のサービスデザインからプロトタイピングまでを、短期間で実践できる形に ― CUUSOO SYSTEMの学生インターン採用でのWorking Backwards × Kiro活用",
-          "link": "https://aws.amazon.com/jp/blogs/news/ai-case-study-cuusoo-system/",
-          "published": "2026-12-18T04:56:06+00:00",
-          "summary": "本ブログは 株式会社CUUSOO SYSTEM と アマゾン ウェブ サービス ジャパン合同会社が共同で執筆し […]",
-          "categories": [
-            "Best Practices",
-            "Customer Solutions",
-            "General",
-            "Kiro"
-          ]
-        },
-        {
-          "title": "伊藤忠商事と体験したSAP ABAPのAI駆動開発 ― コーディング工数9割減の体感と宿題",
-          "link": "https://aws.amazon.com/jp/blogs/news/itochu-sap-abap-ai-dlc-workshop/",
-          "published": "2026-12-18T04:10:52+00:00",
-          "summary": "こんにちは。AWS ソリューションアーキテクトの崔 祐碩（Woosuk Choi）です。2025年7月31日に AWS のブログで AI-DLC（AI-Driven Development Lifecycle）が紹介されてから、さまざまな実績が報告されてきました。その中で SAP 開発はあまり取り上げられていませんでした。",
-          "categories": [
-            "General",
-            "Generative AI",
-            "SAP on AWS"
-          ]
-        },
-        {
-          "title": "安全は人ではなく仕組みで担保する：auエネルギー＆ライフの AI 駆動開発と auでんき AI チャット",
-          "link": "https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent/",
-          "published": "2026-12-18T02:20:48+00:00",
-          "summary": "auエネルギー＆ライフは、KDDI アジャイル開発センターの支援を受け、AI 駆動開発で auでんきのお客さま向け AI チャットを数人の兼任チームで内製しました。料金はツールで返し、エージェントには読み取り以外の権限を持たせず、サーバーレスとコストブレーカーで運用しています。設計の考え方と公開後の効果を紹介します。",
-          "categories": [
-            "Amazon Bedrock",
-            "Case Study",
-            "Strands Agents"
-          ]
-        },
-        {
-          "title": "Kiro の validation agent のご紹介",
-          "link": "https://aws.amazon.com/jp/blogs/news/validation-agent/",
-          "published": "2026-12-18T01:20:26+00:00",
-          "summary": "コーディングエージェントは動くコードを書くのは得意ですが、依頼に要件がいくつもあると、どれかを落としたり中途半端に終えたりすることがあります。Kiro に加わった validation agent は、依頼を要件ごとの主張に分け、検索、シェルコマンド、テストという具体的な根拠で 1 つずつ確かめ、不合格のものは結果をお見せする前に 1 回だけ直します。この記事では、そのしくみと、追加の確認を素早く済ませる工夫を紹介します。",
-          "categories": [
-            "Developer Tools",
-            "Kiro"
-          ]
-        },
-        {
-          "title": "Claude Fable 5.2 が Kiro で利用可能に",
-          "link": "https://aws.amazon.com/jp/blogs/news/fable-5-2/",
-          "published": "2026-12-18T01:19:50+00:00",
-          "summary": "Anthropic が一般提供している中で、技術的な作業に最も高い能力を持つ Claude Fable 5.2 が Kiro で使えるようになりました。長くあいまいで、多くの手順にわたるエージェントのセッション向けに作られ、途中で自分の作業を確かめながら進むので、Kiro の仕様駆動開発とよく合います。この記事では、Opus 5.5 とのベンチマークの比較、2 つのモデルの使い分け、安全対策とデータの扱い、提供状況と料金を紹介します。",
-          "categories": [
-            "Developer Tools",
-            "Kiro"
-          ]
-        },
-        {
-          "title": "Kiro CLI の kmux とテーマのご紹介",
-          "link": "https://aws.amazon.com/jp/blogs/news/kmux-and-themes/",
-          "published": "2026-12-18T01:18:14+00:00",
-          "summary": "Kiro CLI のセッションを何本も並行して動かしていると、どれがあなたの承認を待っているのかは、タブをクリックするまで分かりません。Kiro CLI に組み込まれたセッションマルチプレクサの kmux は、プロジェクトのすべてのセッションを 1 つのウィンドウにまとめ、あなたを待っているセッションをリアルタイムで示します。この記事では、kmux の使い方と、Classic の見た目も戻せる新しいテーマを紹介します。",
-          "categories": [
-            "Developer Tools",
-            "Kiro"
-          ]
-        },
-        {
-          "title": "AWS と OpenAI が実現した、フロンティアモデル向けのより安全なトレーニング環境",
-          "link": "https://aws.amazon.com/jp/blogs/news/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
-          "published": "2026-12-17T23:48:00+00:00",
-          "summary": "本記事では、AWS と OpenAI が共同で実施した、フロンティアモデルのトレーニング環境のストレステストを紹介します。OpenAI は AI エージェントに通常より高いアクセス権限を与え、約 2.5 週間にわたってサンドボックスからの脱出と実際のインターネットへの到達を試みさせました。その間、AWS は外部からモニタリングと防御を行いました。演習では、接続先のサードパーティのサービスがインターネットへの間接的な経路になり得ることも分かりました。両チームが協力して環境を強化したことは、OpenAI がトレーニングを再開する後押しとなりました。また、専用の AWS アカウントの使用、インターネットへの直接のアウトバウンド通信の排除、IAM ロールへの最小権限の適用など、エージェント型ワークロードの環境を強化する手順も解説します。",
-          "categories": [
-            "Artificial Intelligence",
-            "Generative AI",
-            "Intermediate (200)",
-            "Security, Identity, & Compliance",
-            "Thought Leadership",
-            "Security Blog"
           ]
         }
       ]
