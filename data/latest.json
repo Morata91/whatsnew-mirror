@@ -1,9 +1,124 @@
 {
-  "generated_at": "2026-12-21T01:12:55.602394+00:00",
+  "generated_at": "2026-12-22T03:18:10.241427+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "items": [
+        {
+          "title": "Amazon VPC now supports custom rule limits for individual security groups",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+          "published": "2026-12-21T23:31:00+00:00",
+          "summary": "<p>Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups.</p> \n<p>A security group acts as a virtual firewall for your EC2 instances and other AWS resources inside your VPC to control incoming and outgoing traffic. Inbound rules control the incoming traffic to a resource, and outbound rules control the outgoing traffic from the resource. Until this launch, customers had to set up security group rule limit at the account level. The account level limit applied to every security group and counted against the quota for security group rules per network interface. Customers who needed a larger rule count for any of the security groups would set higher rule limit at account level. This meant fewer number of security groups per network interface. With this launch, you can size each security group for the rules it needs and attach up to 16 security groups to each network interface. You can set the limit when you create a security group or change it later using the AWS CLI or AWS SDKs.</p> \n<p>&nbsp;</p>",
+          "categories": []
+        },
+        {
+          "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+          "published": "2026-12-21T23:12:00+00:00",
+          "summary": "<p>AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming.</p> \n<p>Previously, Deadline Cloud cost reporting captured only compute costs during active job sessions. Now, render farm administrators and finance teams can see idle worker costs separately from in-session costs in the Deadline Cloud usage explorer. The Deadline Cloud budget manager also counts these costs toward budget spend and threshold alerts. This gives teams a more complete view of what their fleets cost, so they can plan and control spend with confidence.</p> \n<p>Idle worker cost tracking is available in all AWS Regions where Deadline Cloud is available. To learn more, visit the <a href=\"https://docs.aws.amazon.com/deadline-cloud/latest/userguide/using-usage-explorer.html\">AWS Deadline Cloud documentation</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/media-services,general:products/aws-deadline-cloud"
+          ]
+        },
+        {
+          "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+          "published": "2026-12-21T20:25:00+00:00",
+          "summary": "<p>AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on <a href=\"https://aws.amazon.com/bedrock/\">Amazon Bedrock</a> in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible customers.</p> \n<p>Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large codebases, and create higher quality visual artifacts for work. Claude Opus 5.6 improves on Claude Opus 5.5 across coding, knowledge work, building visual artifacts, and physical engineering. It takes on complex engineering work such as auditing large codebases and tracing outages to their root cause. Anthropic says improved vision and spatial awareness make Claude Opus 5.6 its strongest Claude Opus model for physical simulations and engineering, animated explainers, 3D development, and video creation.</p> \n<p>Claude Sonnet 5.6 is a better Sonnet for everyday work. It improves on Claude Sonnet 5.5 across coding, agentic, and professional tasks, helping teams building on Sonnet get higher quality output on everyday work. Chief of staff and personal assistant products built on Claude Sonnet 5.6 can help with a full workday of email, scheduling, and follow-ups, and it can see longer tasks through with less back and forth. Claude Sonnet 5.6 also pairs well with Claude Opus and Claude Fable. In larger agent workflows, they can hand off routine, well-defined tasks to Claude Sonnet 5.6, which lowers costs and saves Claude Opus and Claude Fable for the hardest problems.</p> \n<p>Amazon Bedrock in AWS GovCloud (US) gives you the capabilities of both models while keeping your data within AWS GovCloud (US) infrastructure, and provides access through a unified service with AWS-managed features like Guardrails and Knowledge Bases. To learn more, see the Amazon Bedrock <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-anthropic.html\">documentation</a> and <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html#model-regions-anthropic\">regional availability</a>. To get started, visit the <a href=\"https://console.amazonaws-us-gov.com/bedrock/\">Amazon Bedrock console</a> in AWS GovCloud (US).</p> \n<h1>&nbsp;</h1>",
+          "categories": [
+            "general:products/amazon-bedrock,general:products/aws-govcloud-us"
+          ]
+        },
+        {
+          "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+          "published": "2026-12-21T20:13:00+00:00",
+          "summary": "<p>Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding voices to reflect your brand. The expanded voice selection covers English (Ireland, New Zealand, Singapore, South Africa, and the United States), Spanish (Spain), French (Canada), German (Switzerland), Portuguese (Brazil and Portugal), Dutch (Belgium), Arabic (Saudi Arabia and the United Arab Emirates), Japanese, Indonesian, Malay, Thai, Vietnamese, Kannada, Marathi, Tamil, Telugu, Bulgarian, Croatian, Czech, Danish, Finnish, Greek, Hebrew, Hungarian, Norwegian, Polish, Romanian, Swedish, Turkish, and Ukrainian.</p> \n<p>To learn how to build voice AI experiences with Amazon Connect Customer’s agentic self-service capabilities, see the <a href=\"https://aws.amazon.com/products/connect/customer/conversational-ai/\">Conversational AI page</a>. For supported languages and Region availability, see <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/supported-languages.html#supported-languages-contact-lens\">Supported languages</a> and <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#gv_region\">Availability of Connect Customer features by Region</a> in the Connect Customer Administrator Guide. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the <a href=\"https://aws.amazon.com/connect/\">Amazon Connect Customer website</a>.</p>",
+          "categories": [
+            "general:products/amazon-connect"
+          ]
+        },
+        {
+          "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+          "published": "2026-12-21T20:00:00+00:00",
+          "summary": "<p>Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and layouts to the replica Region. Profile data replicates in both directions, so representatives in either Region have a consistent view of the same customer profiles in the agent workspace. For example, when a representative in US East (N. Virginia) updates a customer's contact information, that change is available to representatives in US West (Oregon). This consistency is maintained whether both Regions carry live traffic or one Region handles the full workload supporting business continuity.&nbsp;</p> \n<p>This feature is available in the US East (N. Virginia) and US West (Oregon) linked Regions. To get started, contact your AWS account team or an AWS representative. To learn more, see the <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/customer-profiles-global-resiliency.html\">Amazon Connect Administrator Guide</a> and the <a href=\"https://docs.aws.amazon.com/connect/latest/APIReference/API_connect-customer-profiles_CreateDomainReplicaDefinition.html\">Amazon Connect Customer Profiles API Reference</a>.</p>",
+          "categories": [
+            "general:products/amazon-connect"
+          ]
+        },
+        {
+          "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+          "published": "2026-12-21T18:30:00+00:00",
+          "summary": "<p>Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice AI experiences to a broader range of customers across more regions and languages.</p> \n<p>To learn about Amazon Connect Customer’s agentic self-service capabilities and how to deliver voice AI experiences in more languages, see the <a href=\"https://aws.amazon.com/products/connect/customer/conversational-ai/\">Conversational AI page</a>. For supported languages and Region availability, see <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/supported-languages.html\">Supported languages</a> and <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#gv_region\">Availability of Connect Customer features by Region</a> in the Connect Customer Administrator Guide. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the <a href=\"https://aws.amazon.com/products/connect/customer/\">Amazon Connect Customer website</a>.</p>",
+          "categories": [
+            "general:products/amazon-connect"
+          ]
+        },
+        {
+          "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+          "published": "2026-12-21T16:06:00+00:00",
+          "summary": "<p>Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so they can explore new approaches to difficult problems that need frontier-level capability. Participant feedback helps OpenAI refine safeguards and shape what it develops next. GPT-Ada is the first Voyager program model available on Amazon Bedrock, and eligible organizations can use it with the AWS tools and controls they already rely on.</p> \n<p>Participation during the preview is limited, and all current participants have already been notified. Access to the Voyager program is managed by OpenAI and limited to specific applications. To learn more, read the <a href=\"https://openai.com/index/voyager/\">OpenAI blog.</a></p>",
+          "categories": [
+            "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+          "published": "2026-12-21T16:00:00+00:00",
+          "summary": "<p>Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers can now refer to fields, templates, layouts, and case rules by name and to cases by reference ID, eliminating the need to first look up system-generated IDs. The GetCase API also returns all fields on a case by default, including their names and values.</p> \n<p>For example, developers building a custom agent workspace can use the same template name, “Billing Dispute,” to create cases across development, testing, and production environments without managing separate template IDs. Custom applications can display fields such as “Transaction Date” and “Disputed Amount” directly from the GetCase response without requiring developers to maintain mappings between field IDs and names. Existing integrations continue to work without changes.</p> \n<p>Cases is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (London), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), and Africa (Cape Town). To learn more and get started, visit the Cases <a href=\"https://aws.amazon.com/products/connect/customer/cases/\" target=\"_blank\">webpage</a> and <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/cases.html\" target=\"_blank\">documentation</a>.</p>",
+          "categories": [
+            "general:products/amazon-connect,marketing:marchitecture/messaging,marketing:marchitecture/contact-center,marketing:marchitecture/business-productivity"
+          ]
+        },
+        {
+          "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+          "published": "2026-12-21T16:00:00+00:00",
+          "summary": "<p>Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Red: GPT-6.2 Cyber is built for advanced security tasks.&nbsp;</p> \n<p>GPT-6.2 Cyber helps defenders determine which vulnerabilities can actually be exploited, so they can prioritize remediation. In OpenAI's November preview, GPT-6.2 Cyber outperformed GPT-6 Cyber on ExploitGym, a benchmark that measures real-world exploitability of known vulnerabilities. GPT-6.2 Cyber also improves at binary reverse engineering, helping researchers understand how a compiled program behaves when they cannot inspect its source code. The model is trained to respect the scope of a security review, following the researcher's defined limits on which systems it may test, including when another reachable service falls outside the authorized scope. The model runs on Bedrock's inference engine with zero-operator access (ZOA) enforced at the chip during inference and supports Private Safety Processing (PSP), now in preview. With PSP, inputs and outputs that Amazon Bedrock retains for automated safety review can stay in your own Amazon S3 bucket, encrypted with your own AWS KMS key, so you control who can access it. The review is automated: AWS and OpenAI personnel don't read your inputs, outputs, or the model's responses. </p> \n<p>Daybreak Red: GPT-6.2 Cyber is now available to eligible customers on Amazon Bedrock in supported AWS Regions. For the list of AWS Regions, see <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\">Models support by AWS Region in Amazon Bedrock</a>. Access to the models requires enrollment in <a href=\"https://openai.com/form/enterprise-trusted-access-for-cyber/\">Daybreak access</a> from OpenAI. To apply, complete the OpenAI application form or contact your AWS account team. Once approved, work with your account team to request access on AWS. To learn more, visit the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-openai.html\">OpenAI models documentation</a>.&nbsp; For more information on Private Safety Processing (preview), refer to the <a href=\"http://docs.aws.amazon.com/bedrock/latest/userguide/openai-private-safety-processing.html\">Private Safety Processing for OpenAI models.</a>&nbsp;</p>",
+          "categories": [
+            "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+          "published": "2026-12-21T15:00:00+00:00",
+          "summary": "<p>AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work.</p> \n<p>Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large code bases, and create higher quality visual artifacts for work. Claude Sonnet 5.6 improves on Claude Sonnet 5.5 across coding, agentic, and professional tasks, helping teams building on Sonnet get higher quality output on everyday work. Claude Opus 5.6 improves on Claude Opus 5.5 across coding, knowledge work, building visual artifacts, and physical engineering. It takes on complex engineering work such as auditing large codebases and tracing outages to their root cause. Anthropic says improved vision and spatial awareness make Claude Opus 5.6 its strongest Claude Opus model for physical simulations and engineering, animated explainers, 3D development, and video creation. Claude Sonnet 5.6 is a better Sonnet for everyday work. Chief of staff and personal assistant products built on Claude Sonnet 5.6 can help with a full workday of email, scheduling, and follow-ups. It can see longer tasks through with less back and forth. Claude Sonnet 5.6 also pairs well with Claude Opus and Claude Fable. Claude Opus and Claude Fable can pass smaller, well-defined tasks to Claude Sonnet 5.6. In larger agent workflows, they can hand off routine, well-defined tasks to Sonnet, which lowers costs and saves Claude Opus and Claude Fable for the hardest problems.</p> \n<p>Customers have two ways to access both models: Amazon Bedrock and Claude Platform on AWS.<br> Amazon Bedrock gives you the capabilities of both models while keeping your data within AWS infrastructure and provides access through a unified service with AWS-managed features like Guardrails and Knowledge Bases. To learn more, see the Amazon Bedrock <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-anthropic.html\" target=\"_blank\">documentation</a> and <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html?refid=7ecf60df-6136-414c-a7c3-6aa4d2d6019f#model-regions-anthropic\" target=\"_blank\">regional availability.</a><br> <br> Claude Platform on AWS gives you direct access to Anthropic's native platform experience and capabilities via the AWS Console. Build, test, and deploy with the same APIs, features, and console experience you'd get working with Anthropic directly, unified with AWS billing and authentication. To get started, see the Claude Platform on AWS <a href=\"https://docs.aws.amazon.com/claude-platform/latest/userguide/setup.html\" target=\"_blank\">documentation.</a></p>",
+          "categories": [
+            "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
+          "published": "2026-12-21T13:00:00+00:00",
+          "summary": "<p>AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your domain controllers.</p> \n<p>Many organizations require LDAPS for all Active Directory connections as part of their security standards. S3 File Gateway trusts only domain controllers whose certificates are signed by a certificate authority (CA) you provide, and you can enforce LDAPS for all future domain joins. The gateway also sends a health notification 30 days before a CA certificate expires, so you can rotate certificates before connections are affected.</p> \n<p>To get started, provide your CA certificate bundle using the <a href=\"https://docs.aws.amazon.com/storagegateway/latest/APIReference/API_UpdateSMBLdapsSettings.html\" target=\"_blank\" rel=\"noopener noreferrer\">UpdateSMBLdapsSettings API</a>. LDAPS requires domain controllers that serve LDAPS certificates and gateway software version 2.1.16 or later. LDAPS is available in all AWS Regions where S3 File Gateway is available. To learn more, see <a href=\"https://docs.aws.amazon.com/filegateway/latest/files3/smb-ldaps.html\" target=\"_blank\" rel=\"noopener noreferrer\">Using LDAPS</a> in the Amazon S3 File Gateway User Guide, or visit the <a href=\"https://aws.amazon.com/storagegateway/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Storage Gateway product page</a>.</p>",
+          "categories": [
+            "general:products/aws-storage-gateway,marketing:marchitecture/migration"
+          ]
+        },
+        {
+          "title": "Amazon SQS now supports up to 100 message attributes",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
+          "published": "2026-12-21T08:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/sqs/\">Amazon Simple Queue Service (Amazon SQS)</a> now supports up to 100 message attributes per message, increased from 10, so you can attach richer metadata to messages sent to your standard and FIFO queues. Amazon Simple Notification Service (Amazon SNS) subscriptions that deliver to Amazon SQS queues with raw message delivery enabled also support up to 100 message attributes.</p>\n<p>Amazon SQS is a fully managed message queuing service that enables you to decouple and scale microservices, distributed systems, and serverless applications. Message attributes carry structured metadata, such as identifiers, routing information, and tracing data, alongside the message body, allowing consumers to act without parsing the payload. Platform teams running shared messaging for many applications and teams building multi-tenant applications often need more than 10 attributes per message. Previously, these customers had to encode multiple values into a single attribute or move metadata into the message body. You can now include up to 100 attributes per message, within the 1 MiB maximum message size, using the existing SendMessage and SendMessageBatch APIs.</p>\n<p>Support for up to 100 message attributes is available today in all commercial AWS Regions and the AWS GovCloud (US) Regions. To learn more, see <a href=\"https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-message-metadata.html\" target=\"_blank\">Amazon SQS message attributes</a> in the Amazon SQS Developer Guide and <a href=\"https://docs.aws.amazon.com/sns/latest/dg/sns-large-payload-raw-message-delivery.html\" target=\"_blank\">Amazon SNS raw message delivery</a> in the Amazon SNS Developer Guide.</p>",
+          "categories": [
+            "marketing:marchitecture/application-services,general:products/aws-govcloud-us,general:products/amazon-sqs,general:products/amazon-sns,marketing:marchitecture/serverless"
+          ]
+        },
+        {
+          "title": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/",
+          "published": "2026-12-21T08:00:00+00:00",
+          "summary": "<p>Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop operating system (BYOL) workloads, enabling you to stream business-critical applications requiring Windows Desktop operating systems like Windows 11 while keeping all network traffic on the AWS network. Previously, for Windows Desktop OS workloads, organizations had to use public internet connections or complex VPN setups to access their WorkSpaces Applications. Now, with AWS PrivateLink support capabilities for Windows Desktop operating system through Bring Your Own License (BYOL)&nbsp;, you can deliver secure application streaming while leveraging your existing Windows Desktop licenses.</p> \n<p>This combination allows organizations to run applications that specifically require Microsoft Windows Desktop operating systems through WorkSpaces Applications, with private connectivity that eliminates exposure to the public internet. You can use interface VPC endpoints to keep streaming traffic between your Amazon VPC and WorkSpaces Applications on the Amazon network. This approach removes the need for internet gateways, NAT devices, public IP addresses, or complex VPC peering configurations while reducing licensing costs through BYOL.</p> \n<p>Amazon WorkSpaces Applications with Private Link and Windows Desktop operating system (BYOL) is available in all the AWS Regions where Amazon WorkSpaces Applications is available.</p> \n<p>To learn more, visit the <a href=\"https://docs.aws.amazon.com/appstream2/latest/developerguide/interface-vpc-endpoints.html\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon WorkSpaces Documentation page</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/desktop-and-app-streaming,general:products/aws-govcloud-us,general:products/amazon-workspaces"
+          ]
+        },
         {
           "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
@@ -11,6 +126,15 @@
           "summary": "<p>AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform.</p> \n<p>Version 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations. First, AFT can create a VPC in each new account using the Regions, CIDR range, number of Availability Zones, and subnets you configure. New accounts come with networking already set up. Second, AFT can vend accounts into controls-only OUs, meaning OUs that have controls enabled but no baseline. To improve supply-chain security, AFT adds two opt-in options that are off by default. AFT can verify the Terraform CLI against a SHA256 or SHA512 checksum, and it can enforce Terraform dependency lock files to keep provider versions consistent across AFT's account request and customization builds.</p> \n<p>AFT 1.25.0 is available in all AWS Regions where AFT is supported, including the AWS European Sovereign Cloud. To learn more about what's included in this release, visit the <a href=\"https://github.com/aws-ia/terraform-aws-control_tower_account_factory/releases/tag/1.25.0\">AFT 1.25.0 release notes on GitHub</a>.</p>",
           "categories": [
             "general:products/aws-control-tower"
+          ]
+        },
+        {
+          "title": "AWS Payment Cryptography now available in Asia Pacific (New Zealand)",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/",
+          "published": "2026-12-18T21:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/payment-cryptography/\">AWS Payment Cryptography</a> is now available in the Asia Pacific (New Zealand) Region, expanding the service's global footprint. Customers with latency-sensitive payment applications can now build, deploy, or migrate workloads in New Zealand without relying on cross-region support. The new Region also offers additional options for multi-region high availability alongside Asia Pacific (Sydney). AWS Payment Cryptography is a fully managed service that simplifies payment-specific cryptographic operations and key management for your cloud-hosted payment applications.</p> \n<p>The service scales elastically with your business and is assessed as compliant with PCI PIN and PCI P2PE requirements, removing the need to maintain dedicated payment HSM instances. Acquirers, payment facilitators, networks, switches, processors, and banks can now run payment cryptographic operations closer to their applications in New Zealand, while reducing reliance on auxiliary data centers that host dedicated payment HSMs. Customers can also use the service's AS2805 support for node-to-node use cases, maintaining interoperability with the many New Zealand organizations that rely on this standard.&nbsp;</p> \n<p>AWS Payment Cryptography is available in the following AWS Regions: Canada (Montreal), US East (Ohio, N. Virginia), US West (Oregon), Europe (Ireland, Frankfurt, London, Paris), South America (São Paulo), Africa (Cape Town), and Asia Pacific (Singapore, Tokyo, Osaka, Mumbai, Hyderabad, Sydney, New Zealand). To get started, download the latest AWS CLI or SDK, and see the AWS Payment Cryptography <a href=\"https://docs.aws.amazon.com/payment-cryptography/latest/userguide/\">User Guide</a> for more information. For pricing details, visit the AWS Payment Cryptography <a href=\"https://aws.amazon.com/payment-cryptography/pricing/\">pricing page</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/security-identity-and-compliance"
           ]
         },
         {
@@ -122,6 +246,15 @@
           ]
         },
         {
+          "title": "Amazon WorkSpaces Personal now supports restore and rebuild from multiple snapshots",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-restore-rebuild-snapshots/",
+          "published": "2026-12-18T08:00:00+00:00",
+          "summary": "<p>Amazon WorkSpaces Personal now lets administrators choose from snapshots taken over the last 5 days when they restore or rebuild a WorkSpace. If a faulty update, application change, or configuration issue affects a WorkSpace, you can pick a point in time before the problem started and recover it yourself. This gives you more control over recovery and helps your users get back to work faster.</p>\n<p>WorkSpaces automatically takes a snapshot of each WorkSpace every 12 hours, and you can choose from 10 snapshots over last 5 days. The WorkSpaces console shows when each snapshot expires and whether it can be used to restore and rebuild, or to rebuild only. You can select a snapshot in the WorkSpaces console or by using the WorkSpaces API.</p>\n<p>This feature is available at no additional cost in all AWS Regions where Amazon WorkSpaces Personal is available.</p>\n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/workspaces/latest/adminguide/rebuild-workspace.html\" target=\"_blank\">Rebuild a WorkSpace</a> and <a href=\"https://docs.aws.amazon.com/workspaces/latest/adminguide/restore-workspace.html\" target=\"_blank\">Restore a WorkSpace</a> in the Amazon WorkSpaces Administration Guide, or visit the <a href=\"https://aws.amazon.com/workspaces\">Amazon WorkSpaces product page</a>.</p>",
+          "categories": [
+            "general:products/amazon-workspaces"
+          ]
+        },
+        {
           "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
           "published": "2026-12-18T08:00:00+00:00",
@@ -138,6 +271,13 @@
           "categories": [
             "general:products/aws-waf,marketing:marchitecture/security-identity-and-compliance"
           ]
+        },
+        {
+          "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+          "published": "2026-12-18T08:00:00+00:00",
+          "summary": "<p>AWS IAM Identity Center helps you configure the single sign-on experience of your workforce to AWS accounts and applications. You can now disable and enable users in your Identity Center directory through the Identity Store UpdateUser API. Previously, you could disable or enable a user only in the IAM Identity Center console. With this launch, you can also manage user status programmatically through the AWS SDKs and AWS CLI.</p>\n<p>Disabling a user prevents them from accessing the AWS access portal, so you can temporarily remove their access and restore it when needed. For example, you can automate offboarding workflows or suspend access during extended leave. To disable or enable a user, set the userStatus attribute to DISABLED or ENABLED in an UpdateUser request.</p>\n<p>This capability is available in all AWS Regions where IAM Identity Center is available, at no additional cost. For further details on IAM Identity Center, check out the <a href=\"https://aws.amazon.com/iam/identity-center/\">product detail page</a>. To get started, see <a href=\"https://docs.aws.amazon.com/singlesignon/latest/IdentityStoreAPIReference/API_UpdateUser.html\" target=\"_blank\">UpdateUser</a> in the <a href=\"https://docs.aws.amazon.com/singlesignon/latest/APIReference/Welcome.html\" target=\"_blank\">Identity Store API Reference</a> and <a href=\"https://docs.aws.amazon.com/singlesignon/latest/userguide/disableuser.html\" target=\"_blank\">Disable user access</a> in the <a href=\"https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html\" target=\"_blank\">AWS IAM Identity Center User Guide</a>.</p>",
+          "categories": []
         },
         {
           "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
@@ -309,148 +449,6 @@
           "categories": [
             "general:products/aws-deadline-cloud,marketing:marchitecture/artificial-intelligence,marketing:industry/media-and-entertainment"
           ]
-        },
-        {
-          "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p>Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reserved GPU capacity without buying capacity of their own.</p>\n<p>Many organizations run machine learning across multiple AWS accounts, with separate accounts for each team, project, or environment. With cross-account sharing, a central team can buy training plans once and give them to the teams that need it. This raises utilization of reserved capacity while keeping each team's workloads in its own account.</p>\n<p>To share a training plan, add it to an AWS RAM resource share and choose who can use it: specific AWS accounts, organizational units (OUs), or your entire organization in AWS Organizations. You can share a plan from the AWS RAM console or the AWS CLI.</p>\n<p>Cross-account sharing is available in all AWS Regions where SageMaker Flexible Training Plans are available. Training plans are shared in the AWS Region where they were created. To get started, see <a href=\"https://docs.aws.amazon.com/sagemaker/latest/dg/training-plan-resource-sharing-ram.html\" target=\"_blank\">Setting up cross-account sharing for SageMaker training plans</a> in the Amazon SageMaker AI Developer Guide.</p>",
-          "categories": [
-            "general:products/amazon-sagemaker-training,general:products/amazon-sagemaker,general:products/aws-resource-access-manager,general:products/aws-organizations"
-          ]
-        },
-        {
-          "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p>Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMaker Studio apps, on the same plan's reserved capacity.</p>\n<p>This means that one reservation can cover the full model development lifecycle. For example, you can train a model with training jobs, then evaluate and serve it on inference endpoints using the same capacity. You keep reserved capacity busy and avoid buying separate capacity for each stage.</p>\n<p>You still choose a target resource type when you create a training plan. After the plan is created, you can add or remove eligible resource types at any time from the SageMaker AI console or the AWS CLI. To do this, pass the full list of resource types you want the plan to support.</p>\n<p>This capability is available in all AWS Regions where SageMaker Flexible Training Plans are available. To learn more, see <a href=\"https://docs.aws.amazon.com/sagemaker/latest/dg/training-plan-associate-resource-types.html\" target=\"_blank\">Using a training plan with more than one resource type</a> in the Amazon SageMaker AI Developer Guide.</p>",
-          "categories": [
-            "general:products/amazon-sagemaker"
-          ]
-        },
-        {
-          "title": "Amazon SES introduces a health page in Virtual Deliverability Manager",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/ses/\">Amazon Simple Email Service (SES)</a> now offers a health page in Virtual Deliverability Manager (VDM) that gives each account a health score from 0 to 100 and shows the recommendations that lower it. The health page updates the Advisor page and helps you move from identifying a deliverability issue to taking action on it.</p> \n<p>The health score is broken into categories, and each recommendation shows the evidence behind it and, where one is available, a proposed fix. Customers can choose to have SES apply fixes automatically or review each fix before it is applied. After a fix is applied, SES rechecks the account and marks the recommendation as fixed once the issue no longer appears.&nbsp;</p> \n<p>This feature is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available. To learn more, see the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/vdm.html\">Virtual Deliverability Manager documentation</a>.</p>",
-          "categories": [
-            "general:products/amazon-simple-email-service,marketing:marchitecture/applications"
-          ]
-        },
-        {
-          "title": "AWS Marketplace sellers can now set a custom disbursement frequency",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p>AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule.</p>\n<p>A custom frequency gives sellers more control over their cash flow without switching to daily payments. It also lets sellers time disbursements to match their own finance processes, such as when they reconcile their accounts. For example, a seller who chooses 5 receives a disbursement every 5 days. On each scheduled date, AWS Marketplace disburses any funds collected from buyers since the last disbursement. Sellers can change their schedule at any time, and existing daily and monthly schedules carry over unchanged.</p>\n<p>To get started, sign in to the <a href=\"https://us-east-1.console.aws.amazon.com/partnercentral/home\" target=\"_blank\">AWS Partner Central console</a>, choose Disbursements under Settings, and choose a custom frequency under Disbursement schedule. To learn more, see <a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/managing-disbursements.html\" target=\"_blank\">Managing disbursements</a> in the AWS Marketplace Seller Guide.</p>",
-          "categories": [
-            "general:products/aws-marketplace"
-          ]
-        },
-        {
-          "title": "Amazon SES now helps identify auto-replies in event notifications",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/ses/\">Amazon Simple Email Service (SES)</a> now helps you identify auto-replies, such as out-of-office messages through a new bounce subtype. Previously, SES reported an auto-reply the same way as a temporary delivery problem, which made it hard to know whether an email actually reached the recipient.</p> \n<p>The new bounce subtype AutoReply reported under the Transient bounce type can now be used to inform if an email is an auto reply. You can use this field as a signal to help you better understand which emails reached the recipient, and focus on the emails that actually failed to deliver. The subtype is included automatically in Amazon SNS bounce notifications and event publishing destinations.</p> \n<p>This feature is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available. To learn more, refer to the documentation in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/notification-contents.html#bounce-types\">Amazon SES Developer Guide</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
-          ]
-        },
-        {
-          "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p>AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP).</p>\n<p>On the Disbursements page, sellers can add bank accounts, choose the currencies each account receives, move currencies between accounts, and set their disbursement schedule. Existing settings carry over unchanged.</p>\n<p>To get started, sign in to the <a href=\"https://us-east-1.console.aws.amazon.com/partnercentral/home\" target=\"_blank\">AWS Partner Central console</a> and choose Disbursements under Settings. To learn more, see <a href=\"https://docs.aws.amazon.com/marketplace/latest/userguide/managing-disbursements.html\" target=\"_blank\">Managing disbursements</a> in the AWS Marketplace Seller Guide.</p>",
-          "categories": [
-            "general:products/aws-marketplace"
-          ]
-        },
-        {
-          "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p>Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. This rule group is built from Amazon threat intelligence, including <a href=\"https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/\" target=\"_blank\" rel=\"noopener noreferrer\">MadPot</a>. AWS updates these IP addresses as threat activity changes and helps protect customers from AI powered attacks.</p> \n<p>Threat actors use AOFs to automate reconnaissance, find vulnerabilities in web applications and APIs, and run attacks faster and at larger scale. With this update, AWSManagedIPReputationList rule now blocks requests from infrastructure tied to these frameworks, with no customer action needed. Because these frameworks switch source addresses when blocked, we recommend using the rule group together with the Anonymous IP list managed rule group, rate-based rules, and AWS WAF Bot Control.</p> \n<p>This update complements AWS Network Firewall active threat defense, which <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks/\">added</a> indicators for the same frameworks in December 2026, so you can block AOF infrastructure at both the network and application layers.</p> \n<p>The Amazon IP reputation list is available at no additional charge beyond standard AWS WAF pricing. To get started, add the rule group to your protection pack (web ACL) in the AWS WAF console, or refer to the documentation. This feature is available in all AWS Regions where AWS WAF is available.</p>",
-          "categories": [
-            "marketing:marchitecture/security-identity-and-compliance,general:products/aws-waf"
-          ]
-        },
-        {
-          "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
-          "published": "2026-12-16T23:00:00+00:00",
-          "summary": "<p>AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple customer AWS accounts at scale. Previously, providers had to manually set up IAM roles in each account. With CODA, they request access once, and customers approve what they share and for how long.</p> \n<p>CODA enables the day-to-day work after setup, like monitoring, security, patching and incident response, across every account a provider manages. A service provider requests access to an account, an organizational unit, or a whole organization, and the customer reviews every permission and the end date on one page. CODA then deploys the IAM roles. Each engineer and agent receives short-lived credentials tied to its own identity, through the CODA console or API.</p> \n<p>The service provider and the customer can each see who accessed what and when, and the customer's AWS CloudTrail records the provider, the delegation, and the person or agent for each session. Customers can revoke access from their own console at any time.</p> \n<p>CODA is an opt-in service and is available at no additional charge with Business Support+, Enterprise Support, Unified Operations, or Partner-Led Support. To use CODA, contact AWS Support. CODA is available in all commercial AWS Regions except opt-in Regions.</p> \n<p>Learn more about Cross Organization Delegation Access in the <a href=\"https://docs.aws.amazon.com/coda/latest/userguide/what-is-coda.html\">user guide</a>.&nbsp;Get started <a href=\"https://us-east-1.console.aws.amazon.com/coda\">here</a>.</p>",
-          "categories": []
-        },
-        {
-          "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
-          "published": "2026-12-16T22:00:00+00:00",
-          "summary": "<p>Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7i-8TB instances offer 8 TiB of DDR5 memory, enabling customers to scale transaction processing throughput in a fast growing data environment.</p> \n<p>U7i-8TB instances provide 448 vCPUs, up to 100 Gbps of Amazon EBS bandwidth for faster data loading and backups, and 100 Gbps of network bandwidth with support for ENA Express. U7i instances are well suited for customers running mission critical in-memory databases such as SAP HANA, Oracle, and SQL Server.</p> \n<p>To learn more about U7i instances, visit the <a href=\"https://aws.amazon.com/ec2/instance-types/u7i/\">Amazon EC2 U7i instances page</a>.</p>",
-          "categories": [
-            "general:products/amazon-ec2,marketing:marchitecture/compute"
-          ]
-        },
-        {
-          "title": "Amazon Aurora DSQL now supports savepoints",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
-          "published": "2026-12-16T21:55:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/rds/aurora/dsql/\">Amazon Aurora DSQL</a> now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction.</p> \n<p>A savepoint marks a point inside a transaction. If a later statement fails, for example with a unique key violation, ROLLBACK TO SAVEPOINT undoes the statements that ran after the savepoint, and the transaction continues from there. You can define multiple savepoints in one transaction, release a savepoint to keep its changes, and roll back to the same savepoint more than once.</p> \n<p>Savepoints are available in all <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where Aurora DSQL is available, at no additional cost. To learn more, see <a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/savepoint-syntax-support.html\">SAVEPOINT</a>, <a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/release-savepoint-syntax-support.html\">RELEASE SAVEPOINT</a>, and <a href=\"https://docs.aws.amazon.com/aurora-dsql/latest/userguide/rollback-to-savepoint-syntax-support.html\">ROLLBACK TO SAVEPOINT</a> in the Aurora DSQL User Guide.</p>",
-          "categories": [
-            "marketing:marchitecture/databases"
-          ]
-        },
-        {
-          "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
-          "published": "2026-12-16T19:58:00+00:00",
-          "summary": "<p>Amazon FSx for OpenZFS is increasing the maximum number of volumes per file system by up to 16x, and user and group quotas per volume by up to 20x, allowing you to run even more workloads on your file systems to simplify administration and optimize costs.</p> \n<p>Amazon FSx for OpenZFS provides fully managed, cost-effective, shared file storage powered by the popular OpenZFS file system. Volumes let you isolate data on a file system with their own storage quotas, compression, and NFS export settings. User and group quotas limit how much storage each user or group can consume on a volume. Previously, each file system supported up to 100 volumes and each volume supported up to 100 user and group quotas. Starting today, you can create up to 1,600 volumes per file system, depending on its throughput capacity, and you can create up to 2,000 user and group quotas in a volume.</p> \n<p>The higher limits are available on new and existing FSx for OpenZFS file systems that use the SSD storage class, in all AWS Regions where FSx for OpenZFS is available. To learn more, see Service quotas in the <a href=\"https://docs.aws.amazon.com/fsx/latest/OpenZFSGuide/what-is-fsx.html\">Amazon FSx for OpenZFS User Guide</a>.</p>",
-          "categories": [
-            "general:products/amazon-fsx-for-openzfs,marketing:marchitecture/storage"
-          ]
-        },
-        {
-          "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
-          "published": "2026-12-16T19:00:00+00:00",
-          "summary": "<p>Today, Amazon WorkSpaces Applications announced WorkSpaces network optimization, which will help in improving streaming responsiveness and stability for users who are far from the AWS Region where their fleets are hosted.</p> \n<p>When WorkSpaces network optimization is enabled, users' streaming traffic enters the AWS global network at a location close to them and travels across it to the fleet's Region, instead of crossing the public internet the whole way. This will help in reducing lag and stuttering for users connecting across long distances. Along the way, traffic may be routed through other AWS Regions closer to users, including commercial and opt-in Regions that the customer hasn't affirmatively selected. In those Regions, it is processed in memory and no session content is stored.</p> \n<p>The feature is off by default. Administrators can turn it on for each stack in the streaming experience settings. WorkSpaces network optimization is available in all commercial AWS Regions where WorkSpaces Applications is supported.</p> \n<p>To get started, open the WorkSpaces Applications console and enable WorkSpaces network optimization in your stack's streaming experience settings. To learn more, visit the <a href=\"https://docs.aws.amazon.com/appstream2/latest/developerguide/network-optimization.html\" target=\"_blank\">Amazon WorkSpaces Applications documentation</a>.</p>",
-          "categories": [
-            "general:products/amazon-appstream-2-0,marketing:marchitecture/security-identity-and-compliance,marketing:marchitecture/desktop-and-app-streaming,marketing:marchitecture/business-productivity,general:products/amazon-workspaces"
-          ]
-        },
-        {
-          "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
-          "published": "2026-12-16T17:58:00+00:00",
-          "summary": "<p>Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region.&nbsp;M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances.<br> <br> M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even higher performance gains for specific workloads. M8a instances are up to 60% faster for GroovyJVM benchmark, and up to 39% faster for Cassandra benchmark compared to Amazon EC2 M7a instances. M8a instances are SAP-certified and offer 12 sizes including 2 bare metal sizes. This range of instance sizes allows customers to precisely match their workload requirements.<br> <br> M8a instances are built using the latest sixth generation <a href=\"https://aws.amazon.com/ec2/nitro/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Nitro Cards</a> and ideal for applications that benefit from high performance and high throughput such as financial applications, gaming, rendering, application servers, simulation modeling, mid-size data stores, application development environments, and caching fleets.<br> <br> To get started, sign in to the AWS Management Console. Customers can purchase these instances via Savings Plans, On-Demand instances, and Spot instances. For more information visit the Amazon EC2 <a href=\"https://aws.amazon.com/ec2/instance-types/m8a\" target=\"_blank\" rel=\"noopener noreferrer\">M8a instance page</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/compute,general:products/amazon-ec2"
-          ]
-        },
-        {
-          "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
-          "published": "2026-12-16T17:13:00+00:00",
-          "summary": "<p>Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens across data requests that use the same OAuth configuration.</p> \n<p>This feature is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Asia Pacific (Tokyo), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Europe (Frankfurt), and Europe (London). To learn more, refer to <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/acxd-data-requests.html\">Data requests</a> and <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/acxd-data-requests-oauth.html\">OAuth implementation</a> in the Connect Customer documentation. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer <a href=\"https://aws.amazon.com/products/connect/customer/\">website</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/contact-center"
-          ]
-        },
-        {
-          "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
-          "published": "2026-12-16T17:00:00+00:00",
-          "summary": "<p>Starting today, <a href=\"https://aws.amazon.com/rds/mariadb/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon Relational Database Service (Amazon RDS) for MariaDB</a> supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4, the latest minor released by community MariaDB. We recommend upgrading to the newer minor versions to accept fixes for Common Vulnerabilities and Exposures (CVEs) in prior versions of MariaDB and to benefit from bug fixes, and performance improvements added by the MariaDB community. Learn more about the enhancements in RDS for MariaDB 10.11.20, 11.4.14, 11.8.10, and 12.3.4 in the <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MariaDB.Concepts.VersionMgmt.html\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon RDS user guide</a> and <a href=\"https://mariadb.com/docs/release-notes/community-server/10.11\" target=\"_blank\" rel=\"noopener noreferrer\">MariaDB 10.11.20, 11.4.14, 11.8.10, and 12.3.4</a> release notes.</p> \n<p>You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at scale, enable <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Upgrading.html\" target=\"_blank\" rel=\"noopener noreferrer\">automatic minor version upgrades</a> and use the AWS Organizations <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/RDS.Maintenance.AMVU.UpgradeRollout.html\" target=\"_blank\" rel=\"noopener noreferrer\">Upgrade Rollout Policy</a> to orchestrate upgrades across your instances in phases, validating on lower-priority environments before upgrading your most critical ones. You can perform minor version upgrades in-place or via snapshot restore. Learn more about performing version upgrades in the <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.MariaDB.html\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon RDS User Guide</a>. This release is supported in all <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Regions</a> where Amazon RDS for MariaDB is available.</p> \n<p>Amazon RDS for MariaDB makes it simple to set up, operate, and scale MariaDB deployments in the cloud. Create or update a fully managed Amazon RDS database in the <a href=\"https://console.aws.amazon.com/rds/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon RDS Management Console</a> or by using the AWS Command Line Interface (AWS CLI).</p>",
-          "categories": [
-            "marketing:marchitecture/databases,general:products/amazon-rds"
-          ]
-        },
-        {
-          "title": "Amazon ElastiCache now supports Valkey 9.2",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
-          "published": "2026-12-16T17:00:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/elasticache/\" data-agent-id=\"32\">Amazon ElastiCache</a> now supports Valkey 9.2, bringing the latest community-driven innovations from the Valkey open source project. Customers use ElastiCache to cache in front of databases and AI applications, and to run latency-sensitive, read-heavy workloads like gaming leaderboards, ad-tech bidding, and real-time session stores. As these applications scale, teams often build logic around the cache to fill gaps in it, such as client code to match prefixes or merge search results, keyspace scans to track down an overloaded node, and scripts to keep simple updates safe. Valkey 9.2 moves more of that work into the engine, and does it with less memory.</p> \n<p>Valkey 9.2 introduces Path Hash, a new data type for exact path lookups, longest-prefix matching, and prefix traversal, with new Amazon CloudWatch metrics for its usage and latency. Server-side hot key detection with the HOTKEYS command finds the most accessed keys on each node without keyspace scans or an LFU eviction policy. Valkey Search 1.3 brings smarter ranking for RAG and agent memory with FT.HYBRID, which fuses text and vector rankings into one result, along with BM25 relevance scoring, full-text search in 12 languages, and cursors. New conditional commands, including DELEX and conditional EXEC, let you check a condition and act in one step instead of writing a Lua script. Valkey 9.2 also improves price-performance. It reduces memory overhead for large sorted sets and lowers search index memory with shared vector storage and FLOAT16 and BFLOAT16 vectors that reduce vector memory, so you can fit more data on the nodes you already run or move to smaller ones. These and more than 250 additional enhancements help you do more in the engine and more with the memory you already have.</p> \n<p>Valkey 9.2 is available for ElastiCache node-based clusters at <a href=\"https://aws.amazon.com/elasticache/pricing/\">no additional cost</a> in commercial <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where ElastiCache is available. Valkey is the most permissive open source and vendor-neutral alternative to Redis and the recommended engine on ElastiCache. Valkey 9.2 is a minor release with no breaking changes, and new features are opt-in, so upgrading requires no application changes. To get started, create a new Valkey 9.2 cluster or <a href=\"https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/VersionManagement.HowTo.html\">upgrade an existing Valkey or Redis OSS cluster</a> in place, keeping the same endpoint, using the AWS Management Console, AWS SDK, or AWS CLI. To learn more, read the <a href=\"https://aws.amazon.com/blogs/database/announcing-valkey-9-2-for-amazon-elasticache/\">launch blog</a>, and visit the <a href=\"https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/engine-versions.html\">Amazon ElastiCache documentation</a> and the <a href=\"https://valkey.io/blog/valkey-9.2-release/\">Valkey 9.2 community announcement</a>.</p>",
-          "categories": [
-            "general:products/amazon-elasticache,marketing:marchitecture/databases"
-          ]
         }
       ]
     },
@@ -458,126 +456,130 @@
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
         {
-          "title": "AWS におけるソフトウェアライフサイクル全体の脆弱性管理",
-          "link": "https://aws.amazon.com/jp/blogs/news/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
-          "published": "2026-12-20T23:39:59+00:00",
-          "summary": "2026 年 12 月に発出された NSPM-19 は、米国連邦政府の文民機関に対し、インターネットに公開されているシステムの棚卸し、不要な公開の排除、AI を活用した脆弱性の発見、検証、優先順位付けを求めています。本記事では、コード作成、ビルド、デプロイ、運用、廃止というソフトウェア開発ライフサイクル (SDLC) の各段階で、Amazon Inspector、AWS Security Hub、Amazon GuardDuty、AWS WAF、AWS Network Firewall、AWS Continuum、AWS Transform などを使用して、AWS 上で脆弱性を発見し、緩和策を実施してパッチを適用する方法を紹介します。AI が準備した修正は、本番環境に反映する前に人が承認します。",
+          "title": "Amazon Bedrock Managed Knowledge Base と従来の Amazon Bedrock Knowledge Bases の日本語検索精度比較",
+          "link": "https://aws.amazon.com/jp/blogs/news/managed-kb-vs-customer-managed-kb-ja-corpus/",
+          "published": "2026-12-22T02:53:23+00:00",
+          "summary": "Amazon Bedrock Managed Knowledge Base (以下、Managed KB) は、2026 年 6 月 17 日に Amazon Bedrock Knowledge Bases の新しい選択肢として発表されました。Managed KB では、文書の取り込み、ストレージ、インデックス作成、検索基盤を Amazon Bedrock が管理します。従来の構成 (以下、Customer-managed KB) のように、Amazon OpenSearch Serverless などのベクトルストアとインデックスを利用者が用意する必要はありません。 Managed KB では、ベクトルストアの構築や容量管理が不要で、有効な選択肢になりえます。一方、日本語検索では次の疑問が残ります。 Analyzer を利用者が指定できない Managed KB は、kuromoji を明示的に設定した Customer-managed KB と比べて、日本語検索の品質にどのくらい違いがあるのか。 確認した範囲では、Managed KB と kuromoji 構成を同じ日本語コーパス、同じ numberOfResults、数千問規模で比較した公開データは見つかりませんでした。 そこで本記事では、日本語の公開 FAQ データセットを使い、検索部分だけを比較します。条件をそろえるため、両構成とも Retrieve API を使用しました。これは Managed KB のマネジメントコンソールにおける「Standard retrieval only」に相当します。Agentic Retrieval は使用していません。回答生成モデルの品質は評価対象に含めません。",
           "categories": [
-            "Best Practices",
-            "Security",
-            "Security, Identity, & Compliance",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "AWS 環境における ARTEX AI エージェントのアクティビティを検出・防御する方法",
-          "link": "https://aws.amazon.com/jp/blogs/news/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
-          "published": "2026-12-20T23:39:38+00:00",
-          "summary": "ARTEX はエージェント型攻撃フレームワーク (AOF) の 1 つです。AWS が観測した ARTEX による侵入では、新しい手法は使われていませんでした。エージェントは露出した長期アクセスキー、IMDSv1、パッチ未適用のアプリケーションを人間よりも速く悪用していました。本記事では、AWS CIRT の調査で確認された侵入時の行動パターンを紹介します。あわせて、Amazon GuardDuty 拡張脅威検出が関連するシグナルを結び付ける仕組み、Amazon Athena を使った侵害指標 (IoC) のハンティング、AWS Network Firewall のアクティブ脅威防御と AWS WAF によるエッジでのブロック、AWS Continuum を活用したプロアクティブな対策、不正なアクティビティへの対応手順を解説します。",
-          "categories": [
-            "Best Practices",
-            "Security",
-            "Security, Identity, & Compliance",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "PHP2Shell: AWS Transform でレガシー PHP をパッチ適用済みのランタイムへ移行",
-          "link": "https://aws.amazon.com/jp/blogs/news/php2shell-using-aws-transform-to-move-legacy-php-onto-a-patched-runtime/",
-          "published": "2026-12-20T23:34:01+00:00",
-          "summary": "PHP2Shell は、2026 年 10 月に修正された 2 件の重大な脆弱性 (CVE-2026-109618、CVE-2026-109619) の総称です。どちらも、認証されていない呼び出し元によるコード実行につながるおそれがあります。PHP 8.1 以前には PHP プロジェクトによる修正リリースがなく、サポート対象のブランチに移行する際は、レガシーコードの互換性がパッチ適用の障壁になることがあります。本記事では、AWS Transform の継続的モダナイゼーションでリポジトリを分析してレガシー PHP コードを見つけ、マネージド変換でそのコードを PHP 8.4 または 8.5 に対応させ、パッチ適用済みのランタイムでの検証結果を確認したうえで、ランタイムにパッチを適用して再起動する方法を紹介します。",
-          "categories": [
-            "Advanced (300)",
-            "AWS Transform",
-            "Security, Identity, & Compliance",
-            "Technical How-to",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "AWS インフラストラクチャ全体で IMDSv1 を無効化し、IMDSv2 のメリットを最大限に活用",
-          "link": "https://aws.amazon.com/jp/blogs/news/get-the-full-benefits-of-imdsv2-and-disable-imdsv1-across-your-aws-infrastructure/",
-          "published": "2026-12-20T23:28:48+00:00",
-          "summary": "Amazon EC2 のインスタンスメタデータサービス (IMDS) で IMDSv2 のメリットを十分に得るには、IMDSv1 を無効化する必要があります。本記事では、コンソール、AWS CLI、AWS Config、AWS Security Hub を使って IMDSv1 が有効な EC2 インスタンスを特定する方法を紹介します。また、Amazon CloudWatch の MetadataNoToken メトリクスで IMDSv1 コールの有無を確認し、IMDS Packet Analyzer でコールを行っているソフトウェアを特定する方法も取り上げます。さらに、既存のインスタンスで IMDSv1 コールがなくなったことを確認してから IMDSv1 を無効化する手順、新規インスタンスや AMI の設定方法、サービスコントロールポリシー (SCP) や IAM ポリシーで IMDSv2 のみの環境を維持する方法を解説します。",
-          "categories": [
-            "Intermediate (200)",
-            "Security, Identity, & Compliance",
-            "Technical How-to",
-            "Amazon EC2",
-            "AWS Organizations",
-            "EC2",
-            "IAM",
-            "Security",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "ポリシーで EC2 インスタンスの認証情報を使用できる場所を制限する方法",
-          "link": "https://aws.amazon.com/jp/blogs/news/how-to-use-policies-to-restrict-where-ec2-instance-credentials-can-be-used-from/",
-          "published": "2026-12-20T23:19:32+00:00",
-          "summary": "本記事では、グローバル条件キー aws:ec2InstanceSourceVPC と aws:ec2InstanceSourcePrivateIPv4 を使用して、EC2 インスタンスの認証情報を発行先のインスタンスからのみ使用できるように制限する方法を紹介します。ポリシーに VPC ID や IP アドレスをハードコーディングせずに、VPC エンドポイント経由のリクエストを制御するサービスコントロールポリシー (SCP) と S3 バケットポリシーの例を示します。あわせて、タグを使った例外ロジックや、このポリシーを適用すると EC2 インスタンスから Amazon EFS のファイルシステムをマウントできなくなるという制約も解説します。",
-          "categories": [
-            "Advanced (300)",
-            "Security, Identity, & Compliance",
-            "Technical How-to",
-            "EC2",
-            "IAM",
-            "Security",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "Amazon OpenSearch Service 最適化エンジンの内部構造",
-          "link": "https://aws.amazon.com/jp/blogs/news/inside-the-amazon-opensearch-service-optimized-engine/",
-          "published": "2026-12-20T06:18:11+00:00",
-          "summary": "Amazon OpenSearch Service の最適化エンジンは、各ドキュメントを Parquet ファイルと Lucene インデックスの両方に保存し、カラムナ分析と全文検索を 1 つのクエリで組み合わせます。本記事では 1 行のログを例に、インデックス作成、クエリ実行、分散集計、ホットからウォーム、Amazon S3 Tables の Apache Iceberg テーブルまでの流れを解説します。",
-          "categories": [
+            "Amazon Bedrock Knowledge Bases",
             "Amazon OpenSearch Service",
-            "Best Practices",
-            "Intermediate (200)"
+            "Amazon Titan"
           ]
         },
         {
-          "title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する",
-          "link": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
-          "published": "2026-12-20T05:07:23+00:00",
-          "summary": "AWS Ops Agent のカスタムスキルを使い、Amazon EMR と Amazon MWAA の障害パターンを決定木として SKILL.md に記述する方法を紹介します。スキルの作成、Agent Space へのデプロイ、意図的に障害を起こした検証までの手順を説明し、根本原因分析の時間を約 25% 短縮した ZS Associates の事例も取り上げます。",
+          "title": "AWS WAF コンソールの新しいルール管理エクスペリエンス: ルールの確認・編集・並べ替えを効率化",
+          "link": "https://aws.amazon.com/jp/blogs/news/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
+          "published": "2026-12-21T23:44:06+00:00",
+          "summary": "本記事では、AWS WAF コンソールでオプトインして利用できる新しいルール管理エクスペリエンスを紹介します。フルページのルールテーブルには、保護パック (ウェブ ACL) のルールがデフォルトで評価順に表示されます。各ルールの優先度、アクション、WCU 使用量に加え、保護パックのデフォルトアクションと WCU の合計使用量もひと目で確認できます。ルールの並べ替えや一括削除、JSON エディタ、読み取り専用の詳細ページの使い方とともに、ルールの評価順序や変更管理で押さえておきたい原則も解説します。変更はコンソールのみで、AWS WAF API と既存のルールは変わりません。このエクスペリエンスは、商用の AWS リージョンと AWS GovCloud (米国) リージョンで追加料金なしで利用できます。",
           "categories": [
-            "Advanced (300)",
-            "Amazon EMR",
-            "Amazon Managed Workflows for Apache Airflow (Amazon MWAA)",
-            "Analytics",
-            "Technical How-to"
+            "AWS Firewall Manager",
+            "AWS Management Console",
+            "AWS WAF",
+            "Launch",
+            "Security, Identity, & Compliance",
+            "Security Blog"
           ]
         },
         {
-          "title": "【開催報告】Girls Meet STEM in AWS で実践女子学園中学校の皆さんをお迎えしました",
-          "link": "https://aws.amazon.com/jp/blogs/news/girls-meet-stem-jissen-jhs-2026/",
-          "published": "2026-12-20T04:00:41+00:00",
-          "summary": "こんにちは。アマゾン ウェブ サービス ジャパン合同会社 (以下、AWS) でソリューションアーキテクトとして […]",
+          "title": "実行されるバイトを信頼する: LLM と自動推論でマシンコードレベルの形式的検証を自動化",
+          "link": "https://aws.amazon.com/jp/blogs/news/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level/",
+          "published": "2026-12-21T23:27:39+00:00",
+          "summary": "本記事では、LLM を活用してマシンコードレベルの形式的検証を自動化した取り組みを紹介します。対象は、ポスト量子暗号 ML-KEM の実装である mlkem-native と、署名規格 ML-DSA を実装した姉妹ライブラリの mldsa-native です。GCC と Clang でコンパイルした合計 11 個のバイナリについて、Claude Opus 5.5 が対話型定理証明器 HOL Light と s2n-bignum を使い、機能的に正しいことを証明しました。さらに、Claude に ML-KEM をアセンブリ言語の単一プログラムとして直接記述させ、関数間の最適化を施したうえで正しさを証明しました。この実装は、既に高度に最適化されたベースラインの約 1.2～1.6 倍の速度で動作します。証明の健全性に対する確信を高めるための手法も解説します。",
+          "categories": [
+            "Expert (400)",
+            "Security, Identity, & Compliance",
+            "Technical How-to",
+            "automated reasoning",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "Amazon Scholar が自動推論で 100 年近く前の幾何学の問題を解決",
+          "link": "https://aws.amazon.com/jp/blogs/news/amazon-scholar-solves-century-old-problem-with-automated-reasoning/",
+          "published": "2026-12-21T23:24:21+00:00",
+          "summary": "本記事では、Amazon Scholar でカーネギーメロン大学教授の Marijn Heule が、ベルリン工科大学の Manfred Scheucher 氏とともに、100 年近く前に提起された幾何学の「ハッピーエンド問題」の未解決ケースを解決した成果を紹介します。SAT ソルバーによる自動推論を用いて、平面上でどの 3 点も同一直線上にない 30 点があれば、そのうちの 6 点を頂点とし、残りの点を内部に含まない凸六角形が必ず存在することを証明した手法を解説します。あわせて、Heule が AWS の同僚と開発したストリーミング方式のインフラストラクチャも取り上げます。この方式により、元の求解時間に対する証明チェックのオーバーヘッドは、100%～200% から 10% 程度に削減されます。",
+          "categories": [
+            "Expert (400)",
+            "Security, Identity, & Compliance",
+            "Technical How-to",
+            "automated reasoning",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "Landing Zone Accelerator on AWS の Universal Configuration と LZA Compliance Workbook のご紹介",
+          "link": "https://aws.amazon.com/jp/blogs/news/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/",
+          "published": "2026-12-21T23:23:38+00:00",
+          "summary": "Landing Zone Accelerator on AWS (LZA) の最新サンプルセキュリティベースライン「Universal Configuration」と、AWS Artifact で利用可能な「LZA Compliance Workbook」を紹介します。LZA Compliance Workbook には、NIST 800-53 Rev5、ISO-27001、HIPAA など 27 のフレームワークに対する詳細なコントロールマッピングが含まれています。今回の更新では、ワークブックの最新版 (v1.4.0) を参照するとともに、新しい Controls Acceptance Testing Suite (CATS) を紹介しています。CATS を使用すると、セキュリティベースラインが実装されていることをオンデマンドで証明し、OSCAL などの形式でレポートを生成できます。",
+          "categories": [
+            "Announcements",
+            "Intermediate (200)",
+            "Public Sector",
+            "Security, Identity, & Compliance",
+            "AWS Shared Responsibility Model",
+            "compliance",
+            "ISO",
+            "NIST",
+            "Risk",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "週刊AWS – 2026/12/14週",
+          "link": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261214/",
+          "published": "2026-12-21T08:24:54+00:00",
+          "summary": "AWS Quick が Generate Analysis を拡張し自然言語による既存分析の編集に対応、AWS Cost Categories が Amazon Bedrock 製品属性をサポート、AWS Security Hub がコア機能を追加料金なしで提供開始、Amazon SageMaker Flexible Training Plans が同一キャパシティでのトレーニングと推論に対応、Amazon Aurora DSQL が 3 アクティブのマルチリージョンクラスターピアリングをサポート など",
           "categories": [
             "General",
-            "開催報告"
+            "News",
+            "AWSサービスアップデートまとめ",
+            "週刊AWS"
           ]
         },
         {
-          "title": "Kiro の評価に使うベンチマークに潜む欠陥をどう見つけるか",
-          "link": "https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks/",
-          "published": "2026-12-19T03:57:01+00:00",
-          "summary": "Kiro チームがエージェントの評価に使うベンチマークのタスクに潜む欠陥を、どう見つけて修復しているかを紹介します。ロールアウト前の実行チェックとレッドチーミング、ロールアウト後の診断からなるレフェリーシステムの仕組みと精度、約 20 万件の社内タスクをチェックして得られた知見、Kiro ユーザーにとっての意味を解説します。",
+          "title": "週刊生成AI with AWS – 2026年12月14日週",
+          "link": "https://aws.amazon.com/jp/blogs/news/weekly-genai-20261214/",
+          "published": "2026-12-21T07:33:35+00:00",
+          "summary": "週刊生成AI with AWS, AI 駆動開発の国内事例が 4 本そろった2026年12月14日号 - 株式会社マーブル様、株式会社CUUSOO SYSTEM様、auエネルギー＆ライフ株式会社様、伊藤忠商事株式会社様の国内事例ブログを紹介。また、Kiro の validation agent や Approve for me、AWS と OpenAI によるフロンティアモデル向けトレーニング環境のストレステストなどのブログ記事も。サービスアップデートでは AWS Cost Categories の Amazon Bedrock 対応や AWS Quick の Tableau・Power BI 移行スキルをはじめとする 7 件のアップデートを紹介。",
           "categories": [
-            "Developer Tools",
-            "Kiro"
+            "General",
+            "Generative AI",
+            "AWSサービスアップデートまとめ",
+            "週刊AWS"
           ]
         },
         {
-          "title": "Approve for me：安全性と自律性のバランスを取る",
-          "link": "https://aws.amazon.com/jp/blogs/news/balancing-safety-autonomy/",
-          "published": "2026-12-18T23:29:24+00:00",
-          "summary": "承認の確認が何度も続くと、多くのユーザーは習慣で「はい」を押すか、すべてのツールを信頼する設定にして安全策ごと外してしまいます。Kiro の Approve for me は、ルールで決まらない操作を LLM による安全性の分類器に回し、安全だと判断したものは自動で実行し、安全でないと判断したものはブロックし、判断できないものだけをあなたに確認します。この記事では、どの操作が分類器に届くのか、分類器が何を見てどう判断するのかを、ルールの優先順位や 2 段階の判定とあわせて説明します。",
+          "title": "社員が自ら発信し、学び合う社内クラウドコミュニティへ – 荏原製作所様「第 2 回 Ebara Cloud Day」開催レポート",
+          "link": "https://aws.amazon.com/jp/blogs/news/2026-ebara-cloud-day2/",
+          "published": "2026-12-21T05:58:34+00:00",
+          "summary": "「社内でクラウド活用をどう広げるか」に悩んでいる方に読んでほしいレポートです。荏原製作所様では、IT部門がつくった学びの場が9か月で社員自身の発表の場に育ちました。 構築自動化、FinOps、失敗談まで、社員がリアルな体験を語った「第2回 Ebara Cloud Day」を振り返ります。",
           "categories": [
-            "Developer Tools",
-            "Kiro"
+            "Case Study",
+            "Customer Enablement",
+            "Events",
+            "Manufacturing"
+          ]
+        },
+        {
+          "title": "【開催報告】食品卸向け「AI エージェントと働く時代のビジネスへの活用」〜基礎から業務への組み込み、ガバナンスまで〜",
+          "link": "https://aws.amazon.com/jp/blogs/news/nsk-food-wholesale-ai-agent-seminar-2026-report/",
+          "published": "2026-12-21T02:04:26+00:00",
+          "summary": "アマゾン ウェブ サービス ジャパン合同会社（以下、AWS）のソリューションアーキテクト、中村 達也です。20 […]",
+          "categories": [
+            "Artificial Intelligence",
+            "General",
+            "Generative AI",
+            "Industries",
+            "業界・目的別の生成 AI ユースケース"
+          ]
+        },
+        {
+          "title": "【開催報告】データコラボレーションワークショップ in 福岡：官民・異業種のデータ連携で描く、新たな価値創出",
+          "link": "https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7/",
+          "published": "2026-12-21T01:55:19+00:00",
+          "summary": "はじめに AWS ではクラウドやAIのサービス提供を超えて、様々な業界の企業間での協創をデータとテクノロジーで […]",
+          "categories": [
+            "General"
           ]
         }
       ]
