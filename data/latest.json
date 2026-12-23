@@ -1,9 +1,70 @@
 {
-  "generated_at": "2026-12-22T03:18:10.241427+00:00",
+  "generated_at": "2026-12-23T02:14:05.704233+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "items": [
+        {
+          "title": "AWS Account Management now supports self-service account reopening",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+          "published": "2026-12-23T00:49:00+00:00",
+          "summary": "<p>Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the post-closure period. Previously, you needed to <a></a><a>contact&nbsp;</a>AWS Support to reopen a closed account.</p> \n<p>To reopen an account, sign in as the root user and choose Reopen account on the Account page of the AWS Management Console. If the account has a linked AWS GovCloud (US) account, the AWS GovCloud (US) account also reopens.</p> \n<p>Users with the required permissions in the management account can attach a service control policy (SCP) to prevent member accounts from reopening themselves. If a member account was closed from the management account, contact AWS Support from the management account to reopen it.<br> To learn more, see <a href=\"https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-reopening.html\">Reopen an AWS account</a> in the AWS Account Management Reference Guide.</p> \n<p>Self-service account reopening is available in all AWS Regions except the AWS GovCloud (US) Regions and the China Regions.</p>",
+          "categories": [
+            "general:products/aws-account-billing"
+          ]
+        },
+        {
+          "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+          "published": "2026-12-22T20:00:00+00:00",
+          "summary": "<p>You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain).</p> \n<p>With direct streaming ingestion, your applications, devices, and services can write rows to Iceberg tables with a single API call, without running ingestion infrastructure. For workloads that require near real-time data freshness, the PutRows API can lower costs by up to 80% compared to building and managing your own streaming ingestion. You can send rows in JSON or Avro OCF format, and any number of producers can write to the same table at once. S3 Tables validate every row against your table schema, write your rows into Parquet format, and compact files automatically. Rows become queryable in about a minute by any Iceberg-compatible engine, including Amazon Athena, Amazon Redshift, Apache Spark, and DuckDB.</p> \n<p>To see where direct streaming ingestion is available, visit the S3 Tables <a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-putrows-setting-up.html#s3-tables-putrows-considerations\" target=\"_blank\" rel=\"noopener noreferrer\">documentation</a>. You can get started using the AWS CLI, AWS SDKs, or the S3 Tables API. For pricing details, visit the <a href=\"https://aws.amazon.com/s3/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\">S3 pricing page</a>. To learn more, visit the S3 Tables <a href=\"https://aws.amazon.com/s3/features/tables/\" target=\"_blank\" rel=\"noopener noreferrer\">overview page</a> and <a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html\" target=\"_blank\" rel=\"noopener noreferrer\">documentation</a>.</p>",
+          "categories": [
+            "general:products/amazon-s3,marketing:marchitecture/storage"
+          ]
+        },
+        {
+          "title": "Amazon Cognito now supports shared managed login branding",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+          "published": "2026-12-22T19:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/cognito/\">Amazon Cognito</a> now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. Managed login gives you ready-to-use authentication pages that Cognito hosts and secures, and you can customize them to match your application without building your own UI. Previously, each style and each set of terms documents belonged to a single app client, which meant copying the same settings for every app client and deleting a style to change an app client's branding.</p> \n<p>Now you can create a style once, assign it to up to 100 app clients, and update it once for all of them. For example, a company with separate web, mobile, and partner app clients can keep one brand across all three. Terms of use and privacy policy documents work the same way, and you can switch an app client to a different style or set of terms documents without deleting the existing branding style.</p> \n<p>Shared branding styles and terms documents are available in all <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\">AWS Regions</a> where Amazon Cognito managed login is available. You can assign them with the <a href=\"https://console.aws.amazon.com/cognito/home\">Amazon Cognito console</a>, <a href=\"https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_AssociateManagedLoginBranding.html\">API</a>, AWS CLI, AWS SDKs, and AWS CloudFormation. To learn more, see <a href=\"https://docs.aws.amazon.com/cognito/latest/developerguide/managed-login-branding.html\">Apply branding to managed login pages</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/security-identity-and-compliance,general:products/amazon-cognito"
+          ]
+        },
+        {
+          "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+          "published": "2026-12-22T18:24:00+00:00",
+          "summary": "<p>Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications, agents, and teams can now access and work with your S3 data as a file system using the tools they already depend on. Built using Amazon EFS, S3 Files gives you the performance and simplicity of a file system with the scalability, durability, and cost-effectiveness of S3.</p> \n<p>For a full list of AWS Regions where Amazon S3 Files is available, visit the <a href=\"https://builder.aws.com/build/capabilities\">AWS Capabilities tool</a>. To learn more, visit the <a href=\"https://aws.amazon.com/s3/features/files/\">product</a> and <a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-files.html\">documentation</a> pages.</p>",
+          "categories": []
+        },
+        {
+          "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+          "published": "2026-12-22T17:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/rds/postgresql/\" target=\"_blank\">Amazon Relational Database Service (RDS) for PostgreSQL</a> announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202.</p> \n<p><a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/extended-support.html\" target=\"_blank\">Amazon RDS Extended Support</a> provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version.</p> \n<p>You can upgrade your database using <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments.html\" target=\"_blank\">Amazon RDS Blue/Green Deployments</a>, in-place upgrade, or restore from a snapshot. Learn more about performing version upgrades in the <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.PostgreSQL.html\" target=\"_blank\">Amazon RDS for PostgreSQL User Guide</a>.</p> \n<p>Amazon RDS for PostgreSQL makes it simple to set up, operate, and scale PostgreSQL deployments in the cloud. Create or update a fully managed Amazon RDS database in the <a href=\"https://console.aws.amazon.com/rds/\" target=\"_blank\">Amazon RDS Management Console</a> or by using the AWS Command Line Interface (AWS CLI).</p>",
+          "categories": [
+            "general:products/amazon-rds,marketing:marchitecture/databases"
+          ]
+        },
+        {
+          "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+          "published": "2026-12-22T08:30:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/rds/custom/\" target=\"_blank\">Amazon Relational Database Service (Amazon RDS) Custom for SQL Server</a> now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for SQL Server 2019 CU32+GDR <a href=\"https://support.microsoft.com/en-us/help/5132745\" target=\"_blank\">KB5132745</a> (RDS version 15.00.4510.2.v1) and SQL Server 2022 CU27+GDR <a href=\"https://support.microsoft.com/en-us/help/5129300\" target=\"_blank\">KB5129300</a> (RDS version 16.00.4315.2.v1). </p> \n<p>For additional information on the improvements and fixes included in these updates, see Microsoft documentation for KB5132745 and KB5129300. You can upgrade your Amazon RDS Custom for SQL Server instances to apply these recommended updates using Amazon RDS Management Console, or by using the AWS SDK or CLI. To learn more about upgrading your database instances, see <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/custom-upgrading-sqlserver.html\" target=\"_blank\">Amazon RDS Custom User Guide</a>.</p>",
+          "categories": [
+            "general:products/amazon-rds-for-sql-server,marketing:marchitecture/databases"
+          ]
+        },
+        {
+          "title": "AWS Organizations now protects primary email with multi-party approval",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+          "published": "2026-12-22T08:00:00+00:00",
+          "summary": "<p>AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this launch, customers can initiate the change of the primary email address from the root user or IAM role with the appropriate permissions, configure an approval team of AWS IAM Identity Center users, and require multiple approvals before the primary email address is updated.</p> \n<p>By enabling multi-party approval for primary email protection, the requester initiating the change will verify the email and the Multi-party approval will automatically start an approval session, notifying the approval team. If the approval team approves the request, the change takes effect automatically; if the team doesn't approve within 24 hours, the primary email address stays the same. This native AWS solution provides audit trails of all approval requests and actions, reducing reliance on external security tools while following AWS best practices of least privilege.</p> \n<p>This feature is available in all AWS commercial regions at no additional cost.&nbsp;</p> \n<p>To learn more, visit the <a href=\"https://docs.aws.amazon.com/mpa/latest/userguide/what-is.html\">AWS Multi-party approval documentation</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/security-identity-and-compliance,general:products/aws-organizations,general:products/aws-iam-identity-center"
+          ]
+        },
         {
           "title": "Amazon VPC now supports custom rule limits for individual security groups",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
@@ -210,15 +271,6 @@
           ]
         },
         {
-          "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/ses/\">Amazon Simple Email Service (SES)</a> now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf.</p> \n<p>Previously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider, and approve the records SES needs. The records are then added to your domain automatically. This can help reduce the manual steps and the chance of typos or misplaced records that may cause a domain verification to fail.</p> \n<p>To get started, open the Amazon SES console, create a new domain identity, and select the option to verify with your DNS provider. This capability is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available.</p> \n<p>To learn more, refer to the documentation in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html#just-verify-domain-proc\">Amazon SES Developer Guide</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
-          ]
-        },
-        {
           "title": "Amazon VPC IPAM policies now support Network Load Balancers",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
           "published": "2026-12-18T08:00:00+00:00",
@@ -234,6 +286,15 @@
           "summary": "<p>Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS, without contacting them one by one. You can also compare their installation times, SLAs, and supported bandwidth, then start your order. At launch, the discovery service returns results for Megaport.</p> \n<p>In a few easy steps, you can enter your street address, the bandwidth you need, and the AWS Region where you want your connection to land. Results show whether each provider is already on-net at your address or can build a new last mile circuit to it. When you find a provider that fits, choose Start order to go to the partner's portal and order your circuit. When the circuit is ready, return to the console to create your Interconnect - last mile connection.</p> \n<p>Megaport results are available for connections that land in the US East (N. Virginia) and US West (N. California) Regions. If a partner doesn't appear in your results, it may still be able to serve your location, so check with that partner directly.</p> \n<p>To start, open Direct Connect in the AWS Management Console, choose AWS Interconnect - last mile in the navigation pane, and then choose \"Find a last mile provider\". To learn more, see the <a href=\"https://docs.aws.amazon.com/interconnect/latest/userguide/what-is-interconnect.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Interconnect - last mile documentation</a>.</p>",
           "categories": [
             "general:products/aws-direct-connect"
+          ]
+        },
+        {
+          "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+          "published": "2026-12-18T08:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/ses/\">Amazon Simple Email Service (SES)</a> now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf.</p> \n<p>Previously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider, and approve the records SES needs. The records are then added to your domain automatically. This can help reduce the manual steps and the chance of typos or misplaced records that may cause a domain verification to fail.</p> \n<p>To get started, open the Amazon SES console, create a new domain identity, and select the option to verify with your DNS provider. This capability is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available.</p> \n<p>To learn more, refer to the documentation in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html#just-verify-domain-proc\">Amazon SES Developer Guide</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
           ]
         },
         {
@@ -386,75 +447,71 @@
           "categories": [
             "marketing:marchitecture/management-and-administration,marketing:marchitecture/management-tools,general:products/aws-management-console,general:products/aws-govcloud-us,marketing:marchitecture/management-and-governance"
           ]
-        },
-        {
-          "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
-          "published": "2026-12-17T16:00:00+00:00",
-          "summary": "<p>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2.</p> \n<p><a href=\"https://aws.amazon.com/ec2/instance-types/c9g/\">C9g and C9gd instances</a> and <a href=\"https://aws.amazon.com/ec2/instance-types/m9g/\">M9g and M9gd instances</a> deliver up to 25% better compute performance than AWS Graviton4-based C8g, C8gd, M8g, and M8gd instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation <a href=\"https://aws.amazon.com/ec2/nitro/\">AWS Nitro System</a> and are the first to feature the <a href=\"https://aws.amazon.com/blogs/compute/aws-nitro-isolation-engine-formally-verifying-the-hypervisor-in-the-aws-nitro-system/\">Nitro Isolation Engine</a>. The Isolation Engine uses formal verification to provide mathematical assurance that customer workloads are isolated from each other and from AWS operators, pioneering a new standard for mathematically proven cloud security.</p> \n<p>C9g instances are ideal for compute-intensive workloads such as high-performance computing (HPC), batch processing, gaming, video encoding, scientific modeling, distributed analytics, CPU-based machine learning (ML) inference, real-time analytics, and ad serving. M9g instances serve a broad range of general-purpose workloads, including application servers, microservices, gaming, caching, and containers. They also deliver the performance needed for agentic AI use cases like real-time reasoning, code generation, and multi-step orchestration. C9gd and M9gd instances add local NVMe-based SSD block-level storage for workloads that need high-speed, low-latency local storage for scratch space, temporary files, and caches.</p> \n<p>C9g, C9gd, M9g, and M9gd instances are available for purchase in these regions via Savings Plans, On-Demand, Spot Instances, Dedicated Instances, or Dedicated Hosts. <a href=\"https://aws.amazon.com/ec2/graviton/level-up-with-graviton/\">Level up your compute with AWS Graviton</a> and get started today with <a href=\"https://aws.amazon.com/ec2/instance-types/c9g/\">C9g</a> and <a href=\"https://aws.amazon.com/ec2/instance-types/m9g/\">M9g</a>.</p>",
-          "categories": [
-            "general:products/amazon-ec2,marketing:marchitecture/compute"
-          ]
-        },
-        {
-          "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
-          "published": "2026-12-17T16:00:00+00:00",
-          "summary": "<p>Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via the same streaming URL retained their storage authentication across multiple sessions, which could pose security risks in shared workstation scenarios or environments with strict compliance requirements. With the new StorageConnectorAuthentication setting, customers can now control authentication behavior through the WorkSpaces Applications APIs or Console.</p> \n<p>This feature helps organizations maintain tighter control over access to external cloud storage resources and reduces the risk of unauthorized access. Development teams that regularly access design files stored in Google Drive or documentation in OneDrive can ensure that each connection is explicitly authorized, resulting in reduced security exposure. Enterprises with strict compliance requirements or those handling sensitive data across multiple cloud platforms can now self-service this security control per stack.</p> \n<p>Re-authentication is turned off by default. Existing stacks keep their current behavior until you turn the setting on.</p> \n<p>This feature is available in all AWS Regions where WorkSpaces Applications is available.&nbsp;</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/appstream2/latest/developerguide/onedrive-reauthentication.html\" target=\"_blank\" rel=\"noopener noreferrer\">Enabling Re-authentication for Storage Connectors</a> in the WorkSpaces Applications documentation.</p>",
-          "categories": [
-            "marketing:marchitecture/desktop-and-app-streaming,general:products/amazon-workspaces,general:products/aws-govcloud-us"
-          ]
-        },
-        {
-          "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
-          "published": "2026-12-17T08:09:00+00:00",
-          "summary": "<p>Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards for database load, wait events, top SQL, and operating system metrics. This helps you find and fix performance problems faster.</p> \n<p>Standard mode provides the core performance monitoring you need to see database load and its main causes. Advanced mode adds features such as slow SQL query monitoring, which finds queries that run longer than a threshold you set, along with fleet-wide monitoring across your instances.&nbsp;</p> \n<p>You turn Database Insights on or off, and choose its mode, at the DB instance level through the AWS Management Console, the AWS CLI, or the RDS API. When it's turned on, Database Insights monitors every database on the instance by default.&nbsp;To learn more, see <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_DatabaseInsights.html\" target=\"_blank\">RDS UserGuide</a></p> \n<p>Database Insights for RDS for Db2 is available in all Commercial and GovCloud regions. For pricing, see <a href=\"https://aws.amazon.com/cloudwatch/pricing/\" target=\"_blank\">Amazon CloudWatch pricing</a>.&nbsp;</p>",
-          "categories": [
-            "general:products/amazon-rds,marketing:marchitecture/databases,general:products/aws-govcloud-us"
-          ]
-        },
-        {
-          "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p>Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane), Turkish (Burcu), and Catalan (Arlet). While Turkish (Burcu) and Catalan (Arlet) exist in Neural engine, Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane) are net new languages to Amazon Polly. The other five new voices are in British English: Spencer, Sadie, Arthur, Kieran, and Nick. Sadie, Arthur, Kieran, and Nick are the British English versions of Salli, Matthew, Kenneth, and Nate, so you can keep the same voice identity across US English and British English.</p>\n<p><a href=\"https://aws.amazon.com/polly\">Amazon Polly</a> is a managed service that generates natural-sounding speech from text. With the low-latency streaming API, you can build LLM-powered voice agents, contact center and customer support experiences, and conversational AI assistants, and add speech to connected devices. You can also voice audiobooks, podcasts, videos, ads, games, e-learning, and accessibility tools.</p>\n<p>All new Generative engine voices are now available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Europe (Frankfurt), Europe (Zurich), Europe (London), Asia Pacific (Sydney), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Tokyo), Canada (Central), and AWS GovCloud (US-West).</p>\n<p>To hear how Polly voices sound, go to <a href=\"https://aws.amazon.com/polly/features/\">Amazon Polly Features</a>. For more details, see the <a href=\"https://docs.aws.amazon.com/polly/latest/dg/what-is.html\" target=\"_blank\">Amazon Polly documentation</a> and <a href=\"https://aws.amazon.com/polly/pricing/\">pricing page</a>. To start building speech AI applications with Amazon Polly, check out the <a href=\"https://github.com/aws-samples/amazon-ai-samples/tree/main/text-to-speech\" target=\"_blank\">Amazon Polly GitHub repo</a>.</p>",
-          "categories": [
-            "general:products/amazon-polly"
-          ]
-        },
-        {
-          "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p>AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions.</p> \n<p>Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-based policies. Now you can manage layer versions within a layer, and you can share or delete a layer and all of its layer versions in one operation. Layers support tags, so you can use tag-based policies to control access to a layer and its layer versions.</p> \n<p>Layers, layer tagging, and ABAC are available in all AWS Regions where AWS Lambda is available, at no additional charge.</p> \n<p>You can manage and tag layers using the AWS Lambda console, AWS CLI, AWS SDKs, and AWS CloudFormation. Your existing layer versions and publishing workflows keep working with no changes. To use tag-based policies, create the layer first. To get started, visit <a href=\"https://docs.aws.amazon.com/lambda/latest/dg/layers-resource.html\">Creating and managing a layer</a> in the AWS Lambda Developer Guide.</p>",
-          "categories": [
-            "marketing:marchitecture/security-identity-and-compliance,general:products/aws-lambda,general:products/aws-iam,general:products/aws-cloudformation,marketing:marchitecture/serverless,marketing:marchitecture/compute"
-          ]
-        },
-        {
-          "title": "Amazon Connect Customer now supports persisted flow attributes",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p>Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the same interaction.</p>\n<p>To learn more about this feature, see the <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/connect-attrib-list.html#persisted-flow-attributes\" target=\"_blank\">Connect Customer Administrator Guide</a>. Persisted flow attributes are available in all AWS Regions where Amazon Connect Customer is available. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the <a href=\"https://aws.amazon.com/products/connect/customer/\">Amazon Connect Customer website</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/contact-center,general:products/aws-govcloud-us,general:products/amazon-connect"
-          ]
-        },
-        {
-          "title": "AWS Deadline Cloud now supports ComfyUI",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p>AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming, created in industry-standard tools such as ComfyUI.</p> \n<p>With the ComfyUI submitter, artists can submit generative AI image and video workflows directly from ComfyUI and run them at scale on Deadline Cloud. The submitter automatically collects the model files and input assets and uploads them as job attachments in Deadline Cloud. Studios can process large batches of generative jobs in parallel without tying up local workstations or managing their own render farm infrastructure. This allows creative teams to focus on driving creative output while Deadline Cloud handles the compute at scale.</p> \n<p>ComfyUI support is available in all AWS Regions where Deadline Cloud is available. For more information, visit the <a href=\"https://docs.aws.amazon.com/deadline-cloud/latest/userguide/comfyui.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Deadline Cloud documentation for ComfyUI</a> and our <a href=\"https://github.com/aws-deadline/deadline-cloud-for-comfyui\" target=\"_blank\" rel=\"noopener noreferrer\">Deadline Cloud for ComfyUI GitHub repository</a>.</p>",
-          "categories": [
-            "general:products/aws-deadline-cloud,marketing:marchitecture/artificial-intelligence,marketing:industry/media-and-entertainment"
-          ]
         }
       ]
     },
     "aws_blog": {
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
+        {
+          "title": "AWS Continuum for Penetration Testing を支える新しいアーキテクチャの仕組み",
+          "link": "https://aws.amazon.com/jp/blogs/news/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
+          "published": "2026-12-22T23:22:37+00:00",
+          "summary": "本記事では、AWS Continuum for Penetration Testing を支える新しいアーキテクチャの仕組みと、その効果の測定方法を紹介します。新しいアーキテクチャでは、脆弱性クラスごとに作業を分割する代わりに、エージェントがアプリケーションに基づいて脅威仮説を立てます。ラウンドごとに得た知見を次のラウンドに反映し、検出結果の候補は報告前に検証します。社内ベンチマークでは、同じモデルを使い、ソースコードを提供せずに比較したところ、既知の脆弱性の検出率は以前のアーキテクチャで 54%、新しいアーキテクチャで 70% でした。新しいアーキテクチャにソースコードを提供した場合は 81% でした。",
+          "categories": [
+            "Artificial Intelligence",
+            "Generative AI",
+            "Security, Identity, & Compliance",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "188 のサービスを対象とする 2026 年秋の SOC 1、2、3 レポートの提供を開始",
+          "link": "https://aws.amazon.com/jp/blogs/news/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
+          "published": "2026-12-22T23:22:16+00:00",
+          "summary": "AWS は、2026 年秋の System and Organization Controls (SOC) 1、2、3 レポートの提供を開始しました。これらのレポートは、2025 年 10 月 1 日～2026 年 9 月 30 日の 12 か月間にわたって 188 のサービスを対象としており、1 年間を通じた保証をお客様に提供します。お客様は、AWS のコンプライアンスレポートにオンデマンドでアクセスできるセルフサービスポータルである AWS Artifact からレポートをダウンロードできます。SOC 3 レポートは一般にも公開されています。本記事では、レポートの対象範囲と入手方法を紹介します。",
+          "categories": [
+            "Announcements",
+            "Foundational (100)",
+            "Security, Identity, & Compliance",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "1 回のサインインで Kiro から複数の MCP サーバーにアクセスする",
+          "link": "https://aws.amazon.com/jp/blogs/news/one-sign-in-mcp-servers/",
+          "published": "2026-12-22T09:47:19+00:00",
+          "summary": "Kiro のエンタープライズ管理認可 (EMA) を使うと、職場のアカウントで 1 回サインインするだけで、サポートされている複数の MCP サーバーにアクセスできます。Kiro が ID プロバイダーから MCP サーバーごとのグラントとアクセストークンを取得し、アクセスは組織のポリシーに従います。Kiro IDE と Kiro CLI でのサインイン手順も紹介します。",
+          "categories": [
+            "Developer Tools",
+            "Kiro"
+          ]
+        },
+        {
+          "title": "日立、AI-DLC を本番のデリバリーへ：組織と制度の両輪で、「AI 駆動開発」現場展開を後押し",
+          "link": "https://aws.amazon.com/jp/blogs/news/ai-dlc-hitachi-delivery-champion-202612/",
+          "published": "2026-12-22T04:40:53+00:00",
+          "summary": "株式会社日立製作所（以下、日立）は、AWS が提唱する AI 駆動開発の方法論 AI-DLC を、お客様の案件のデリバリーに使い始めています。お客様ごとに異なる環境や要件への AI-DLC の適用を支える組織を整え、現場で実践し広げる人を認定する AI-DLC チャンピオン制度も始めます。本記事では、2026 年 6 月 18 日に公開した日立グループ合同「AI-DLC Unicorn Gym」開催レポートからの半年の歩み、組織と制度の考え方、AI 駆動開発を組織に広げたいほかの企業が参考にできる点を紹介します。あわせて、日立の鈴木 肇 氏と AWS の清水 崇之の対談をお届けします。",
+          "categories": [
+            "Artificial Intelligence",
+            "Customer Enablement",
+            "Developer Tools",
+            "General",
+            "CSM"
+          ]
+        },
+        {
+          "title": "CloudWatch Database Insights で Amazon RDS for Db2 をモニタリングする",
+          "link": "https://aws.amazon.com/jp/blogs/news/monitor-amazon-rds-for-db2-with-cloudwatch-database-insights/",
+          "published": "2026-12-22T03:20:11+00:00",
+          "summary": "Amazon CloudWatch Database Insights が Amazon RDS for Db2 をサポートしました。Lambda 関数やカスタムダッシュボードを自前で構築しなくても、データベース負荷、上位 SQL、待機イベント、Db2 メトリクス、スロークエリログを 1 つのコンソールで確認できます。本記事では、インスタンスと各データベースで Database Insights を有効にする手順を紹介します。",
+          "categories": [
+            "Amazon CloudWatch",
+            "Foundational (100)",
+            "RDS for Db2",
+            "Technical How-to"
+          ]
+        },
         {
           "title": "Amazon Bedrock Managed Knowledge Base と従来の Amazon Bedrock Knowledge Bases の日本語検索精度比較",
           "link": "https://aws.amazon.com/jp/blogs/news/managed-kb-vs-customer-managed-kb-ja-corpus/",
@@ -522,64 +579,6 @@
             "NIST",
             "Risk",
             "Security Blog"
-          ]
-        },
-        {
-          "title": "週刊AWS – 2026/12/14週",
-          "link": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261214/",
-          "published": "2026-12-21T08:24:54+00:00",
-          "summary": "AWS Quick が Generate Analysis を拡張し自然言語による既存分析の編集に対応、AWS Cost Categories が Amazon Bedrock 製品属性をサポート、AWS Security Hub がコア機能を追加料金なしで提供開始、Amazon SageMaker Flexible Training Plans が同一キャパシティでのトレーニングと推論に対応、Amazon Aurora DSQL が 3 アクティブのマルチリージョンクラスターピアリングをサポート など",
-          "categories": [
-            "General",
-            "News",
-            "AWSサービスアップデートまとめ",
-            "週刊AWS"
-          ]
-        },
-        {
-          "title": "週刊生成AI with AWS – 2026年12月14日週",
-          "link": "https://aws.amazon.com/jp/blogs/news/weekly-genai-20261214/",
-          "published": "2026-12-21T07:33:35+00:00",
-          "summary": "週刊生成AI with AWS, AI 駆動開発の国内事例が 4 本そろった2026年12月14日号 - 株式会社マーブル様、株式会社CUUSOO SYSTEM様、auエネルギー＆ライフ株式会社様、伊藤忠商事株式会社様の国内事例ブログを紹介。また、Kiro の validation agent や Approve for me、AWS と OpenAI によるフロンティアモデル向けトレーニング環境のストレステストなどのブログ記事も。サービスアップデートでは AWS Cost Categories の Amazon Bedrock 対応や AWS Quick の Tableau・Power BI 移行スキルをはじめとする 7 件のアップデートを紹介。",
-          "categories": [
-            "General",
-            "Generative AI",
-            "AWSサービスアップデートまとめ",
-            "週刊AWS"
-          ]
-        },
-        {
-          "title": "社員が自ら発信し、学び合う社内クラウドコミュニティへ – 荏原製作所様「第 2 回 Ebara Cloud Day」開催レポート",
-          "link": "https://aws.amazon.com/jp/blogs/news/2026-ebara-cloud-day2/",
-          "published": "2026-12-21T05:58:34+00:00",
-          "summary": "「社内でクラウド活用をどう広げるか」に悩んでいる方に読んでほしいレポートです。荏原製作所様では、IT部門がつくった学びの場が9か月で社員自身の発表の場に育ちました。 構築自動化、FinOps、失敗談まで、社員がリアルな体験を語った「第2回 Ebara Cloud Day」を振り返ります。",
-          "categories": [
-            "Case Study",
-            "Customer Enablement",
-            "Events",
-            "Manufacturing"
-          ]
-        },
-        {
-          "title": "【開催報告】食品卸向け「AI エージェントと働く時代のビジネスへの活用」〜基礎から業務への組み込み、ガバナンスまで〜",
-          "link": "https://aws.amazon.com/jp/blogs/news/nsk-food-wholesale-ai-agent-seminar-2026-report/",
-          "published": "2026-12-21T02:04:26+00:00",
-          "summary": "アマゾン ウェブ サービス ジャパン合同会社（以下、AWS）のソリューションアーキテクト、中村 達也です。20 […]",
-          "categories": [
-            "Artificial Intelligence",
-            "General",
-            "Generative AI",
-            "Industries",
-            "業界・目的別の生成 AI ユースケース"
-          ]
-        },
-        {
-          "title": "【開催報告】データコラボレーションワークショップ in 福岡：官民・異業種のデータ連携で描く、新たな価値創出",
-          "link": "https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7/",
-          "published": "2026-12-21T01:55:19+00:00",
-          "summary": "はじめに AWS ではクラウドやAIのサービス提供を超えて、様々な業界の企業間での協創をデータとテクノロジーで […]",
-          "categories": [
-            "General"
           ]
         }
       ]
