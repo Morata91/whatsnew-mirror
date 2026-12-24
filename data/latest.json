@@ -1,9 +1,75 @@
 {
-  "generated_at": "2026-12-23T02:14:05.704233+00:00",
+  "generated_at": "2026-12-24T02:30:49.340800+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "items": [
+        {
+          "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+          "published": "2026-12-23T22:23:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/ecs/\">Amazon Elastic Container Service (Amazon ECS)</a> Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and Authorization Management Program (FedRAMP), you can now use Service Connect to connect your services and encrypt the traffic between them using only FIPS-approved cipher suites.<br> <br> FIPS is a U.S. and Canadian government standard that specifies the security requirements for cryptographic modules that protect sensitive information. When your tasks use Service Connect TLS and run on FIPS-enabled compute, Amazon ECS automatically configures Service Connect to accept only FIPS-approved AES-GCM cipher suites. On Fargate, you turn on FIPS mode with the fargateFIPSMode account setting. On Managed Instances, you turn it on with the fipsEnabled setting when you create your capacity provider. On EC2, you turn on FIPS mode in the operating system of your container instances that use the latest Amazon ECS-optimized AMI. Tasks pick up FIPS mode when they start, so redeploy existing services after you turn it on. There are no new APIs, and you don't need to change your application code. If you don't use Service Connect TLS yet, turn it on for your services to encrypt the traffic between them.<br> <br> Service Connect FIPS mode is available on EC2 in all AWS Regions where Service Connect is available, and on Fargate and Managed Instances in the AWS GovCloud (US) Regions. There is no additional charge for Service Connect FIPS mode. Standard pricing applies for AWS Private Certificate Authority, which Service Connect TLS uses. To learn more, see <a href=\"https://docs.aws.amazon.com/AmazonECS/latest/developerguide/service-connect-tls.html\">Service Connect TLS</a> in the Amazon ECS Developer Guide and <a href=\"https://aws.amazon.com/compliance/fips/\">FIPS on AWS</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/containers,general:products,general:products/amazon-ecs,general:products/aws-fargate,general:products/aws-govcloud-us"
+          ]
+        },
+        {
+          "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+          "published": "2026-12-23T20:37:00+00:00",
+          "summary": "<p>AWS announces in-place upgrades for Windows 11&nbsp;Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade.</p> \n<p>The benefit for customers is a direct path to a current Windows release on the WorkSpaces they already run. Upgrades happen in place as new Windows versions arrive, keeping pace with Microsoft's release cadence. Users keep their apps and data during the upgrade, and user profiles and D: drive data are preserved so the work users have done stays with them. The in-place upgrade capability is available in all regions where Amazon WorkSpaces is available.</p> \n<p>For Windows 11 24H2 and later, you can use standard Microsoft-supported upgrade methods, such as Windows Update, SCCM, or an ISO. The legacy in-place process is optional. Customers who prefer it can still use it, for example to choose whether user profiles are restored to drive C or drive D after the upgrade. For details, see <a href=\"https://docs.aws.amazon.com/workspaces/latest/adminguide/upgrade-windows-10-byol-workspaces.html\" target=\"_blank\" style=\"background-color: rgb(255,255,255);\" rel=\"noopener noreferrer\">Upgrade Windows BYOL WorkSpaces in WorkSpaces Personal</a>.</p>",
+          "categories": [
+            "general:products/amazon-workspaces"
+          ]
+        },
+        {
+          "title": "New AWS experience now places builders in four additional AWS Regions",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+          "published": "2026-12-23T18:11:00+00:00",
+          "summary": "<p>The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo) ap-northeast-1. With this launch, you can start building in a Region closer to you and your users.</p> \n<p>When you sign up, AWS assigns your first project a home Region based on the country in your contact address. Until now, your projects were placed in one of three Regions: US East (Ohio) us-east-2, Europe (Stockholm) eu-north-1, or Asia Pacific (Sydney) ap-southeast-2. Starting today, if you are in Ireland, the United Kingdom, India, Japan, or one of 32 other countries and territories, your new projects are placed in a closer Region. You can find your project's home Region in your project settings under \"Additional info.\"</p> \n<p>For a complete list of country to Region assignment, see <a href=\"https://docs.aws.amazon.com/accounts/latest/reference/project-regions.html\">AWS Regions for your projects</a>.</p>",
+          "categories": []
+        },
+        {
+          "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+          "published": "2026-12-23T17:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/rds/aurora/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon Aurora PostgreSQL-Compatible Edition</a> now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which include bug fixes from the PostgreSQL community and Aurora-specific enhancements. We recommend upgrading to the latest minor versions to benefit from these improvements and address Common Vulnerabilities and Exposures (CVEs), as detailed in the <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/AuroraPostgreSQL.Updates.html\" target=\"_blank\" rel=\"noopener noreferrer\">release notes</a>.</p> \n<p>You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at scale, enable automatic minor version upgrades and use the AWS Organizations <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.Maintenance.AMVU.UpgradeRollout.html\" target=\"_blank\" rel=\"noopener noreferrer\">Upgrade Rollout Policy</a> to orchestrate multiple upgrades in phases, validating on lower-priority environments before upgrading your most critical ones. For more information, see <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/USER_UpgradeDBInstance.PostgreSQL.html\" target=\"_blank\" rel=\"noopener noreferrer\">Upgrading Amazon Aurora PostgreSQL DB clusters</a>.</p> \n<p>Amazon Aurora is designed for high performance and availability at global scale with full PostgreSQL compatibility. It provides scale-to-zero serverless compute, Aurora Global Database for multi-Region resilience, Aurora I/O-Optimized for improved price performance on I/O-intensive workloads, and built-in security and continuous backups. To get started, take a look at our <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_GettingStartedAurora.html\" target=\"_blank\" rel=\"noopener noreferrer\">getting started page</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/databases,general:products/amazon-aurora"
+          ]
+        },
+        {
+          "title": "Amazon EC2 M9g instances are now available in additional regions",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+          "published": "2026-12-23T16:36:00+00:00",
+          "summary": "<p>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g, powered by AWS Graviton5 processors, are available in Europe (Stockholm. London, Paris). AWS Graviton5 processors are the fifth generation of custom-designed CPUs, delivering the best price performance for memory-intensive workloads running on Amazon EC2.</p> \n<p><a href=\"https://aws.amazon.com/ec2/instance-types/m9g/\"><u>M9g instances</u></a> deliver up to 25% better performance compared to AWS Graviton4-based M8g instances. They are up to 30% faster for databases. These instances are built on the sixth-generation <a href=\"https://aws.amazon.com/ec2/nitro/\"><u>AWS Nitro System</u></a> and are the first to feature the <a href=\"https://aws.amazon.com/blogs/compute/aws-nitro-isolation-engine-formally-verifying-the-hypervisor-in-the-aws-nitro-system/\"><u>Nitro Isolation Engine</u></a>, harnessing formal verification to provide mathematical assurance that customer workloads are isolated from each other and AWS operators, pioneering a new standard for mathematically proven cloud security.</p> \n<p>M9g instances are ideal for workloads such as open-source databases, in-memory caches, big data analytics, and memory-intensive applications.</p> \n<p>M9g instances are available for purchase in these four regions via Savings Plans, On-Demand, Spot instances, Dedicated instances, or Dedicated hosts. <a href=\"https://aws.amazon.com/ec2/graviton/level-up-with-graviton/\"><u>Level up your compute with AWS Graviton</u></a> and <a href=\"https://aws.amazon.com/ec2/instance-types/m9g/\"><u>get started today.</u></a></p>",
+          "categories": [
+            "marketing:marchitecture/compute,general:products/amazon-ec2"
+          ]
+        },
+        {
+          "title": "Amazon EC2 C9g instances are now available in additional regions",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+          "published": "2026-12-23T16:26:00+00:00",
+          "summary": "<p>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Europe (Stockholm. London), US West (N. California) regions. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2.</p> \n<p><a href=\"https://aws.amazon.com/ec2/instance-types/c9g/\"><u>C9g instances</u></a> deliver up to 25% better compute performance than AWS Graviton4-based C8g instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation <a href=\"https://aws.amazon.com/ec2/nitro/\"><u>AWS Nitro System</u></a> and are the first to feature the <a href=\"https://aws.amazon.com/blogs/compute/aws-nitro-isolation-engine-formally-verifying-the-hypervisor-in-the-aws-nitro-system/\"><u>Nitro Isolation Engine</u></a>. The Isolation Engine uses formal verification to provide mathematical assurance that customer workloads are isolated from each other and from AWS operators, pioneering a new standard for mathematically proven cloud security.</p> \n<p>C9g instances are ideal for compute-intensive workloads such as high-performance computing (HPC), batch processing, gaming, video encoding, scientific modeling, distributed analytics, CPU-based machine learning (ML) inference, real-time analytics, and ad serving.</p> \n<p>C9g instances are available for purchase in these regions via Savings Plans, On-Demand, Spot Instances, Dedicated Instances, or Dedicated Hosts. <a href=\"https://aws.amazon.com/ec2/graviton/level-up-with-graviton/\"><u>Level up your compute with AWS Graviton</u></a> and <a href=\"https://aws.amazon.com/ec2/instance-types/c9g/\"><u>get started with C9g today</u></a>.</p>",
+          "categories": [
+            "general:products/amazon-ec2,marketing:marchitecture/compute"
+          ]
+        },
+        {
+          "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+          "published": "2026-12-23T16:00:00+00:00",
+          "summary": "<p>We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirements, including those in financial services, healthcare, and the public sector, can now use these models at scale while keeping inference within Europe.</p> \n<p>Claude Fable 5.2 brings stronger coding, reasoning, and vision capabilities for demanding technical work. Claude Mythos 5.2 is the same underlying model, offered to organizations approved through Anthropic's Cyber and Life Sciences Verification Programs.</p> \n<p>Requests sent to the EU inference profiles are routed only to EU Regions, and global cross-Region inference remains available for workloads without residency requirements.</p> \n<p>See the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.html\">Claude Fable 5.2</a> and <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-mythos-5-2.html\">Claude Mythos 5.2</a> model cards. For the most current information about model availability in each Region, see <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\">Regional availability by models</a> in the Amazon Bedrock User Guide.</p>",
+          "categories": []
+        },
+        {
+          "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+          "published": "2026-12-23T08:00:06+00:00",
+          "summary": "<p>AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions: Africa (Cape Town), Asia Pacific (Hong Kong), Asia Pacific (Taipei), Asia Pacific (Hyderabad), Asia Pacific (Jakarta), Asia Pacific (Melbourne), Asia Pacific (Malaysia), Asia Pacific (New Zealand), Asia Pacific (Thailand), Canada West (Calgary), Europe (Zurich), Europe (Milan), Europe (Spain), Israel (Tel Aviv), and Mexico (Central). AWS Systems Manager Quick Setup simplifies the configuration of AWS services and resources by providing pre-built automation templates that help you deploy best practices across your AWS environment in minutes.</p> \n<p>With this launch, organizations operating in these AWS Regions can now leverage AWS Systems Manager Quick Setup to configure AWS services such as AWS Systems Manager, AWS Config, and AWS Resource Explorer across multiple accounts and AWS Regions simultaneously. This is particularly beneficial for enterprises with global operations that need to maintain consistent security postures, compliance requirements, and operational standards across geographically distributed teams and resources.</p> \n<p>To learn more, visit the <a href=\"https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-quick-setup.html\">AWS Systems Manager Quick Setup documentation</a>.</p>",
+          "categories": []
+        },
         {
           "title": "AWS Account Management now supports self-service account reopening",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
@@ -48,12 +114,66 @@
           ]
         },
         {
+          "title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+          "published": "2026-12-22T15:50:00+00:00",
+          "summary": "<p>Amazon Elastic Compute Cloud (Amazon EC2) C9gd instances are now available in the Europe (Stockholm) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2.</p> \n<p><a href=\"https://aws.amazon.com/ec2/instance-types/c9g/\">C9gd instances</a> deliver up to 25% better compute performance than AWS Graviton4-based C8gd instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation <a href=\"https://aws.amazon.com/ec2/nitro/\">AWS Nitro System</a> and are the first to feature the <a href=\"https://aws.amazon.com/blogs/compute/aws-nitro-isolation-engine-formally-verifying-the-hypervisor-in-the-aws-nitro-system/\">Nitro Isolation Engine</a>. The Isolation Engine uses formal verification to provide mathematical assurance that customer workloads are isolated from each other and from AWS operators, pioneering a new standard for mathematically proven cloud security.</p> \n<p>C9gd instances are ideal for compute-intensive workloads such as high-performance computing (HPC), batch processing, gaming, video encoding, scientific modeling, distributed analytics, CPU-based machine learning (ML) inference, real-time analytics, and ad serving. They also offer local NVMe-based SSD block-level storage for workloads that need high-speed, low-latency local storage for scratch space, temporary files, and caches.</p> \n<p>C9gd instances are available for purchase in these regions via Savings Plans, On-Demand, Spot Instances, Dedicated Instances, or Dedicated Hosts. <a href=\"https://aws.amazon.com/ec2/graviton/level-up-with-graviton/\">Level up your compute with AWS Graviton</a> and <a href=\"https://aws.amazon.com/ec2/instance-types/c9g/\">get started with C9gd today</a>.</p>",
+          "categories": [
+            "general:products/amazon-ec2,marketing:marchitecture/compute,general:processor/aws-graviton"
+          ]
+        },
+        {
+          "title": "Amazon EC2 M8gd instances are now available in additional regions",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+          "published": "2026-12-22T15:47:00+00:00",
+          "summary": "<p>Amazon Elastic Compute Cloud (Amazon EC2) M8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Asia Pacific (Osaka) and Israel (Tel Aviv) AWS Regions. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over Graviton3-based instances. They have up to 40% higher performance for I/O intensive database workloads, and up to 20% faster query results for I/O intensive real-time data analytics than comparable AWS Graviton3-based instances. These instances are built on the AWS Nitro System and are a great fit for applications that need access to high-speed, low latency local storage.</p> \n<p>Each instance is available in 12 different sizes. They provide up to 50 Gbps of network bandwidth and up to 40 Gbps of bandwidth to the Amazon Elastic Block Store (Amazon EBS). Additionally, customers can now adjust the network and Amazon EBS bandwidth on these instances by 25% using EC2 instance bandwidth weighting configuration, providing greater flexibility with the allocation of bandwidth resources to better optimize workloads. These instances offer Elastic Fabric Adapter (EFA) networking on 24xlarge, 48xlarge, metal-24xl, and metal-48xl sizes.</p> \n<p>To learn more, see <a href=\"https://aws.amazon.com/ec2/instance-types/m8g/\">Amazon M8gd Instances</a>. To explore how to migrate your workloads to Graviton-based instances, see <a href=\"https://aws.amazon.com/ec2/graviton/fast-start/\">AWS Graviton Fast Start program</a> and <a href=\"https://github.com/aws/porting-advisor-for-graviton\">Porting Advisor for Graviton</a>. To get started, see the <a href=\"https://console.aws.amazon.com/\">AWS Management Console</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/compute,general:processor/aws-graviton,general:products/amazon-ec2"
+          ]
+        },
+        {
+          "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+          "published": "2026-12-22T15:40:00+00:00",
+          "summary": "<p>Amazon Elastic Compute Cloud (Amazon EC2) <a href=\"https://aws.amazon.com/ec2/instance-types/m9g/\">M9gd instances</a>, powered by AWS Graviton5 processors, are now available in Europe (Stockholm) region. AWS Graviton5 processors are the fifth generation of custom-designed AWS processors, delivering the best price performance for general purpose workloads running on <a href=\"https://aws.amazon.com/ec2/\">Amazon EC2</a>.</p> \n<p>M9gd instances offer local NVMe-based SSD block-level storage for customers that require high-speed, low-latency local storage, such as media processing, batch and log processing, and applications that need access to temporary storage including caches and scratch files.</p> \n<p>M9gd instances deliver up to 25% better compute performance compared to AWS Graviton4-based M8gd instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation <a href=\"https://aws.amazon.com/ec2/nitro/\">AWS Nitro System</a> and are the first to feature the Nitro Isolation Engine, harnessing formal verification to provide mathematical assurance that customer workloads are isolated from each other and AWS operators, pioneering a new standard for mathematically proven cloud security.</p> \n<p>M9gd instances are available for purchase via Savings Plans, On-Demand, Spot instances, Dedicated instances, or Dedicated hosts.</p> \n<p><a href=\"https://aws.amazon.com/ec2/graviton/level-up-with-graviton/\">Level up your compute with AWS Graviton</a> and <a href=\"https://aws.amazon.com/ec2/instance-types/m9g/\">get started today.</a></p>",
+          "categories": [
+            "general:processor/aws-graviton,general:products/amazon-ec2,marketing:marchitecture/compute"
+          ]
+        },
+        {
+          "title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
+          "published": "2026-12-22T15:37:00+00:00",
+          "summary": "<p>Amazon EC2 C8id instances with up to 22.8 TB of local NVMe-based SSD block-level storage are now available in Europe (Ireland) and Europe (London). C8id instances offer 3 times more vCPUs, memory, and local storage compared to previous sixth-generation instances. These instances deliver up to 43% higher compute performance compared to previous sixth-generation C6id instances. They also deliver up to 46% higher performance for I/O intensive database workloads, and up to 30% faster query results for I/O intensive real-time data analytics compared to previous sixth-generation instances. C8id instances are ideal for compute-intensive workloads, including those that need access to high-speed, low-latency local storage like video encoding, image manipulation, and other forms of media processing. These instances offer Elastic Fabric Adapter (EFA) networking on 24xlarge, 48xlarge, metal-24xl, and metal-48xl sizes.</p> \n<p>Purchase these instances via Savings Plans, On-Demand instances, and Spot instances. For more information, visit the <a href=\"https://aws.amazon.com/ec2/instance-types/c8i/\">Amazon EC2 C8id</a> page.</p>",
+          "categories": [
+            "general:products/amazon-ec2,marketing:marchitecture/compute"
+          ]
+        },
+        {
+          "title": "Amazon EC2 C8gd instances now available in Europe (Paris) Region",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
+          "published": "2026-12-22T15:34:00+00:00",
+          "summary": "<p>Amazon Elastic Compute Cloud (Amazon EC2) C8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Europe (Paris) Region. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over Graviton3-based instances. They have up to 40% higher performance for I/O intensive database workloads, and up to 20% faster query results for I/O intensive real-time data analytics than comparable AWS Graviton3-based instances. These instances are built on the AWS Nitro System and are a great fit for applications that need access to high-speed, low latency local storage.</p> \n<p>Each instance is available in 12 different sizes. They provide up to 50 Gbps of network bandwidth and up to 40 Gbps of bandwidth to the Amazon Elastic Block Store (Amazon EBS). Additionally, customers can now adjust the network and Amazon EBS bandwidth on these instances by 25% using EC2 instance bandwidth weighting configuration, providing greater flexibility with the allocation of bandwidth resources to better optimize workloads. These instances offer Elastic Fabric Adapter (EFA) networking on 24xlarge, 48xlarge, metal-24xl, and metal-48xl sizes.</p> \n<p>To learn more, see <a href=\"https://aws.amazon.com/ec2/instance-types/c8g/\">Amazon C8gd instances</a>. To get started, see the <a href=\"https://console.aws.amazon.com/\">AWS Management Console</a>.</p>",
+          "categories": [
+            "general:products/amazon-ec2,marketing:marchitecture/compute,general:processor/aws-graviton"
+          ]
+        },
+        {
           "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
           "published": "2026-12-22T08:30:00+00:00",
           "summary": "<p><a href=\"https://aws.amazon.com/rds/custom/\" target=\"_blank\">Amazon Relational Database Service (Amazon RDS) Custom for SQL Server</a> now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for SQL Server 2019 CU32+GDR <a href=\"https://support.microsoft.com/en-us/help/5132745\" target=\"_blank\">KB5132745</a> (RDS version 15.00.4510.2.v1) and SQL Server 2022 CU27+GDR <a href=\"https://support.microsoft.com/en-us/help/5129300\" target=\"_blank\">KB5129300</a> (RDS version 16.00.4315.2.v1). </p> \n<p>For additional information on the improvements and fixes included in these updates, see Microsoft documentation for KB5132745 and KB5129300. You can upgrade your Amazon RDS Custom for SQL Server instances to apply these recommended updates using Amazon RDS Management Console, or by using the AWS SDK or CLI. To learn more about upgrading your database instances, see <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/custom-upgrading-sqlserver.html\" target=\"_blank\">Amazon RDS Custom User Guide</a>.</p>",
           "categories": [
             "general:products/amazon-rds-for-sql-server,marketing:marchitecture/databases"
+          ]
+        },
+        {
+          "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+          "published": "2026-12-22T08:00:00+00:00",
+          "summary": "<p>Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect your email and API traffic against \"harvest now, decrypt later\" attacks, where encrypted traffic is recorded today and decrypted later, once sufficiently capable quantum computers become available.</p> \n<p>SES now negotiates hybrid post-quantum key exchange on its SES API endpoints, its SMTP interface for sending email, its email receiving endpoints, its feedback endpoints and Mail Manager ingress endpoints. Clients that support ML-KEM and have it enabled use it automatically, with no code or Amazon SES configuration changes required. Clients that don't offer ML-KEM keep connecting with classical key exchange.</p> \n<p>To use post-quantum key exchange, use an AWS SDK or SMTP client whose TLS library offers ML-KEM over TLS 1.3. Recent AWS SDKs and OpenSSL 3.5 and later do this by default.</p> \n<p>Post-quantum key exchange is available in all AWS commercial Regions and AWS GovCloud (US) Regions where SES is offered, including FIPS endpoints. To learn more, see the <a href=\"https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/\">AWS Post-Quantum Cryptography readiness page</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/security-identity-and-compliance,general:products/amazon-ses,general:products/aws-govcloud-us"
           ]
         },
         {
@@ -79,6 +199,15 @@
           "summary": "<p>AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming.</p> \n<p>Previously, Deadline Cloud cost reporting captured only compute costs during active job sessions. Now, render farm administrators and finance teams can see idle worker costs separately from in-session costs in the Deadline Cloud usage explorer. The Deadline Cloud budget manager also counts these costs toward budget spend and threshold alerts. This gives teams a more complete view of what their fleets cost, so they can plan and control spend with confidence.</p> \n<p>Idle worker cost tracking is available in all AWS Regions where Deadline Cloud is available. To learn more, visit the <a href=\"https://docs.aws.amazon.com/deadline-cloud/latest/userguide/using-usage-explorer.html\">AWS Deadline Cloud documentation</a>.</p>",
           "categories": [
             "marketing:marchitecture/media-services,general:products/aws-deadline-cloud"
+          ]
+        },
+        {
+          "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+          "published": "2026-12-21T23:00:00+00:00",
+          "summary": "<p>Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US).<br> <br> Network Security Manager features always-on security deployment automation that applies AWS WAF security protection to Internet facing assets like AWS Application Load Balancer. This automated approach helps security teams deploy and manage WAF rules protections efficiently, ensuring consistent security posture across targeted accounts and resources. Teams can centrally manage security policies, automatically detect configuration drift, and apply remediation by reducing the operational overhead of manual security management while maintaining comprehensive protection.<br> <br> To see which regions AWS Network Security Manager is available in, visit the <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Region Table</a>. For pricing information, visit the <a href=\"https://aws.amazon.com/network-security-manager/pricing/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Network Security Manager Pricing page</a>.</p>",
+          "categories": [
+            "general:products/aws-govcloud-us,marketing:marchitecture/security-identity-and-compliance"
           ]
         },
         {
@@ -314,139 +443,6 @@
           "categories": [
             "general:products/amazon-workspaces"
           ]
-        },
-        {
-          "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "<p>Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker AI shows which benchmarked configurations meet the target and their costs.</p> \n<p>Teams deploying models to production have performance requirements, such as 90% of responses within 8.5 seconds. Previously, jobs optimized for cost, latency, or throughput without specific targets, so customers checked results manually</p> \n<p>With this launch, customers add one of these target to a recommendation job: time to first token, end-to-end latency, requests per second, or cost per million output tokens. For latency targets, customers choose p50 (median response) or p90 (90% of responses). SageMaker AI benchmarks the model on up to three instance types, selecting the instance count that runs customer concurrency within GPU budget. Each recommendation reports the measured value, a MET or NOT_MET result, and estimated cost. Recommendations meeting the target come first, ordered by increasing cost. If no configuration meets the target, the job lists options that miss by the least.</p> \n<p>Customers set PerformanceTarget in CreateAIRecommendationJob and describe the load as concurrency in the AI workload configuration. Each recommendation includes the serving image, instance type and count, and routing configuration needed to deploy to a SageMaker AI real-time endpoint. This capability is available in US East (N. Virginia), US West (Oregon), US East (Ohio), Europe (Ireland), Europe (Frankfurt), Asia Pacific (Singapore), and Asia Pacific (Tokyo). There is no additional charge for numeric targets. Standard compute costs apply for benchmark instances.&nbsp;To learn more, visit the <a href=\"https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/\">blog post</a> or the <a href=\"https://docs.aws.amazon.com/sagemaker/latest/dg/generative-ai-inference-recommendations-numeric-targets.html\">documentation</a>.</p>",
-          "categories": [
-            "general:products/amazon-sagemaker,marketing:marchitecture/artificial-intelligence"
-          ]
-        },
-        {
-          "title": "AWS WAF introduces granular IP category labels for anonymization sources",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "<p>AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with the Anonymous IP list managed rule group, IP category labels are more granular and cover a broader set of IP addresses. You don't need to use the managed rule group to get them.</p> \n<p>You can use these labels in custom rules to tailor protections to your application. For example, you can rate limit residential proxy traffic on sign-in or checkout paths, challenge VPN traffic, or block anonymization network traffic from sensitive endpoints. The labels are available independently of the Anonymous IP managed rule group, and they don't change how requests are handled.</p> \n<p>IP category labels are available in all AWS Regions where AWS WAF is available, except the Middle East (Bahrain) Region. There is no additional charge for label generation. To get started, see <a href=\"https://docs.aws.amazon.com/waf/latest/developerguide/waf-ip-category-labels.html\" target=\"_blank\" rel=\"noopener noreferrer\">IP category labels in AWS WAF</a>.</p>",
-          "categories": [
-            "general:products/aws-waf,marketing:marchitecture/security-identity-and-compliance"
-          ]
-        },
-        {
-          "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "<p>AWS IAM Identity Center helps you configure the single sign-on experience of your workforce to AWS accounts and applications. You can now disable and enable users in your Identity Center directory through the Identity Store UpdateUser API. Previously, you could disable or enable a user only in the IAM Identity Center console. With this launch, you can also manage user status programmatically through the AWS SDKs and AWS CLI.</p>\n<p>Disabling a user prevents them from accessing the AWS access portal, so you can temporarily remove their access and restore it when needed. For example, you can automate offboarding workflows or suspend access during extended leave. To disable or enable a user, set the userStatus attribute to DISABLED or ENABLED in an UpdateUser request.</p>\n<p>This capability is available in all AWS Regions where IAM Identity Center is available, at no additional cost. For further details on IAM Identity Center, check out the <a href=\"https://aws.amazon.com/iam/identity-center/\">product detail page</a>. To get started, see <a href=\"https://docs.aws.amazon.com/singlesignon/latest/IdentityStoreAPIReference/API_UpdateUser.html\" target=\"_blank\">UpdateUser</a> in the <a href=\"https://docs.aws.amazon.com/singlesignon/latest/APIReference/Welcome.html\" target=\"_blank\">Identity Store API Reference</a> and <a href=\"https://docs.aws.amazon.com/singlesignon/latest/userguide/disableuser.html\" target=\"_blank\">Disable user access</a> in the <a href=\"https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html\" target=\"_blank\">AWS IAM Identity Center User Guide</a>.</p>",
-          "categories": []
-        },
-        {
-          "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
-          "published": "2026-12-18T04:15:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/rds/oracle/\">Amazon Relational Database Service (Amazon RDS) for Oracle</a> now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2026 Release Update (RU) and includes the <a href=\"https://www.oracle.com/security-alerts/cspudec2026.html\" target=\"_blank\" rel=\"noopener noreferrer\">Oracle December Critical Security Patch Update (CSPU)</a>.</p> \n<p>The December 2026 MRP addresses CVE-2026-127506, CVE-2026-127507, and CVE-2026-127508, and is available as engine versions 19.0.0.0.ru-2026-10.mrp-2026-12.r1 for 19c and 26.0.0.0.ru-2026-10.mrp-2026-12.r1 for 26ai. For Oracle Database 21c, the fixes for CVE-2026-127506 and CVE-2026-127507 are available in engine version 21.0.0.0.ru-2026-10.rur-2026-10.r2. For details on these CVEs, see <a href=\"https://aws.amazon.com/security/security-bulletins/2026-225-aws/\">AWS security bulletin 2026-225-AWS</a>.</p> \n<p>Automatic minor version upgrade does not apply MRP engine versions. We recommend upgrading to the new engine versions, as they include the latest security updates for Oracle Database. You can apply these updates for new database instances, or upgrade existing instances from the Amazon RDS Management Console, or by using the AWS SDK or CLI. To learn more about Oracle MRPs supported on Amazon RDS for each engine version, see the <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/OracleReleaseNotes/Welcome.html\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon RDS for Oracle Release notes</a>.</p>",
-          "categories": [
-            "general:products/amazon-rds-for-oracle,marketing:marchitecture/databases"
-          ]
-        },
-        {
-          "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
-          "published": "2026-12-17T22:56:00+00:00",
-          "summary": "<p>AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS testing, a Glue Iceberg materialized view ran a representative analytics suite more than 9x faster than querying the underlying tables directly. Data teams that once stitched pipeline stages together with orchestration code and full table rebuilds can now define each stage, from raw to cleaned to served, as a governed materialized view that stays incrementally current.<br> With Iceberg materialized views, you declare what each table in your pipeline should contain, and the service handles the dependencies, refresh and compute. Incremental refresh now covers projections, filters and inner joins, not only aggregations. Each stage refreshes by merging only the rows that changed, so the cost of keeping your pipeline current tracks the size of the change, not the size of your data.</p> \n<p><br> You can also build materialized views on tables governed by AWS Lake Formation. The materialized view contains only the rows and columns its creator is allowed to read, and you can add access policies on the materialized view itself to control who reads it. To change a materialized view, restate its definition in place with CREATE OR REPLACE MATERIALIZED VIEW, without dropping it or interrupting readers. If you use Spark Declarative Pipelines, you can route its materialized views to Iceberg materialized views so they refresh incrementally with the same pipeline code.</p> \n<p><br> Iceberg materialized views are available in AWS Glue 6.1 and Amazon EMR 8.2 in all regions where these versions are supported. To get started, see <a href=\"https://docs.aws.amazon.com/glue/latest/dg/materialized-views.html\">Using materialized views with AWS Glue</a>&nbsp;and <a href=\"https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-spark-materialized-views.html\">Using materialized views with Amazon EMR</a>.</p> \n<p>&nbsp;</p>",
-          "categories": [
-            "general:products/aws-glue,general:products/amazon-emr"
-          ]
-        },
-        {
-          "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
-          "published": "2026-12-17T22:00:00+00:00",
-          "summary": "<p>AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times as you need. This gives you the flexibility to align your stacks with new naming conventions, team structures, and business priorities as your organization evolves.</p> \n<p>A stack alias adds a new name to an existing stack, and you can use it in place of the stack name in any CloudFormation operation except stack creation. Previously, renaming a stack meant recreating it, which can trigger replacement of stateful resources such as databases. With stack alias, your resources, templates, and deployment history stay unchanged, because an alias only changes how you refer to a stack. Both names keep working, so you can move your scripts, pipelines, and tools over gradually and seamlessly. Common use cases include adopting new naming conventions and aligning stack names after company mergers and reorganizations.</p> \n<p>Stack alias is available today at no additional cost in all AWS Regions where CloudFormation is available. To learn more, see <a href=\"https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stack-aliases.html\" target=\"_blank\" rel=\"noopener noreferrer\">Stack alias</a> in the AWS CloudFormation User Guide and read <a href=\"https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS CloudFormation now supports stack aliases to rename stacks without recreating them</a> on the AWS DevOps Blog for a detailed walkthrough.</p>",
-          "categories": [
-            "general:products/aws-cloudformation,marketing:marchitecture/management-and-governance"
-          ]
-        },
-        {
-          "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
-          "published": "2026-12-17T21:10:00+00:00",
-          "summary": "<p>Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supported for agent-initiated outbound calling workflows in Amazon Connect. This expansion addresses two key challenges faced by contact centers: agents having to recognize and handle voicemail manually, and agents missing or only partially hearing customer voicemail greetings when legal whisper flows are configured.</p> \n<p>With AMD enabled, contact centers can configure outbound whisper flows to handle voicemail detection in multiple ways tailored to their needs. When a call reaches voicemail, administrators can choose to hang up automatically, leave a pre-recorded message that begins after the customer’s greeting finishes, or schedule a follow-up callback, ensuring agents remain focused on live customer interactions. Additionally, agents can receive a short whisper notification such as “Voicemail detected,” so they know why the flow ended the call.</p> \n<p>To learn more about configuring Answering Machine Detection for your outbound calling workflows, see the Answering Machine Detection documentation (https://docs.aws.amazon.com/connect/latest/adminguide/outbound-call-amd.html) or visit the Amazon Connect customer page (https://aws.amazon.com/products/connect/customer).</p>",
-          "categories": [
-            "marketing:marchitecture/contact-center,general:products/amazon-connect"
-          ]
-        },
-        {
-          "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
-          "published": "2026-12-17T18:00:00+00:00",
-          "summary": "<p>Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view traces and flow logs alongside transcripts, evaluations, and conversational insights in the Connect UI, extending the existing voice experience to chat contacts. Each trace shows which AI agents handled a conversation, their reasoning, the tools they invoked, and any errors. For example, if an AI agent fails to resolve a customer request, a manager can review the step-by-step trace to see whether the issue started before the conversation reached the AI agent, or whether the agent reasoned incorrectly, called a tool with bad parameters, or timed out.</p> \n<p>This feature is available in all AWS Regions where Amazon Connect Customer AI Agents are supported. To learn more, visit our <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/ai-agent-traces.html\">documentation</a> and our <a href=\"https://aws.amazon.com/products/connect/customer/ai-agents/\">webpage</a>. For Amazon Connect Customer pricing, visit our <a href=\"https://aws.amazon.com/products/connect/customer/pricing/?trk=758059ab-77e5-44fc-8a4a-1be845ee42b9&amp;sc_channel=ps&amp;ef_id=Cj0KCQiA-8XXBhDaARIsADnEOrC6AcGdc359ptTkUc4LUTvbjzEeQ5z7gYhB7FnoadVenwtyW0c3VoAaApRdEALw_wcB:G:s&amp;gclid=Cj0KCQiA-8XXBhDaARIsADnEOrC6AcGdc359ptTkUc4LUTvbjzEeQ5z7gYhB7FnoadVenwtyW0c3VoAaApRdEALw_wcB\">pricing</a> page.</p>",
-          "categories": [
-            "marketing:marchitecture/contact-center,general:products/amazon-connect"
-          ]
-        },
-        {
-          "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
-          "published": "2026-12-17T18:00:00+00:00",
-          "summary": "<p>Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow.</p> \n<p>You can create Amazon MWAA Provisioned environments in AWS GovCloud (US) using the AWS Management Console, AWS CLI, AWS SDKs, and AWS CloudFormation.</p> \n<p>To learn more, see the <a href=\"https://aws.amazon.com/managed-workflows-for-apache-airflow/faqs/#Availability\">Regions FAQ</a>, the <a href=\"https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-mwaa.html\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon MWAA in AWS GovCloud (US)</a>, and the <a href=\"https://docs.aws.amazon.com/mwaa/\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon MWAA documentation</a>.</p>",
-          "categories": [
-            "general:products/aws-govcloud-us,general:products/amazon-mwaa"
-          ]
-        },
-        {
-          "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
-          "published": "2026-12-17T18:00:00+00:00",
-          "summary": "<p>Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint.</p> \n<p>Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe storage for vSAN, giving you a new VMware Cloud Foundation (VCF) 9.x cluster option for storage-heavy environments that need more capacity per host.&nbsp;Compared with i7i instances, i7ie can lower your cost per GB of instance storage by up to 45%. You can deploy i7ie.metal-24xl hosts with VCF 9.0.x or 9.1.x through the Amazon EVS console or the Amazon EVS Deployment Orchestrator (EDO).</p> \n<p>The Amazon EVS Sizer analyzes an RVTools export of your current VMware estate and calculates host and storage options on Amazon EVS. You can run it as a standalone tool, or you can ask your AI agent for solution options using the Amazon EVS Agent Skill. We're also inviting partners to use the Amazon EVS Sizer as the calculation engine for their own sizing and migration planning tools.</p> \n<p>To get started, download the latest release from the Solutions for Amazon EVS <a href=\"https://github.com/aws/solutions-for-amazon-evs\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository</a>. You can also point your AI agent to the repository to work with the Amazon EVS Sizer and other published tools such as EDO. Support for i7ie.metal-24xl is available in all AWS Regions where both Amazon EVS and Amazon EC2 i7ie instances are offered. To learn more, visit the <a href=\"https://aws.amazon.com/evs/\">Amazon EVS product detail page</a> and <a href=\"https://docs.aws.amazon.com/evs/latest/userguide/what-is-evs.html\" target=\"_blank\" rel=\"noopener noreferrer\">user guide</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/migration,general:products/amazon-ec2"
-          ]
-        },
-        {
-          "title": "Amazon CloudWatch now supports AWS Config configuration items",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
-          "published": "2026-12-17T18:00:00+00:00",
-          "summary": "<p><a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html\" target=\"_blank\">Amazon CloudWatch</a> now supports ingestion of <a href=\"https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html\" target=\"_blank\">AWS Config</a> configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and <a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-omni.html\" target=\"_blank\">Amazon CloudWatch Omni</a>. AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured.</p>\n<p>AWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni, Logs Insights, or set up alarms on specific changes, such as an opened security group rule. In CloudWatch Omni, CIs sit alongside your logs, metrics, and traces, so you can ask the Omni agent what changed before an incident started. Central security teams can use CloudWatch telemetry enablement rules to consistently collect CIs and centralization rules to aggregate data across their AWS Organization into a single account and region.</p>\n<p>Delivery of AWS Config CIs to CloudWatch Logs is available in all AWS commercial Regions except Middle East (Bahrain). Delivery works with customer managed configuration recorders, and CIs are charged at standard CloudWatch Logs vended log rates.</p>\n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/config/latest/developerguide/monitoring-vended-logs.html\" target=\"_blank\">Delivering configuration items to Amazon CloudWatch Logs</a> in the AWS Config Developer Guide and <a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/telemetry-config-rules.html\" target=\"_blank\">Telemetry enablement rules</a> in the Amazon CloudWatch User Guide. For pricing, see the <a href=\"https://aws.amazon.com/cloudwatch/pricing/\">Amazon CloudWatch pricing page</a>.</p>",
-          "categories": [
-            "general:products/amazon-cloudwatch-logs,general:products/aws-config,general:products/amazon-cloudwatch"
-          ]
-        },
-        {
-          "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
-          "published": "2026-12-17T17:00:00+00:00",
-          "summary": "<p>Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security, auditing, or cost analysis.</p> \n<p>Field selection for S3 server access logs through Amazon CloudWatch is rolling out to all AWS Regions over the next few weeks. To learn more, visit the server access logging section of the <a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/sal-cw-enabling.html\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon S3 User Guide</a>.</p>",
-          "categories": [
-            "general:products/amazon-s3,marketing:marchitecture/storage"
-          ]
-        },
-        {
-          "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
-          "published": "2026-12-17T17:00:00+00:00",
-          "summary": "<p>Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the amount of usage AWS lets you accrue in a billing month before it verifies your card. AWS sets it based on your account history, payment history, and seller of record (the AWS entity that bills you). You can track your usage against it at any time.</p> \n<p>With Payment Threshold, you can spot unusual spending spikes early, whether from legitimate workload growth, a large migration, or potential unauthorized activity, and take action before they become a billing surprise. When your usage reaches your Payment Threshold, AWS notifies you by email, and your threshold status appears on the AWS Payments page. After a few days, AWS confirms the availability of funds by placing a temporary authorization hold on your card for the Payment Threshold amount. For example, if your Payment Threshold is $100, AWS places a $100 hold. This hold is not a charge, and AWS releases it as soon as verification is complete, typically within a few minutes. The hold temporarily reduces the amount of money available for purchases on your card. After AWS releases it, your bank may take a few days to make the funds available again.</p> \n<p>If verification fails repeatedly, AWS restricts launching new resources, increasing usage, and linking new accounts until you update your payment method.</p> \n<p>To check your account's eligibility and learn more, see&nbsp;<a href=\"https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/payment-threshold.html\">Payment Threshold</a>.</p>",
-          "categories": [
-            "general:products/new-service,marketing:marchitecture/management-tools"
-          ]
-        },
-        {
-          "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
-          "published": "2026-12-17T17:00:00+00:00",
-          "summary": "<p>Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easier to keep your database clusters up to date. As demand changes, you can add database clusters to increase capacity or consolidate database clusters to reduce costs.</p> \n<p>For applications that partition data across database clusters, database cluster groups provide a serverless routing layer with a single routing endpoint that directs each query to the database holding the data, reducing custom routing logic. The routing layer supports schema-based, hash, modulo, prefix and column function-based routing to support your existing partitioning strategy. With managed data movement, you can move tables or databases between clusters to balance demand while the source cluster continues serving traffic, and applications using the routing endpoint access the data in its new location without changing how existing applications work. You continue to access, configure, and tune each database using familiar open source tools and existing application connections.&nbsp;To learn more about database cluster groups capabilities and architecture, you can refer to our blog <a href=\"https://aws.amazon.com/blogs/database/database-cluster-groups-for-amazon-aurora-is-now-available-in-preview/\" target=\"_blank\" rel=\"noopener noreferrer\">here</a>.</p> \n<p>Database cluster groups are available in preview for Aurora PostgreSQL version 19.0 in the Amazon RDS Database Preview Environment in the US East (Ohio) Region. Database cluster groups are also <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/\" target=\"_blank\" rel=\"noopener noreferrer\">available in preview for Aurora MySQL</a>. There is no additional charge for database cluster groups during preview, and enrolled database clusters continue to be billed at standard Aurora rates.</p> \n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups.html\" target=\"_blank\" rel=\"noopener noreferrer\">database cluster groups for Aurora</a>. Get started with database cluster groups using the Amazon <a href=\"https://console.aws.amazon.com/rds/\" target=\"_blank\" rel=\"noopener noreferrer\">RDS console</a>, AWS CLI, or AWS SDK.</p>",
-          "categories": [
-            "marketing:marchitecture/databases,general:products/amazon-rds,general:products/amazon-aurora"
-          ]
-        },
-        {
-          "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
-          "published": "2026-12-17T17:00:00+00:00",
-          "summary": "<p>AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control which services and Regions appear in the AWS Management Console for authorized users in their account. This makes it easier for users to identify the account they are working in and find the resources available to them.</p> \n<p>You can configure the account color, Visible services, and Visible Regions settings in the AWS Management Console under Unified Settings, on the Account settings tab. You can also manage them programmatically with the AWS Command Line Interface (AWS CLI), the AWS SDKs, or AWS CloudFormation.</p> \n<p>UXC is available at no additional charge. To learn more, see the <a href=\"https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/uxc.html\">AWS User Experience Customization documentation</a>, the <a href=\"https://docs.aws.amazon.com/awsconsolehelpdocs/latest/APIReference/Welcome.html\">API Reference</a>, and the <a href=\"https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-console.html\">AWS Management Console section of the AWS GovCloud (US) User Guide</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/management-and-administration,marketing:marchitecture/management-tools,general:products/aws-management-console,general:products/aws-govcloud-us,marketing:marchitecture/management-and-governance"
-          ]
         }
       ]
     },
@@ -454,131 +450,131 @@
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
         {
-          "title": "AWS Continuum for Penetration Testing を支える新しいアーキテクチャの仕組み",
-          "link": "https://aws.amazon.com/jp/blogs/news/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
-          "published": "2026-12-22T23:22:37+00:00",
-          "summary": "本記事では、AWS Continuum for Penetration Testing を支える新しいアーキテクチャの仕組みと、その効果の測定方法を紹介します。新しいアーキテクチャでは、脆弱性クラスごとに作業を分割する代わりに、エージェントがアプリケーションに基づいて脅威仮説を立てます。ラウンドごとに得た知見を次のラウンドに反映し、検出結果の候補は報告前に検証します。社内ベンチマークでは、同じモデルを使い、ソースコードを提供せずに比較したところ、既知の脆弱性の検出率は以前のアーキテクチャで 54%、新しいアーキテクチャで 70% でした。新しいアーキテクチャにソースコードを提供した場合は 81% でした。",
+          "title": "Amazon Redshift のメタデータ検出機能を発表: AWS Context で AI エージェントによるデータの検索とクエリを支援",
+          "link": "https://aws.amazon.com/jp/blogs/news/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
+          "published": "2026-12-24T02:22:25+00:00",
+          "summary": "Amazon Redshift で自動検出を有効にすると、メタデータが AWS Glue Data Catalog に自動で発行されるようになりました。AWS Context はこのメタデータとビジネス上の定義を使い、AI エージェントが正しいテーブルを見つけて、既存の権限の範囲内でクエリできるようにします。本記事では、BIRD ベンチマークを使い、1 つのビジネス上の定義でエージェントの回答が正しくなる様子を紹介します。",
+          "categories": [
+            "Advanced (300)",
+            "Amazon Redshift",
+            "Announcements",
+            "AWS Glue"
+          ]
+        },
+        {
+          "title": "CloudHSM から AWS KMS へ非対称キーを移行する方法",
+          "link": "https://aws.amazon.com/jp/blogs/news/how-to-migrate-asymmetric-keys-from-cloudhsm-to-aws-kms/",
+          "published": "2026-12-23T23:21:03+00:00",
+          "summary": "2023 年 6 月、AWS は AWS Key Management Service (AWS KMS) に、RSA や楕円曲線暗号 (ECC) のプライベートキーなどの非対称キーマテリアルをインポートする機能を追加しました。本記事では、CloudHSM CLI を使用して、署名用の ECC プライベートキーを AWS CloudHSM から AWS KMS に移行する方法を紹介します。キーマテリアルのない KMS キーの作成、ラッピング用パブリックキーとインポートトークンのダウンロード、CloudHSM 内でのプライベートキーのラップ、AWS KMS へのインポート、署名によるテストまでの手順を、コマンド例とともに解説します。",
+          "categories": [
+            "Advanced (300)",
+            "AWS CloudHSM",
+            "AWS Key Management Service",
+            "Security, Identity, & Compliance",
+            "Technical How-to",
+            "AWS KMS",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "AI が生成する数学の証明を自動推論で検証してハルシネーションを防止",
+          "link": "https://aws.amazon.com/jp/blogs/news/mathematical-proof-powered-by-ai-and-no-hallucinations/",
+          "published": "2026-12-23T23:02:04+00:00",
+          "summary": "本記事では、AI エージェントが生成した数学の証明を証明支援系 Isabelle で自動検証し、ハルシネーションを防ぐ手法を紹介します。AutoCorrode 検証スイートで公開されている I/Q、I/R、Isabelle Assistant を使うと、AI エージェントを Isabelle に接続し、証明の生成と検証を交互に進められます。Claude が形式化した例として、2 の平方根が無理数であることの証明、連続する N 個の合成数の存在証明、正弦関数の定積分の計算を取り上げ、人間と AI が協働する新しい数学の取り組み方を解説します。",
+          "categories": [
+            "Expert (400)",
+            "Security, Identity, & Compliance",
+            "Technical How-to",
+            "automated reasoning",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "グローブライド株式会社：Working Backwards と Kiro で 2 日間で形にした釣り人向けアプリ「魚pay」",
+          "link": "https://aws.amazon.com/jp/blogs/news/globeride-uopay-uo-tech-devcraft-working-backwards-kiro/",
+          "published": "2026-12-23T11:32:03+00:00",
+          "summary": "はじめに グローブライド株式会社（以下、同社）は、東京都東久留米市に本社を置くスポーツ用品メーカーです。釣具ブ […]",
           "categories": [
             "Artificial Intelligence",
-            "Generative AI",
-            "Security, Identity, & Compliance",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "188 のサービスを対象とする 2026 年秋の SOC 1、2、3 レポートの提供を開始",
-          "link": "https://aws.amazon.com/jp/blogs/news/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
-          "published": "2026-12-22T23:22:16+00:00",
-          "summary": "AWS は、2026 年秋の System and Organization Controls (SOC) 1、2、3 レポートの提供を開始しました。これらのレポートは、2025 年 10 月 1 日～2026 年 9 月 30 日の 12 か月間にわたって 188 のサービスを対象としており、1 年間を通じた保証をお客様に提供します。お客様は、AWS のコンプライアンスレポートにオンデマンドでアクセスできるセルフサービスポータルである AWS Artifact からレポートをダウンロードできます。SOC 3 レポートは一般にも公開されています。本記事では、レポートの対象範囲と入手方法を紹介します。",
-          "categories": [
-            "Announcements",
-            "Foundational (100)",
-            "Security, Identity, & Compliance",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "1 回のサインインで Kiro から複数の MCP サーバーにアクセスする",
-          "link": "https://aws.amazon.com/jp/blogs/news/one-sign-in-mcp-servers/",
-          "published": "2026-12-22T09:47:19+00:00",
-          "summary": "Kiro のエンタープライズ管理認可 (EMA) を使うと、職場のアカウントで 1 回サインインするだけで、サポートされている複数の MCP サーバーにアクセスできます。Kiro が ID プロバイダーから MCP サーバーごとのグラントとアクセストークンを取得し、アクセスは組織のポリシーに従います。Kiro IDE と Kiro CLI でのサインイン手順も紹介します。",
-          "categories": [
-            "Developer Tools",
+            "AWS Amplify",
+            "Events",
             "Kiro"
           ]
         },
         {
-          "title": "日立、AI-DLC を本番のデリバリーへ：組織と制度の両輪で、「AI 駆動開発」現場展開を後押し",
-          "link": "https://aws.amazon.com/jp/blogs/news/ai-dlc-hitachi-delivery-champion-202612/",
-          "published": "2026-12-22T04:40:53+00:00",
-          "summary": "株式会社日立製作所（以下、日立）は、AWS が提唱する AI 駆動開発の方法論 AI-DLC を、お客様の案件のデリバリーに使い始めています。お客様ごとに異なる環境や要件への AI-DLC の適用を支える組織を整え、現場で実践し広げる人を認定する AI-DLC チャンピオン制度も始めます。本記事では、2026 年 6 月 18 日に公開した日立グループ合同「AI-DLC Unicorn Gym」開催レポートからの半年の歩み、組織と制度の考え方、AI 駆動開発を組織に広げたいほかの企業が参考にできる点を紹介します。あわせて、日立の鈴木 肇 氏と AWS の清水 崇之の対談をお届けします。",
+          "title": "株式会社フーディソン様の AI BPR 事例：生鮮流通の属人業務を現場から変え、全社の業務改善に広げる",
+          "link": "https://aws.amazon.com/jp/blogs/news/genai-case-study-foodison/",
+          "published": "2026-12-23T08:24:46+00:00",
+          "summary": "生鮮流通のプラットフォームを運営するフーディソン様は、水産業の担い手不足と、熟練者の暗黙知に頼る業務という課題に、AWS が提供する業務変革のプログラム AI BPR で取り組んでいます。経営層が加わる AI 推進室を立ち上げて全社の業務改善の進め方に取り入れ、出荷の生産性入力では毎日の転記を週 1 回の確認に減らしました。",
           "categories": [
             "Artificial Intelligence",
-            "Customer Enablement",
-            "Developer Tools",
+            "Customer Solutions",
             "General",
-            "CSM"
+            "Generative AI"
           ]
         },
         {
-          "title": "CloudWatch Database Insights で Amazon RDS for Db2 をモニタリングする",
-          "link": "https://aws.amazon.com/jp/blogs/news/monitor-amazon-rds-for-db2-with-cloudwatch-database-insights/",
-          "published": "2026-12-22T03:20:11+00:00",
-          "summary": "Amazon CloudWatch Database Insights が Amazon RDS for Db2 をサポートしました。Lambda 関数やカスタムダッシュボードを自前で構築しなくても、データベース負荷、上位 SQL、待機イベント、Db2 メトリクス、スロークエリログを 1 つのコンソールで確認できます。本記事では、インスタンスと各データベースで Database Insights を有効にする手順を紹介します。",
+          "title": "re:Invent 2026 に向けた AWS Transform continuous modernization の新機能",
+          "link": "https://aws.amazon.com/jp/blogs/news/whats-new-in-aws-transform-continuous-modernization-for-reinvent-2026/",
+          "published": "2026-12-23T07:13:34+00:00",
+          "summary": "AWS Transform の continuous modernization に、re:Invent 2026 に向けた新機能が加わりました。OAuth 接続による数ステップのセットアップ、AWS Health の計画されたライフサイクルイベントとの統合、同じ問題を 1 つにまとめる検出結果のグループ化、リポジトリごとに 1 つのプルリクエストでの修復を紹介します。独自スキルの実行、スキルの自動生成、チャットでの質問と操作にも対応しました。",
+          "categories": [
+            "AWS Transform"
+          ]
+        },
+        {
+          "title": "ミライト・ワンの AI 駆動開発人材育成プロジェクト「AI トップガン」、100 名が Kiro で 5 か月間チーム開発に取り組んだ記録",
+          "link": "https://aws.amazon.com/jp/blogs/news/mirait-one-kiro-case-study/",
+          "published": "2026-12-23T06:02:37+00:00",
+          "summary": "株式会社ミライト・ワンは、AI 駆動開発の担い手を育てる「AI トップガン」育成プロジェクトに 5 か月間取り組みました。エンジニア 100 名が Kiro を使い、26 のチームに分かれてシステムを作りました。この記事では、プログラムの組み立て方、チームが作ったもの、チームで AI を使う中で見えてきた課題を紹介します。AI 駆動開発を開発組織全体に広げたいと考えている方に向けた記事です。",
+          "categories": [
+            "AWS Training and Certification",
+            "Culture and Training",
+            "Generative AI",
+            "Kiro",
+            "Case Study",
+            "technical training"
+          ]
+        },
+        {
+          "title": "NHI と AWS Ops Agent の Networking specialist でネットワークフォレンジックを自動化する",
+          "link": "https://aws.amazon.com/jp/blogs/news/automate-network-forensics-with-nhi-and-aws-ops-agent-networking-specialist/",
+          "published": "2026-12-23T04:54:28+00:00",
+          "summary": "本記事は 2026 年 12 月 14 日に公開された Automate network forensics […]",
           "categories": [
             "Amazon CloudWatch",
-            "Foundational (100)",
-            "RDS for Db2",
-            "Technical How-to"
+            "Amazon EC2",
+            "Auto Scaling",
+            "AWS Systems Manager",
+            "Management Tools",
+            "Amazon EC2 Auto Scaling"
           ]
         },
         {
-          "title": "Amazon Bedrock Managed Knowledge Base と従来の Amazon Bedrock Knowledge Bases の日本語検索精度比較",
-          "link": "https://aws.amazon.com/jp/blogs/news/managed-kb-vs-customer-managed-kb-ja-corpus/",
-          "published": "2026-12-22T02:53:23+00:00",
-          "summary": "Amazon Bedrock Managed Knowledge Base (以下、Managed KB) は、2026 年 6 月 17 日に Amazon Bedrock Knowledge Bases の新しい選択肢として発表されました。Managed KB では、文書の取り込み、ストレージ、インデックス作成、検索基盤を Amazon Bedrock が管理します。従来の構成 (以下、Customer-managed KB) のように、Amazon OpenSearch Serverless などのベクトルストアとインデックスを利用者が用意する必要はありません。 Managed KB では、ベクトルストアの構築や容量管理が不要で、有効な選択肢になりえます。一方、日本語検索では次の疑問が残ります。 Analyzer を利用者が指定できない Managed KB は、kuromoji を明示的に設定した Customer-managed KB と比べて、日本語検索の品質にどのくらい違いがあるのか。 確認した範囲では、Managed KB と kuromoji 構成を同じ日本語コーパス、同じ numberOfResults、数千問規模で比較した公開データは見つかりませんでした。 そこで本記事では、日本語の公開 FAQ データセットを使い、検索部分だけを比較します。条件をそろえるため、両構成とも Retrieve API を使用しました。これは Managed KB のマネジメントコンソールにおける「Standard retrieval only」に相当します。Agentic Retrieval は使用していません。回答生成モデルの品質は評価対象に含めません。",
+          "title": "数か月ではなく数日でエージェントを構築: Warner Bros. Discovery の AWS 上のエージェント型フレームワークを支える再利用可能でスケーラブルなアーキテクチャ",
+          "link": "https://aws.amazon.com/jp/blogs/news/agents-in-days-not-months-the-reusable-and-scalable-architecture-behind-warner-bros-discoverys-agentic-framework-on-aws/",
+          "published": "2026-12-23T03:03:56+00:00",
+          "summary": "Warner Bros. Discovery（WBD）は、最初の 2 つの AI エージェントで得た知見を基に、後続のエージェントを数日で構築できるレイヤー型アーキテクチャを Amazon Bedrock AgentCore 上に構築しました。共有 ADK がアイデンティティ、メモリ、可観測性、ガードレール、MCP を提供し、領域チームはローコードでエージェントを組み立てられます。中央の Enterprise Context Layer は Amazon Neptune、Amazon OpenSearch Service、Amazon DynamoDB を活用し、すべての領域に統制された共通のビジネス理解を提供します。本記事では、そのアーキテクチャとガバナンスの仕組みを解説します。",
           "categories": [
+            "Amazon Bedrock AgentCore",
+            "Amazon Bedrock Agents",
+            "Amazon Bedrock Guardrails",
             "Amazon Bedrock Knowledge Bases",
-            "Amazon OpenSearch Service",
-            "Amazon Titan"
+            "SAP on AWS",
+            "#saponaws"
           ]
         },
         {
-          "title": "AWS WAF コンソールの新しいルール管理エクスペリエンス: ルールの確認・編集・並べ替えを効率化",
-          "link": "https://aws.amazon.com/jp/blogs/news/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
-          "published": "2026-12-21T23:44:06+00:00",
-          "summary": "本記事では、AWS WAF コンソールでオプトインして利用できる新しいルール管理エクスペリエンスを紹介します。フルページのルールテーブルには、保護パック (ウェブ ACL) のルールがデフォルトで評価順に表示されます。各ルールの優先度、アクション、WCU 使用量に加え、保護パックのデフォルトアクションと WCU の合計使用量もひと目で確認できます。ルールの並べ替えや一括削除、JSON エディタ、読み取り専用の詳細ページの使い方とともに、ルールの評価順序や変更管理で押さえておきたい原則も解説します。変更はコンソールのみで、AWS WAF API と既存のルールは変わりません。このエクスペリエンスは、商用の AWS リージョンと AWS GovCloud (米国) リージョンで追加料金なしで利用できます。",
+          "title": "100 日で価値を創出: Warner Bros. Discovery が AWS 上の AI エージェントで調達・財務のエラー処理を変革",
+          "link": "https://aws.amazon.com/jp/blogs/news/100-days-to-value-how-warner-bros-discovery-put-ai-agents-to-work-on-procurement-and-finance-errors-on-aws/",
+          "published": "2026-12-23T03:03:42+00:00",
+          "summary": "Warner Bros. Discovery（WBD）は 100 日間のチャレンジで、調達の請求書エラー処理と財務の SAP AIF エラー処理を担う 2 つの AI エージェントを Amazon Bedrock AgentCore 上で本番稼働させました。両エージェントは検知・診断・計画・人による承認・実行・検証と学習という共通のクローズドループに従います。請求書エラー処理エージェントは 563 件の請求書を処理し、推奨内容の 95% が承認されています。本記事では、両ユースケースの課題と成果、そして全社展開に向けた教訓を紹介します。",
           "categories": [
-            "AWS Firewall Manager",
-            "AWS Management Console",
-            "AWS WAF",
-            "Launch",
-            "Security, Identity, & Compliance",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "実行されるバイトを信頼する: LLM と自動推論でマシンコードレベルの形式的検証を自動化",
-          "link": "https://aws.amazon.com/jp/blogs/news/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level/",
-          "published": "2026-12-21T23:27:39+00:00",
-          "summary": "本記事では、LLM を活用してマシンコードレベルの形式的検証を自動化した取り組みを紹介します。対象は、ポスト量子暗号 ML-KEM の実装である mlkem-native と、署名規格 ML-DSA を実装した姉妹ライブラリの mldsa-native です。GCC と Clang でコンパイルした合計 11 個のバイナリについて、Claude Opus 5.5 が対話型定理証明器 HOL Light と s2n-bignum を使い、機能的に正しいことを証明しました。さらに、Claude に ML-KEM をアセンブリ言語の単一プログラムとして直接記述させ、関数間の最適化を施したうえで正しさを証明しました。この実装は、既に高度に最適化されたベースラインの約 1.2～1.6 倍の速度で動作します。証明の健全性に対する確信を高めるための手法も解説します。",
-          "categories": [
-            "Expert (400)",
-            "Security, Identity, & Compliance",
-            "Technical How-to",
-            "automated reasoning",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "Amazon Scholar が自動推論で 100 年近く前の幾何学の問題を解決",
-          "link": "https://aws.amazon.com/jp/blogs/news/amazon-scholar-solves-century-old-problem-with-automated-reasoning/",
-          "published": "2026-12-21T23:24:21+00:00",
-          "summary": "本記事では、Amazon Scholar でカーネギーメロン大学教授の Marijn Heule が、ベルリン工科大学の Manfred Scheucher 氏とともに、100 年近く前に提起された幾何学の「ハッピーエンド問題」の未解決ケースを解決した成果を紹介します。SAT ソルバーによる自動推論を用いて、平面上でどの 3 点も同一直線上にない 30 点があれば、そのうちの 6 点を頂点とし、残りの点を内部に含まない凸六角形が必ず存在することを証明した手法を解説します。あわせて、Heule が AWS の同僚と開発したストリーミング方式のインフラストラクチャも取り上げます。この方式により、元の求解時間に対する証明チェックのオーバーヘッドは、100%～200% から 10% 程度に削減されます。",
-          "categories": [
-            "Expert (400)",
-            "Security, Identity, & Compliance",
-            "Technical How-to",
-            "automated reasoning",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "Landing Zone Accelerator on AWS の Universal Configuration と LZA Compliance Workbook のご紹介",
-          "link": "https://aws.amazon.com/jp/blogs/news/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/",
-          "published": "2026-12-21T23:23:38+00:00",
-          "summary": "Landing Zone Accelerator on AWS (LZA) の最新サンプルセキュリティベースライン「Universal Configuration」と、AWS Artifact で利用可能な「LZA Compliance Workbook」を紹介します。LZA Compliance Workbook には、NIST 800-53 Rev5、ISO-27001、HIPAA など 27 のフレームワークに対する詳細なコントロールマッピングが含まれています。今回の更新では、ワークブックの最新版 (v1.4.0) を参照するとともに、新しい Controls Acceptance Testing Suite (CATS) を紹介しています。CATS を使用すると、セキュリティベースラインが実装されていることをオンデマンドで証明し、OSCAL などの形式でレポートを生成できます。",
-          "categories": [
-            "Announcements",
-            "Intermediate (200)",
-            "Public Sector",
-            "Security, Identity, & Compliance",
-            "AWS Shared Responsibility Model",
-            "compliance",
-            "ISO",
-            "NIST",
-            "Risk",
-            "Security Blog"
+            "Amazon Bedrock AgentCore",
+            "Amazon Bedrock Agents",
+            "Amazon Bedrock Knowledge Bases",
+            "SAP on AWS",
+            "#saponaws"
           ]
         }
       ]
