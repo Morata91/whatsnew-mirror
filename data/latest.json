@@ -1,9 +1,27 @@
 {
-  "generated_at": "2026-12-24T02:30:49.340800+00:00",
+  "generated_at": "2026-12-25T02:29:11.075322+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "items": [
+        {
+          "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+          "published": "2026-12-24T18:09:00+00:00",
+          "summary": "<p>Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances.<br> <br> M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even higher performance gains for specific workloads. M8a instances are up to 60% faster for GroovyJVM benchmark, and up to 39% faster for Cassandra benchmark compared to Amazon EC2 M7a instances. M8a instances are SAP-certified and offer 12 sizes including 2 bare metal sizes. This range of instance sizes allows customers to precisely match their workload requirements.<br> <br> M8a instances are built using the latest sixth generation <a href=\"https://aws.amazon.com/ec2/nitro/\" target=\"_blank\" rel=\"noopener noreferrer\"><u>AWS Nitro Cards</u></a> and ideal for applications that benefit from high performance and high throughput such as financial applications, gaming, rendering, application servers, simulation modeling, mid-size data stores, application development environments, and caching fleets.<br> <br> To get started, sign in to the AWS Management Console. Customers can purchase these instances via Savings Plans, On-Demand instances, and Spot instances. For more information visit the Amazon EC2 <a href=\"https://aws.amazon.com/ec2/instance-types/m8a\" target=\"_blank\" rel=\"noopener noreferrer\"><u>M8a instance page</u></a>.</p>",
+          "categories": [
+            "general:products/amazon-ec2,marketing:marchitecture/compute"
+          ]
+        },
+        {
+          "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+          "published": "2026-12-24T08:30:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/rds/sqlserver/\" target=\"_blank\">Amazon Relational Database Service (Amazon RDS) for SQL Server</a> now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for Microsoft SQL Server 2017 CU31+GDR <a href=\"https://support.microsoft.com/en-us/help/5132746\" target=\"_blank\">KB5132746</a> (RDS version 14.00.3570.2.v1), SQL Server 2019 CU32+GDR <a href=\"https://support.microsoft.com/en-us/help/5132745\" target=\"_blank\">KB5132745</a> (RDS version 15.00.4510.2.v1), SQL Server 2022 CU28 <a href=\"https://support.microsoft.com/en-us/help/5125472\" target=\"_blank\">KB5125472</a> (RDS version 16.00.4325.4.v1) and SQL Server 2025 CU11 <a href=\"https://support.microsoft.com/en-us/help/5129223\" target=\"_blank\">KB5129223</a> (RDS version 17.00.5065.9.v1). </p> \n<p>For additional information on the improvements and fixes included in these updates, see Microsoft documentation for KB5132746, KB5132745, KB5125472 and KB5129223. We recommend that you upgrade your Amazon RDS for SQL Server instances to apply these updates using Amazon RDS Management Console, or by using the AWS SDK or CLI. You can learn more about upgrading your database instance in the <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.SQLServer.html\" target=\"_blank\">Amazon RDS SQL Server User Guide for upgrading your RDS Microsoft SQL Server DB engine</a>.</p>",
+          "categories": [
+            "general:products/amazon-rds-for-sql-server,general:products/aws-govcloud-us,marketing:marchitecture/databases"
+          ]
+        },
         {
           "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
@@ -425,30 +443,81 @@
           "categories": [
             "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
           ]
-        },
-        {
-          "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "<p>Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use Anthropic's most capable Opus model while keeping inference and data within South Korea.</p>\n<p>Claude Opus 5.5 is better at coding, knowledge work, and long-running tasks, and is more cost efficient than earlier Opus models.</p>\n<p>To learn more, see the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.html\" target=\"_blank\">Opus 5.5 model card</a> and <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\" target=\"_blank\">Regional availability by models</a>. To get started with Claude models on Amazon Bedrock, visit the <a href=\"https://console.aws.amazon.com/bedrock/\" target=\"_blank\">Amazon Bedrock console</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
-          ]
-        },
-        {
-          "title": "Amazon WorkSpaces Personal now supports restore and rebuild from multiple snapshots",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-restore-rebuild-snapshots/",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "<p>Amazon WorkSpaces Personal now lets administrators choose from snapshots taken over the last 5 days when they restore or rebuild a WorkSpace. If a faulty update, application change, or configuration issue affects a WorkSpace, you can pick a point in time before the problem started and recover it yourself. This gives you more control over recovery and helps your users get back to work faster.</p>\n<p>WorkSpaces automatically takes a snapshot of each WorkSpace every 12 hours, and you can choose from 10 snapshots over last 5 days. The WorkSpaces console shows when each snapshot expires and whether it can be used to restore and rebuild, or to rebuild only. You can select a snapshot in the WorkSpaces console or by using the WorkSpaces API.</p>\n<p>This feature is available at no additional cost in all AWS Regions where Amazon WorkSpaces Personal is available.</p>\n<p>To learn more, see <a href=\"https://docs.aws.amazon.com/workspaces/latest/adminguide/rebuild-workspace.html\" target=\"_blank\">Rebuild a WorkSpace</a> and <a href=\"https://docs.aws.amazon.com/workspaces/latest/adminguide/restore-workspace.html\" target=\"_blank\">Restore a WorkSpace</a> in the Amazon WorkSpaces Administration Guide, or visit the <a href=\"https://aws.amazon.com/workspaces\">Amazon WorkSpaces product page</a>.</p>",
-          "categories": [
-            "general:products/amazon-workspaces"
-          ]
         }
       ]
     },
     "aws_blog": {
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
+        {
+          "title": "Strands Box の紹介: Dogwood を活用した AI エージェント向けサンドボックス",
+          "link": "https://aws.amazon.com/jp/blogs/news/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/",
+          "published": "2026-12-24T23:09:19+00:00",
+          "summary": "AI エージェントの自律性を活かしながら、危険なコマンドの実行や認証情報への意図しないアクセスをどう防ぐか。本記事では、AWS がデベロッパープレビューとしてリリースしたオープンソースのサンドボックス Strands Box を紹介します。OS レベルの分離と Dogwood で記述するきめ細かなポリシーを組み合わせ、過去のアクションも考慮してエージェントを制御する仕組みを、Slack への投稿回数を制限する例や設定方法とともに解説します。",
+          "categories": [
+            "Announcements",
+            "Security, Identity, & Compliance",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "Dogwood Local Engine の紹介: 時系列条件に基づくエージェントアクションのガバナンス",
+          "link": "https://aws.amazon.com/jp/blogs/news/introducing-the-dogwood-local-engine-temporal-governance-for-agent-actions/",
+          "published": "2026-12-24T23:08:05+00:00",
+          "summary": "Dogwood Local Engine は、AI エージェントのツール呼び出しを、過去のアクションの結果や順序、タイミングといった時系列条件に基づいて許可または拒否するオープンソースのエンジンです。本記事では、「直近 15 分以内にテストが成功し、それ以降に失敗したテスト実行がない場合に限り git push を許可する」といったポリシーの例を使って、ハーネスとの統合、並行リクエストのクラッシュセーフな評価、動的なポリシー更新の仕組みを解説します。評価時間を抑えるスキーマとポリシーの設計のポイントも紹介します。",
+          "categories": [
+            "Open Source",
+            "Security, Identity, & Compliance",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "Amazon Bedrock AgentCore で自然言語から Dogwood ポリシーを作成",
+          "link": "https://aws.amazon.com/jp/blogs/news/authoring-dogwood-policies-from-natural-language-in-amazon-bedrock-agentcore/",
+          "published": "2026-12-24T23:06:09+00:00",
+          "summary": "本記事では、自然言語で書かれたポリシードキュメントを Dogwood ポリシーに変換する、Amazon Bedrock AgentCore の AgentCore policy が提供する Policy Authoring を紹介します。リテール銀行のカスタマーサービスエージェントを例に、ツールの引数に対する制約、必須の事前ステップ、累計上限、レート制限、自由形式テキストに対する Amazon Bedrock Guardrails チェックといった変換例を解説します。さらに、AI エージェントのポリシーを正しく変換するための書き方のベストプラクティス、適用できないルールの見分け方、分解から検証までの仕組みも説明します。",
+          "categories": [
+            "Amazon Bedrock AgentCore",
+            "Foundational (100)",
+            "Security, Identity, & Compliance",
+            "Technical How-to",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "Amazon Bedrock AgentCore の時系列ポリシーによる AI エージェントの保護",
+          "link": "https://aws.amazon.com/jp/blogs/news/securing-ai-agents-with-temporal-policies-in-amazon-bedrock-agentcore/",
+          "published": "2026-12-24T23:05:02+00:00",
+          "summary": "本記事では、Amazon Bedrock AgentCore の時系列ポリシーで AI エージェントを保護する方法を紹介します。時系列ポリシーは、エージェントの行動履歴 (トラジェクトリ) をセッション単位で参照し、現在のリクエストを評価するステートフルな認可ルールです。エージェント自身のコードの外側にある AgentCore Gateway の境界で実行されるため、エージェントはこのポリシーを回避できません。架空のプライベートバンキングのポートフォリオエージェントを例に、ワークフローの順序付け、データの鮮度、累計予算の上限、人間の承認など、7 つのポリシーパターンを解説します。",
+          "categories": [
+            "Amazon Bedrock AgentCore",
+            "Foundational (100)",
+            "Security, Identity, & Compliance",
+            "Technical How-to",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "Dogwood の紹介: AI エージェントの実行時検証",
+          "link": "https://aws.amazon.com/jp/blogs/news/introducing-dogwood-runtime-verification-for-ai-agents/",
+          "published": "2026-12-24T23:04:03+00:00",
+          "summary": "AWS は、AI エージェントとそのツール向けに設計されたオープンソースのガバナンス言語 Dogwood をリリースしました。Dogwood は既存の Cedar ポリシーと互換性があります。過去のイベント履歴を参照する時系列条件によって、ツール呼び出しの順序、事前承認、レート制限などのルールを表現し、エージェントの動作を実行時に検証できます。本記事では、株式取引エージェントの例を通じて時系列ポリシーの記述方法を示し、基盤となる時相論理、AgentCore Policy でのサポート、今後の展望を紹介します。",
+          "categories": [
+            "Open Source",
+            "Security, Identity, & Compliance",
+            "Security Blog"
+          ]
+        },
+        {
+          "title": "【寄稿】展示会まで約 2 か月、PM が頼ったのは「伴走」だった：AWS の実案件の経験が浅い 2 名と Kiro で PoC を仕上げるまで",
+          "link": "https://aws.amazon.com/jp/blogs/news/ntt-technocross-kiro-poc-in-two-months/",
+          "published": "2026-12-24T03:27:43+00:00",
+          "summary": "展示会まで約 2 か月、チームには AWS の実案件とプログラム開発の経験が浅い中途入社の 2 名がいました。NTTテクノクロスは、Kiro と社内の有識者の伴走で 2 名に開発を引き継ぎ、LLM の利用料を見える化する PoC を期日どおりに仕上げました。PM が下した 5 つの判断と、設計書から AI-DLC で作り直した再現性の検証、チームで Kiro を使う中で分かった課題を紹介します。",
+          "categories": [
+            "Developer Tools",
+            "Kiro"
+          ]
+        },
         {
           "title": "Amazon Redshift のメタデータ検出機能を発表: AWS Context で AI エージェントによるデータの検索とクエリを支援",
           "link": "https://aws.amazon.com/jp/blogs/news/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
@@ -490,91 +559,18 @@
           ]
         },
         {
-          "title": "グローブライド株式会社：Working Backwards と Kiro で 2 日間で形にした釣り人向けアプリ「魚pay」",
-          "link": "https://aws.amazon.com/jp/blogs/news/globeride-uopay-uo-tech-devcraft-working-backwards-kiro/",
-          "published": "2026-12-23T11:32:03+00:00",
-          "summary": "はじめに グローブライド株式会社（以下、同社）は、東京都東久留米市に本社を置くスポーツ用品メーカーです。釣具ブ […]",
+          "title": "【開催終了】AWS セキュリティハンズオン連続開催のご案内",
+          "link": "https://aws.amazon.com/jp/blogs/news/aws-security-handson-series/",
+          "published": "2026-12-23T22:00:47+00:00",
+          "summary": "AWS Japan では、2026 年 11 月から 12 月にかけて、AWS のセキュリティサービスを実際に操作するオンラインハンズオンを週次で開催しました。AWS Security Agent、AWS WAF、Amazon Inspector、フロンティアモデルを活用したソースコードの脆弱性対策などをテーマに、座学とハンズオンで、ご自身の組織で試すための最初の一歩までをお伝えしました。2026 年の開催はすべて終了しました。2027 年の開催予定は、決まり次第お知らせします。",
           "categories": [
-            "Artificial Intelligence",
-            "AWS Amplify",
-            "Events",
-            "Kiro"
-          ]
-        },
-        {
-          "title": "株式会社フーディソン様の AI BPR 事例：生鮮流通の属人業務を現場から変え、全社の業務改善に広げる",
-          "link": "https://aws.amazon.com/jp/blogs/news/genai-case-study-foodison/",
-          "published": "2026-12-23T08:24:46+00:00",
-          "summary": "生鮮流通のプラットフォームを運営するフーディソン様は、水産業の担い手不足と、熟練者の暗黙知に頼る業務という課題に、AWS が提供する業務変革のプログラム AI BPR で取り組んでいます。経営層が加わる AI 推進室を立ち上げて全社の業務改善の進め方に取り入れ、出荷の生産性入力では毎日の転記を週 1 回の確認に減らしました。",
-          "categories": [
-            "Artificial Intelligence",
-            "Customer Solutions",
-            "General",
-            "Generative AI"
-          ]
-        },
-        {
-          "title": "re:Invent 2026 に向けた AWS Transform continuous modernization の新機能",
-          "link": "https://aws.amazon.com/jp/blogs/news/whats-new-in-aws-transform-continuous-modernization-for-reinvent-2026/",
-          "published": "2026-12-23T07:13:34+00:00",
-          "summary": "AWS Transform の continuous modernization に、re:Invent 2026 に向けた新機能が加わりました。OAuth 接続による数ステップのセットアップ、AWS Health の計画されたライフサイクルイベントとの統合、同じ問題を 1 つにまとめる検出結果のグループ化、リポジトリごとに 1 つのプルリクエストでの修復を紹介します。独自スキルの実行、スキルの自動生成、チャットでの質問と操作にも対応しました。",
-          "categories": [
-            "AWS Transform"
-          ]
-        },
-        {
-          "title": "ミライト・ワンの AI 駆動開発人材育成プロジェクト「AI トップガン」、100 名が Kiro で 5 か月間チーム開発に取り組んだ記録",
-          "link": "https://aws.amazon.com/jp/blogs/news/mirait-one-kiro-case-study/",
-          "published": "2026-12-23T06:02:37+00:00",
-          "summary": "株式会社ミライト・ワンは、AI 駆動開発の担い手を育てる「AI トップガン」育成プロジェクトに 5 か月間取り組みました。エンジニア 100 名が Kiro を使い、26 のチームに分かれてシステムを作りました。この記事では、プログラムの組み立て方、チームが作ったもの、チームで AI を使う中で見えてきた課題を紹介します。AI 駆動開発を開発組織全体に広げたいと考えている方に向けた記事です。",
-          "categories": [
-            "AWS Training and Certification",
-            "Culture and Training",
-            "Generative AI",
-            "Kiro",
-            "Case Study",
-            "technical training"
-          ]
-        },
-        {
-          "title": "NHI と AWS Ops Agent の Networking specialist でネットワークフォレンジックを自動化する",
-          "link": "https://aws.amazon.com/jp/blogs/news/automate-network-forensics-with-nhi-and-aws-ops-agent-networking-specialist/",
-          "published": "2026-12-23T04:54:28+00:00",
-          "summary": "本記事は 2026 年 12 月 14 日に公開された Automate network forensics […]",
-          "categories": [
-            "Amazon CloudWatch",
-            "Amazon EC2",
-            "Auto Scaling",
-            "AWS Systems Manager",
-            "Management Tools",
-            "Amazon EC2 Auto Scaling"
-          ]
-        },
-        {
-          "title": "数か月ではなく数日でエージェントを構築: Warner Bros. Discovery の AWS 上のエージェント型フレームワークを支える再利用可能でスケーラブルなアーキテクチャ",
-          "link": "https://aws.amazon.com/jp/blogs/news/agents-in-days-not-months-the-reusable-and-scalable-architecture-behind-warner-bros-discoverys-agentic-framework-on-aws/",
-          "published": "2026-12-23T03:03:56+00:00",
-          "summary": "Warner Bros. Discovery（WBD）は、最初の 2 つの AI エージェントで得た知見を基に、後続のエージェントを数日で構築できるレイヤー型アーキテクチャを Amazon Bedrock AgentCore 上に構築しました。共有 ADK がアイデンティティ、メモリ、可観測性、ガードレール、MCP を提供し、領域チームはローコードでエージェントを組み立てられます。中央の Enterprise Context Layer は Amazon Neptune、Amazon OpenSearch Service、Amazon DynamoDB を活用し、すべての領域に統制された共通のビジネス理解を提供します。本記事では、そのアーキテクチャとガバナンスの仕組みを解説します。",
-          "categories": [
-            "Amazon Bedrock AgentCore",
-            "Amazon Bedrock Agents",
-            "Amazon Bedrock Guardrails",
-            "Amazon Bedrock Knowledge Bases",
-            "SAP on AWS",
-            "#saponaws"
-          ]
-        },
-        {
-          "title": "100 日で価値を創出: Warner Bros. Discovery が AWS 上の AI エージェントで調達・財務のエラー処理を変革",
-          "link": "https://aws.amazon.com/jp/blogs/news/100-days-to-value-how-warner-bros-discovery-put-ai-agents-to-work-on-procurement-and-finance-errors-on-aws/",
-          "published": "2026-12-23T03:03:42+00:00",
-          "summary": "Warner Bros. Discovery（WBD）は 100 日間のチャレンジで、調達の請求書エラー処理と財務の SAP AIF エラー処理を担う 2 つの AI エージェントを Amazon Bedrock AgentCore 上で本番稼働させました。両エージェントは検知・診断・計画・人による承認・実行・検証と学習という共通のクローズドループに従います。請求書エラー処理エージェントは 563 件の請求書を処理し、推奨内容の 95% が承認されています。本記事では、両ユースケースの課題と成果、そして全社展開に向けた教訓を紹介します。",
-          "categories": [
-            "Amazon Bedrock AgentCore",
-            "Amazon Bedrock Agents",
-            "Amazon Bedrock Knowledge Bases",
-            "SAP on AWS",
-            "#saponaws"
+            "Amazon Inspector",
+            "Announcements",
+            "AWS WAF",
+            "Security",
+            "Webinars",
+            "AWS Security",
+            "Webinar"
           ]
         }
       ]
