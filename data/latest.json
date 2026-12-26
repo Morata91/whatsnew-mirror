@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:29:11.075322+00:00",
+  "generated_at": "2026-12-26T02:16:36.878426+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
@@ -450,6 +450,59 @@
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
         {
+          "title": "【LEAP by AWS ジャパン】2026年12月24日時点「AWS 地域創生サポーター」認定企業の一覧",
+          "link": "https://aws.amazon.com/jp/blogs/news/leap-supporters/",
+          "published": "2026-12-25T13:13:13+00:00",
+          "summary": "【LEAP by AWS ジャパン】「AWS 地域創生サポーター」認定企業を発表 ※2026年12月24日現在 […]",
+          "categories": [
+            "General"
+          ]
+        },
+        {
+          "title": "すべての人の AI 活用を推進する「AI for Everyone ワークショップ」を開催しました",
+          "link": "https://aws.amazon.com/jp/blogs/news/ai-for-everyone-workshop-2026-09/",
+          "published": "2026-12-25T06:25:21+00:00",
+          "summary": "みなさん、こんにちは。AWS ソリューションアーキテクトの山澤です。 今年、すべての職種の方を対象に、AI コ […]",
+          "categories": [
+            "Artificial Intelligence",
+            "Events",
+            "Generative AI"
+          ]
+        },
+        {
+          "title": "【開催報告】Neuron Community – 2026 Vol.2",
+          "link": "https://aws.amazon.com/jp/blogs/news/neuron-community-2026-vol-2/",
+          "published": "2026-12-25T04:49:36+00:00",
+          "summary": "2026年12月18日(金) に開催された「Neuron Community – 2026 Vol.2」の様子をレポートします。このイベントは、「Neuron Community」の主催で開催されました。Neuron Community は、ユーザー間で AWS Trainium / AWS Inferentia エコシステムに関する情報や知見の共有を促進するための場として発足したものです。今回は、AWS re:Invent 2026 の re:Cap に加え、3 本のライトニングトーク（LT）、そして AWS re:Invent 2026 で実施された「AIM305 Hands-on training world models and deploying agents for Physical AI」の日本語版を実施する内容となっています。",
+          "categories": [
+            "Artificial Intelligence",
+            "AWS Inferentia",
+            "AWS Neuron",
+            "AWS Trainium",
+            "Generative AI",
+            "AI",
+            "AI/ML",
+            "Robotics"
+          ]
+        },
+        {
+          "title": "Kiro と Amazon Bedrock AgentCore で Amazon Aurora DSQL へのデータベース移行を加速する",
+          "link": "https://aws.amazon.com/jp/blogs/news/accelerate-database-migration-to-amazon-aurora-dsql-with-kiro-and-amazon-bedrock-agentcore/",
+          "published": "2026-12-25T04:30:58+00:00",
+          "summary": "Amazon Aurora DSQL は、あらゆる規模で最高レベルの可用性とパフォーマンスを実現するように設計された、サーバーレスの分散 SQL データベースです。Aurora DSQL は最速のマルチリージョン読み取りと書き込みを提供するため、リージョンをまたいだ低レイテンシーのアクセスが必要なグローバル分散アプリケーションに最適です。PostgreSQL や MySQL のデータベースから Aurora DSQL への移行を検討している多くのお客様から、スキーマ分析、互換性評価、データ移行を自動化できるインテリジェントなツールが必要だという声をいただいています。このニーズに応えるため、本記事では Aurora DSQL 移行アシスタントを紹介します。これはエージェントベースのリファレンス実装で、Kiro と Amazon Bedrock AgentCore を Strands Agents と組み合わせて使い、複雑な移行を合理化・自動化されたワークフローに変える方法を示します。",
+          "categories": [
+            "Advanced (300)",
+            "Amazon Bedrock AgentCore",
+            "Artificial Intelligence",
+            "AWS Database Migration Service",
+            "DSQL",
+            "Kiro",
+            "Technical How-to",
+            "AI",
+            "Amazon Aurora"
+          ]
+        },
+        {
           "title": "Strands Box の紹介: Dogwood を活用した AI エージェント向けサンドボックス",
           "link": "https://aws.amazon.com/jp/blogs/news/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/",
           "published": "2026-12-24T23:09:19+00:00",
@@ -516,61 +569,6 @@
           "categories": [
             "Developer Tools",
             "Kiro"
-          ]
-        },
-        {
-          "title": "Amazon Redshift のメタデータ検出機能を発表: AWS Context で AI エージェントによるデータの検索とクエリを支援",
-          "link": "https://aws.amazon.com/jp/blogs/news/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
-          "published": "2026-12-24T02:22:25+00:00",
-          "summary": "Amazon Redshift で自動検出を有効にすると、メタデータが AWS Glue Data Catalog に自動で発行されるようになりました。AWS Context はこのメタデータとビジネス上の定義を使い、AI エージェントが正しいテーブルを見つけて、既存の権限の範囲内でクエリできるようにします。本記事では、BIRD ベンチマークを使い、1 つのビジネス上の定義でエージェントの回答が正しくなる様子を紹介します。",
-          "categories": [
-            "Advanced (300)",
-            "Amazon Redshift",
-            "Announcements",
-            "AWS Glue"
-          ]
-        },
-        {
-          "title": "CloudHSM から AWS KMS へ非対称キーを移行する方法",
-          "link": "https://aws.amazon.com/jp/blogs/news/how-to-migrate-asymmetric-keys-from-cloudhsm-to-aws-kms/",
-          "published": "2026-12-23T23:21:03+00:00",
-          "summary": "2023 年 6 月、AWS は AWS Key Management Service (AWS KMS) に、RSA や楕円曲線暗号 (ECC) のプライベートキーなどの非対称キーマテリアルをインポートする機能を追加しました。本記事では、CloudHSM CLI を使用して、署名用の ECC プライベートキーを AWS CloudHSM から AWS KMS に移行する方法を紹介します。キーマテリアルのない KMS キーの作成、ラッピング用パブリックキーとインポートトークンのダウンロード、CloudHSM 内でのプライベートキーのラップ、AWS KMS へのインポート、署名によるテストまでの手順を、コマンド例とともに解説します。",
-          "categories": [
-            "Advanced (300)",
-            "AWS CloudHSM",
-            "AWS Key Management Service",
-            "Security, Identity, & Compliance",
-            "Technical How-to",
-            "AWS KMS",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "AI が生成する数学の証明を自動推論で検証してハルシネーションを防止",
-          "link": "https://aws.amazon.com/jp/blogs/news/mathematical-proof-powered-by-ai-and-no-hallucinations/",
-          "published": "2026-12-23T23:02:04+00:00",
-          "summary": "本記事では、AI エージェントが生成した数学の証明を証明支援系 Isabelle で自動検証し、ハルシネーションを防ぐ手法を紹介します。AutoCorrode 検証スイートで公開されている I/Q、I/R、Isabelle Assistant を使うと、AI エージェントを Isabelle に接続し、証明の生成と検証を交互に進められます。Claude が形式化した例として、2 の平方根が無理数であることの証明、連続する N 個の合成数の存在証明、正弦関数の定積分の計算を取り上げ、人間と AI が協働する新しい数学の取り組み方を解説します。",
-          "categories": [
-            "Expert (400)",
-            "Security, Identity, & Compliance",
-            "Technical How-to",
-            "automated reasoning",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "【開催終了】AWS セキュリティハンズオン連続開催のご案内",
-          "link": "https://aws.amazon.com/jp/blogs/news/aws-security-handson-series/",
-          "published": "2026-12-23T22:00:47+00:00",
-          "summary": "AWS Japan では、2026 年 11 月から 12 月にかけて、AWS のセキュリティサービスを実際に操作するオンラインハンズオンを週次で開催しました。AWS Security Agent、AWS WAF、Amazon Inspector、フロンティアモデルを活用したソースコードの脆弱性対策などをテーマに、座学とハンズオンで、ご自身の組織で試すための最初の一歩までをお伝えしました。2026 年の開催はすべて終了しました。2027 年の開催予定は、決まり次第お知らせします。",
-          "categories": [
-            "Amazon Inspector",
-            "Announcements",
-            "AWS WAF",
-            "Security",
-            "Webinars",
-            "AWS Security",
-            "Webinar"
           ]
         }
       ]
