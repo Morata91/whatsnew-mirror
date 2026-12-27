@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:16:36.878426+00:00",
+  "generated_at": "2026-12-27T01:26:40.232657+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
@@ -418,6 +418,15 @@
           ]
         },
         {
+          "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+          "published": "2026-12-18T08:00:00+00:00",
+          "summary": "<p><a href=\"https://aws.amazon.com/ses/\">Amazon Simple Email Service (SES)</a> now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf.</p> \n<p>Previously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider, and approve the records SES needs. The records are then added to your domain automatically. This can help reduce the manual steps and the chance of typos or misplaced records that may cause a domain verification to fail.</p> \n<p>To get started, open the Amazon SES console, create a new domain identity, and select the option to verify with your DNS provider. This capability is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available.</p> \n<p>To learn more, refer to the documentation in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html#just-verify-domain-proc\">Amazon SES Developer Guide</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
+          ]
+        },
+        {
           "title": "Amazon VPC IPAM policies now support Network Load Balancers",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
           "published": "2026-12-18T08:00:00+00:00",
@@ -433,15 +442,6 @@
           "summary": "<p>Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS, without contacting them one by one. You can also compare their installation times, SLAs, and supported bandwidth, then start your order. At launch, the discovery service returns results for Megaport.</p> \n<p>In a few easy steps, you can enter your street address, the bandwidth you need, and the AWS Region where you want your connection to land. Results show whether each provider is already on-net at your address or can build a new last mile circuit to it. When you find a provider that fits, choose Start order to go to the partner's portal and order your circuit. When the circuit is ready, return to the console to create your Interconnect - last mile connection.</p> \n<p>Megaport results are available for connections that land in the US East (N. Virginia) and US West (N. California) Regions. If a partner doesn't appear in your results, it may still be able to serve your location, so check with that partner directly.</p> \n<p>To start, open Direct Connect in the AWS Management Console, choose AWS Interconnect - last mile in the navigation pane, and then choose \"Find a last mile provider\". To learn more, see the <a href=\"https://docs.aws.amazon.com/interconnect/latest/userguide/what-is-interconnect.html\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Interconnect - last mile documentation</a>.</p>",
           "categories": [
             "general:products/aws-direct-connect"
-          ]
-        },
-        {
-          "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/ses/\">Amazon Simple Email Service (SES)</a> now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf.</p> \n<p>Previously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider, and approve the records SES needs. The records are then added to your domain automatically. This can help reduce the manual steps and the chance of typos or misplaced records that may cause a domain verification to fail.</p> \n<p>To get started, open the Amazon SES console, create a new domain identity, and select the option to verify with your DNS provider. This capability is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available.</p> \n<p>To learn more, refer to the documentation in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html#just-verify-domain-proc\">Amazon SES Developer Guide</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
           ]
         }
       ]
