@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:26:40.232657+00:00",
+  "generated_at": "2026-12-28T02:04:52.989913+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
@@ -450,6 +450,30 @@
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
         {
+          "title": "EchoStar が AWS Quick で全従業員の AI 活用を実現した方法",
+          "link": "https://aws.amazon.com/jp/blogs/news/how-echostar-put-ai-in-every-employees-hands-with-aws-quick/",
+          "published": "2026-12-28T02:03:00+00:00",
+          "summary": "Boost Mobile、DISH、Sling、Hughes を擁する EchoStar は、すべての従業員が AI を利用できるようにする目標を掲げ、538 の基準での評価を経て AWS Quick を選定しました。本記事では、ガバナンスとスピードを両立する 12 のワークストリームで全社規模の AI プラットフォームを実現した経緯と、その成果を紹介します。",
+          "categories": [
+            "AWS Quick",
+            "Customer Solutions",
+            "Industries",
+            "Intermediate (200)",
+            "Telecommunications"
+          ]
+        },
+        {
+          "title": "パイロットから本番へ: AWS Quick をエンタープライズ規模で展開するために必要なこと",
+          "link": "https://aws.amazon.com/jp/blogs/news/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+          "published": "2026-12-28T02:02:00+00:00",
+          "summary": "AWS Quick のパイロットを全社展開につなげるには何が必要でしょうか。DXC Technology をはじめとする複数の本番展開から得た教訓を、Govern、Integrate、Enable、Measure の 4 つの観点で解説し、最後に仕事そのものを見直す考え方を紹介します。",
+          "categories": [
+            "AWS Quick",
+            "Best Practices",
+            "Intermediate (200)"
+          ]
+        },
+        {
           "title": "【LEAP by AWS ジャパン】2026年12月24日時点「AWS 地域創生サポーター」認定企業の一覧",
           "link": "https://aws.amazon.com/jp/blogs/news/leap-supporters/",
           "published": "2026-12-25T13:13:13+00:00",
@@ -548,27 +572,6 @@
             "Security, Identity, & Compliance",
             "Technical How-to",
             "Security Blog"
-          ]
-        },
-        {
-          "title": "Dogwood の紹介: AI エージェントの実行時検証",
-          "link": "https://aws.amazon.com/jp/blogs/news/introducing-dogwood-runtime-verification-for-ai-agents/",
-          "published": "2026-12-24T23:04:03+00:00",
-          "summary": "AWS は、AI エージェントとそのツール向けに設計されたオープンソースのガバナンス言語 Dogwood をリリースしました。Dogwood は既存の Cedar ポリシーと互換性があります。過去のイベント履歴を参照する時系列条件によって、ツール呼び出しの順序、事前承認、レート制限などのルールを表現し、エージェントの動作を実行時に検証できます。本記事では、株式取引エージェントの例を通じて時系列ポリシーの記述方法を示し、基盤となる時相論理、AgentCore Policy でのサポート、今後の展望を紹介します。",
-          "categories": [
-            "Open Source",
-            "Security, Identity, & Compliance",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "【寄稿】展示会まで約 2 か月、PM が頼ったのは「伴走」だった：AWS の実案件の経験が浅い 2 名と Kiro で PoC を仕上げるまで",
-          "link": "https://aws.amazon.com/jp/blogs/news/ntt-technocross-kiro-poc-in-two-months/",
-          "published": "2026-12-24T03:27:43+00:00",
-          "summary": "展示会まで約 2 か月、チームには AWS の実案件とプログラム開発の経験が浅い中途入社の 2 名がいました。NTTテクノクロスは、Kiro と社内の有識者の伴走で 2 名に開発を引き継ぎ、LLM の利用料を見える化する PoC を期日どおりに仕上げました。PM が下した 5 つの判断と、設計書から AI-DLC で作り直した再現性の検証、チームで Kiro を使う中で分かった課題を紹介します。",
-          "categories": [
-            "Developer Tools",
-            "Kiro"
           ]
         }
       ]
